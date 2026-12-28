@@ -1,0 +1,345 @@
+{
+ "_aciklama": "Metinlerde `ters tırnak` içindeki kod parçaları sese çevrilirken bu dosya kullanılır. Altyazı ve ekranda kodun kendisi görünür. Önce 'ozel', sonra sırayla 'kurallar', en son 'kelimeler' uygulanır.",
+ "ozel": {
+  "Pzt": "pe ze te",
+  "if (say == 2)": "if, say eşit eşit 2",
+  "d.length": "d nokta lengt"
+ },
+ "kurallar": [
+  [
+   "(\\d+)L\\b",
+   "\\1 L"
+  ],
+  [
+   "System\\.out\\.println",
+   " print layn "
+  ],
+  [
+   "System\\.out\\.print",
+   " print "
+  ],
+  [
+   "([A-Za-z_]\\w*)\\+\\+",
+   "\\1 artı artı"
+  ],
+  [
+   "\\+\\+([A-Za-z_]\\w*)",
+   "artı artı \\1"
+  ],
+  [
+   "([A-Za-z_]\\w*)--",
+   "\\1 eksi eksi"
+  ],
+  [
+   "--([A-Za-z_]\\w*)",
+   "eksi eksi \\1"
+  ],
+  [
+   "(\\w+)\\[([^\\[\\]]+)\\]",
+   "\\1 indeks \\2"
+  ],
+  [
+   "\\bd\\[i\\]",
+   "d'nin i'inci elemanı"
+  ],
+  [
+   "==",
+   " eşit eşit "
+  ],
+  [
+   "!=",
+   " eşit değil "
+  ],
+  [
+   "<=",
+   " küçük eşit "
+  ],
+  [
+   ">=",
+   " büyük eşit "
+  ],
+  [
+   "\\+=",
+   " artı eşittir "
+  ],
+  [
+   "-=",
+   " eksi eşittir "
+  ],
+  [
+   "\\*=",
+   " çarpı eşittir "
+  ],
+  [
+   "/=",
+   " bölü eşittir "
+  ],
+  [
+   "%=",
+   " mod eşittir "
+  ],
+  [
+   "&&",
+   " ve "
+  ],
+  [
+   "\\|\\|",
+   " veya "
+  ],
+  [
+   "%",
+   " mod "
+  ],
+  [
+   "<",
+   " küçüktür "
+  ],
+  [
+   ">",
+   " büyüktür "
+  ],
+  [
+   "=",
+   " eşittir "
+  ],
+  [
+   "\\+",
+   " artı "
+  ],
+  [
+   "\\*",
+   " çarpı "
+  ],
+  [
+   "/",
+   " bölü "
+  ],
+  [
+   "[(){};\"]",
+   " "
+  ]
+ ],
+ "_cumle": "Sayıdan sonra nokta gelirse ses onu sıra sayısı okuyabilir (2. = ikinci). Bütün cümleye uygulanır.",
+ "cumle": [
+  [
+   "(\\d)-(\\d)",
+   "\\1 tire \\2"
+  ],
+  [
+   "(\\d)\\.\\s*$",
+   "\\1"
+  ],
+  [
+   "(\\d)\\.(?=\\s)",
+   "\\1;"
+  ]
+ ],
+ "kelimeler": {
+  "println": "print layn",
+  "print": "print",
+  "break": "breyk",
+  "continue": "kıntinyu",
+  "switch": "sviç",
+  "case": "keys",
+  "default": "difolt",
+  "do-while": "du vayl",
+  "while": "vayl",
+  "for-each": "for iç",
+  "static": "statik",
+  "else": "els",
+  "boolean": "bulyın",
+  "byte": "bayt",
+  "short": "şort",
+  "double": "dabıl",
+  "float": "flot",
+  "char": "kar",
+  "String": "string",
+  "StringBuffer": "string bafır",
+  "true": "tru",
+  "false": "fols",
+  "null": "nal",
+  "new": "nyu",
+  "void": "voyd",
+  "main": "meyn",
+  "super": "süper",
+  "private": "prayvıt",
+  "public": "pablik",
+  "abstract": "abstrakt",
+  "extends": "ekstends",
+  "implements": "implıments",
+  "interface": "interfeys",
+  "Interface": "İnterfeys",
+  "override": "overrayd",
+  "Override": "Overrayd",
+  "Overriding": "overrayding",
+  "overloading": "overloding",
+  "Overloading": "Overloding",
+  "Method": "metıd",
+  "try": "tray",
+  "catch": "keç",
+  "finally": "faynıli",
+  "equals": "ikuals",
+  "clone": "klon",
+  "length": "lengt",
+  "value": "velyu",
+  "values": "velyus",
+  "flag": "fleg",
+  "display": "displey",
+  "Infinity": "infiniti",
+  "Linear": "linier",
+  "Binary": "baynıri",
+  "Search": "sörç",
+  "Bubble": "babıl",
+  "Sort": "sort",
+  "XOR": "eks or",
+  "SmartTV": "smart ti vi",
+  "TV": "ti vi",
+  "Smart": "smart",
+  "switchON": "sviç on",
+  "Bike": "bayk",
+  "bike": "bayk",
+  "Printer": "printır",
+  "Printable": "printıbıl",
+  "SmartPhone": "smart fon",
+  "Phone": "fon",
+  "ICamera": "ay kemıra",
+  "IMusicPlayer": "ay myuzik pleyır",
+  "click": "klik",
+  "play": "pley",
+  "call": "kol",
+  "getX": "get iks",
+  "DriverManager": "drayvır menıcır",
+  "Driver": "drayvır",
+  "DataBase": "deytabeys",
+  "MySql": "may es ku el",
+  "MySQL": "may es ku el",
+  "PostgreSQL": "postgre es ku el",
+  "Oracle": "orakıl",
+  "SQL": "es ku el",
+  "SQLException": "es ku el eksepşın",
+  "ArithmeticException": "aritmetik eksepşın",
+  "ArrayIndexOutOfBoundsException": "erey indeks aut of baunds eksepşın",
+  "ClassNotFoundException": "klas not faund eksepşın",
+  "ResultSet": "rizalt set",
+  "executeQuery": "eksekyut kuveri",
+  "executeUpdate": "eksekyut apdeyt",
+  "Insert": "insört",
+  "Update": "apdeyt",
+  "Delete": "dilit",
+  "Select": "silekt",
+  "System.arraycopy": "sistım erey kopi",
+  "System.err": "sistım er",
+  "localhost": "lokal host",
+  "next": "nekst",
+  "rs.next": "er es nekst",
+  "email": "imeyl",
+  "Id": "ay di",
+  "id": "ay di",
+  "db": "de be",
+  "Index No": "indeks no",
+  "Hello": "helo",
+  "jagged": "ceget",
+  "BikeHonda": "baykhonda",
+  "Standalone": "stendılon",
+  "Application": "eplikeyşın",
+  "Enterprise": "entırprayz",
+  "Web": "veb",
+  "Mobile": "mobayl",
+  "Servlet": "sörvlet",
+  "JSP": "ce es pe",
+  "Struts": "strats",
+  "Spring": "sipring",
+  "Hibernate": "haybırneyt",
+  "JSF": "ce es ef",
+  "EJB": "e ce be",
+  "Android": "android",
+  "ME": "em i",
+  "JRE": "ce re e",
+  "API": "a pe i",
+  "Sun": "san",
+  "Microsystems": "maykrosistıms",
+  "Gosling": "gosling",
+  "James": "ceyms",
+  "Oak": "ok",
+  "local": "lokal",
+  "instance": "instıns",
+  "Syntax": "sentaks",
+  "statement": "steytmınt",
+  "statements": "steytmınts",
+  "Statement": "steytmınt",
+  "PreparedStatement": "pripeyırd steytmınt",
+  "Connection": "kınekşın",
+  "JDBC": "ce de be ce",
+  "CRUD": "krad",
+  "Injection": "incekşın",
+  "Database": "deytabeys",
+  "Connectivity": "kınektiviti",
+  "Swing": "sving",
+  "Console": "konsol",
+  "URL": "u re le",
+  "driver": "drayvır",
+  "Driver'lar": "drayvırlar",
+  "Abstraction": "ebstrekşın",
+  "Inheritance": "inheritıns",
+  "Encapsulation": "enkepsüleyşın",
+  "Polymorphism": "polimorfizm",
+  "Generalisation": "ceneralizeyşın",
+  "Specialisation": "speşılizeyşın",
+  "Hiding": "hayding",
+  "overriding": "overrayding",
+  "abstraction": "ebstrekşın",
+  "polymorphism": "polimorfizm",
+  "class": "klas",
+  "Class": "klas",
+  "Classes": "klasıs",
+  "Interfaces": "interfeysıs",
+  "Interfaceler": "interfeysler",
+  "Interfacede": "interfeyste",
+  "Arrays": "ereyz",
+  "Jagged": "ceget",
+  "loop": "lup",
+  "nested": "nestıd",
+  "loops": "lups",
+  "matrix": "matriks",
+  "Boole": "bul",
+  "Return": "ritörn",
+  "True": "tru",
+  "False": "fols",
+  "index": "indeks",
+  "Data": "deyta",
+  "data": "deyta",
+  "hiding": "hayding",
+  "implement": "implımınt",
+  "constructor": "konstraktır",
+  "Math.pow": "met pav",
+  "Shape": "şeyp",
+  "CircleClass": "sörkıl klas",
+  "RectangleClass": "rektengıl klas",
+  "record": "rikord",
+  "videoCall": "vidyo kol",
+  "Scanner": "skenır",
+  "Integer.parseInt": "intıcır pars int",
+  "import": "import",
+  "printf": "print ef",
+  "MsSqlServer": "em es es ku el sörvır",
+  "MsSql": "em es es ku el",
+  "IDataBaseOperations": "ay deytabeys operyşıns",
+  "IDatabase": "ay deytabeys",
+  "DatabaseManager": "deytabeys menıcır",
+  "field": "fild",
+  "Type": "tayp",
+  "Where": "ver",
+  "Set": "set",
+  "Python": "paytın",
+  "elif": "el if",
+  "Windows": "vindovs",
+  "Try": "tray",
+  "UML": "u me le",
+  "RAM": "ram",
+  "TOGG": "tog",
+  "JTable": "ce teybıl",
+  "java.sql": "java nokta es ku el",
+  "O_Id": "o ay di"
+ },
+ "_kelimeler": "Bütün cümlede, tam kelime olarak değiştirilir. Yanlış okunan kelimeyi buradan düzelt, yalnızca o kelimenin geçtiği cümleler yeniden seslendirilir."
+}

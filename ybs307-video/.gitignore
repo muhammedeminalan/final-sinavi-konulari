@@ -1,0 +1,5 @@
+.venv/
+onbellek/
+cikti/
+onbellek_*.zip
+__pycache__/

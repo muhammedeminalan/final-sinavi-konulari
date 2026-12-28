@@ -1,0 +1,84 @@
+# 10
+? Soru 10, slayttaki `continue` örneği. Çıktı ne olur?
+1  > i=0 | Dış döngü başlar, `i` 0 olur.
+2  > i=0,j=0 | İç döngüde `j` sıfırdan değil, `i`'den başlar. `i` şu an 0 olduğu için `j` de 0.
+6,3 j=0 | `j` 4 olmadığı için `if`'in içine girilmez, 0 ekrana yazılır.
+6,3 j=1 | `j` 1, 4 değil, yazılır.
+6,3 j=2 | `j` 2, yazılır.
+6,3 j=3 | `j` 3, yazılır.
+4,3 j=4 | `j` 4 olunca koşul doğru çıkar ve `continue` çalışır.
+~4 | `continue` bu turun kalanını atlar. `println` satırına gelinmediği için 4 yazılmaz. || Atlanan: 4
+6,3 j=5 | Döngü bitmedi, sıradaki tura geçildi: `j` 5 ve 5 yazılır.
+1  > i=1 | `j <= 5` artık yanlış, iç döngü biter. Dış döngüde `i` 1 olur.
+2  > i=1,j=1 | `j` yine `i`'den, yani bu kez 1'den başlar. O yüzden 0 bir daha yazılmaz.
+6,3 i=1,j=1 | 1 yazılır.
+6,3 i=1,j=2 | 2 yazılır.
+6,3 i=1,j=3 | 3 yazılır.
+4,3 i=1,j=4 | `j` 4, yine atlanır. || Atlanan: 4
+6,3 i=1,j=5 | 5 yazılır, ikinci tur da biter.
+1  > i=2 | Son turda `i` 2.
+2  > i=2,j=2 | `j` de 2'den başlar.
+6,3 i=2,j=2 | 2 yazılır.
+6,3 i=2,j=3 | 3 yazılır.
+4,3 i=2,j=4 | 4 atlanır. || Atlanan: 4
+6,3 i=2,j=5 | 5 yazılır.
+1 i=2 | `i <= 2` artık yanlış, dış döngü de biter.
+= | Çıktı: 0, 1, 2, 3, 5. Sonra 1, 2, 3, 5. En son 2, 3, 5.
+= | `println` kullanıldığı için her sayı ayrı satırda.
+= | Püf noktası: `continue` yalnızca o turu atlar, döngüyü bitirmez. || continue: o turu atlar, döngü sürer
+= | Yerinde `break` olsaydı iç döngü 4'te biterdi ve hiç 5 yazılmazdı. || continue: o turu atlar, döngü sürer\nbreak: döngüyü bitirir
+# 44
+? Soru 44, `break`'siz `switch`. Çıktı ne olur?
+1  > gun=2 | `gun` değişkenine 2 atanır.
+2 gun=2 | `switch`, `gun`'un değerine bakar ve ona eşit olan `case`'i arar.
+~3 | `case 1` tutmaz, `Pzt` yazılmaz.
+4 gun=2 | `case 2` eşleşir, `Sal` yazılır.
+~4 | Bu satırın sonunda `break` yok. O yüzden program `switch`'ten çıkmaz, alttaki satıra devam eder. || break yok, alta devam
+5 gun=2 | `gun` 3 değil ama artık buna bakılmaz, `Çar` da yazılır. || case 3 kontrol edilmez
+6 gun=2 | Şimdi `break` gelir ve `switch` biter.
+~7,8 | Bu yüzden `case 4` ve `default` satırlarına hiç ulaşılmaz.
+= | Çıktı iki satır: `Sal`, altında `Çar`.
+= | Püf noktası: eşleşen `case` nereden başlanacağını söyler, nerede durulacağını `break` söyler. || case: nereden başlanacağı\nbreak: nerede durulacağı
+= | Kâğıda yalnızca `Sal` yazarsan eksik, `Per` ve `Diğer`'i de eklersen fazla olur. || case: nereden başlanacağı\nbreak: nerede durulacağı
+# 88
+? Soru 88, dizideki asal sayılar. Çıktı ne olur?
+1  | Önce altı elemanlı dizi oluşur.
+~5,6 | Fikir şu: asal sayının tam iki böleni vardır, 1 ve kendisi. || Asal = tam 2 bölen
+~5,6,7 | Kod her sayının bölenlerini `say` ile sayar, sonuç 2 ise sayıyı yazar. || Asal = tam 2 bölen
+2  > x=4 | İlk eleman 4, yani `x` 4.
+3  > x=4,say=0 | `say` 0'dan başlar.
+5 x=4,i=1 > say=1 | `i` 1 iken 4 tam bölünür, `say` 1 olur.
+5 x=4,i=2 > say=2 | `i` 2 iken yine bölünür, `say` 2 olur.
+5 x=4,i=3 > say=2 | `i` 3 iken 4 mod 3 sonucu 1, bölünmez. `say` değişmez.
+5 x=4,i=4 > say=3 | `i` 4, yani sayının kendisi de böler, `say` 3 olur.
+6 x=4,say=3 | `say` 2 değil, 4 yazılmaz.
+2  > x=7 | Sıradaki eleman 7.
+3  > x=7,say=0 | `say` yeniden 0 olur, çünkü bu satır dış döngünün içinde.
+5 x=7,i=1 > say=1 | `i` 1 böler, `say` 1.
+5 x=7,i=2 > say=1 | `i` 2 bölmez.
+5 x=7,i=3 > say=1 | `i` 3 de bölmez.
+5 x=7,i=7,say=1 > say=2 | 4, 5 ve 6 da bölmez. Son turda `i` 7, sayının kendisi, `say` 2 olur.
+7,6 x=7,say=2 | `say` 2, yani 7 asal ve ekrana yazılır.
+2  > x=1 | Sıradaki eleman 1.
+5 x=1,i=1 > say=1 | Burada tek tur var: `i` 1, `say` 1 olur ve iç döngü biter.
+6 x=1,say=1 | Bir böleni var, iki değil. 1 asal değildir, yazılmaz. || 1'in tek böleni var
+2  > x=11 | Sıradaki 11.
+5 x=11,i=1 > say=1 | `i` 1 böler, `say` 1.
+5 x=11,i=2 > say=1 | 2 bölmez.
+5 x=11,i=3 > say=1 | 3 bölmez.
+5 x=11,i=11,say=1 > say=2 | Aradakiler de bölmez. Son turda 11 kendini böler, `say` 2.
+7,6 x=11,say=2 | 11 de asal, yazılır.
+2  > x=15 | Sıradaki 15.
+5 x=15,i=1 > say=1 | `i` 1 böler, `say` 1.
+5 x=15,i=2 > say=1 | 2 bölmez.
+5 x=15,i=3 > say=2 | 3 böler, `say` 2 olur. Ama döngü bitmedi, karar ancak döngüden sonra verilir.
+5 x=15,i=5 > say=3 | Arada 5 de böler, `say` 3 olur.
+5 x=15,i=15,say=3 > say=4 | Son turda 15 kendini böler, `say` 4.
+6 x=15,say=4 | 4 böleni var, 15 yazılmaz.
+2  > x=2 | Son eleman 2.
+5 x=2,i=1 > say=1 | `i` 1 böler, `say` 1.
+5 x=2,i=2 > say=2 | `i` 2, sayının kendisi, `say` 2.
+7,6 x=2,say=2 | Tam iki bölen var, 2 yazılır.
+= | Çıktı: 7, 11, 2.
+= | `print` alt satıra geçmediği için hepsi yan yana. Sıra da dizideki sıradır, küçükten büyüğe değil.
+= | Tuzak 1 ile 2'de: 1'in tek böleni olduğu için asal değil, 2'nin iki böleni olduğu için asal. || 1: tek bölen, asal değil\n2: iki bölen, asal

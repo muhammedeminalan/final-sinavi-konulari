@@ -1,0 +1,603 @@
+# 1
+? Soru 1, veri türleri. Çıktı ne olur?
+5 | Önce sekiz farklı türde değişken tanımlanıyor. `boolean` tek bitliktir, yalnızca `true` ya da `false` tutar.
+6 | `char` tek karakter tutar ve tek tırnakla yazılır.
+7 | `int`, 32 bitlik tam sayı.
+8 | `byte` 8 bitlik,
+9 | `short` 16 bitlik tam sayıdır.
+10 | `double` 64 bitlik ondalıklı sayı. `value` adlı değişken `double`.
+11 | `float` 32 bitliktir ve sabitin sonuna f harfi yazılır. `temp` adlı değişken `float`. || 3.8f: float sabiti
+12 | `long` 64 bitlik tam sayı.
+13 | Şimdi yazdırma. Tırnak içi aynen yazılır, artı işaretinden sonra değişkenin değeri eklenir.
+14 | `char` tırnaksız yazılır, ekranda yalnızca z görünür.
+15 | Sonra `int` değeri,
+16 | `byte` değeri,
+17 | ve `short` değeri gelir.
+18 | Dikkat: etikette `float` yazıyor ama yanında `value` var, yani `double` olan değer basılıyor. || Etiket float, değer double
+19 | Burada da tersi: etiket `double`, basılan ise `float` olan `temp`. || Etiket double, değer float
+20 | En son `long` değeri yazılır.
+= | Çıktı sekiz satır, her değişken kendi satırında.
+= | Tuzak: slaytta `float` ve `double` etiketleri ters. Etikete değil, artıdan sonra gelen değişkene bak. || Etikete değil değişkene bak
+# 2
+? Soru 2, slayttaki `switch` örneği. Çıktı ne olur?
+1 > num=2 | `num` 2 olur.
+2 num=2 | `switch`, `num`'un değerine eşit bir `case` arar.
+~3 | 0 değil.
+~6 | 1 de değil.
+10 num=2 | 2 için `case` yok. O zaman `default` çalışır ve `num`'un değerini yazar. || Eşleşme yoksa: default
+= | Çıktı 2.
+= | Buradaki 2 bir metin değil, değişkenin değeri. `default` hiçbir `case` tutmayınca çalışır. || default: hiçbir case tutmazsa
+# 3
+? Soru 3, `&&` operatörü. Çıktı ne olur?
+1 | `a` 5, `b` 7, `c` 3.
+2 a=5,b=7 | Soldaki koşul `a>b`: 5, 7'den büyük değil, yani `false`. || a>b → false
+~2 | `&&` için iki koşul da `true` olmalı. İlki `false` olduğu için ikinciye bakılmaz bile. || false && ... → false
+= | Çıktı `false`.
+= | Ekrana sayı değil, karşılaştırmanın sonucu yazılır: `true` ya da `false`.
+# 4
+? Soru 4, yine `&&`. Çıktı ne olur?
+1 > a=8 | `a` 8.
+~2 | `a > 0` doğru. || a > 0 → true
+2 a=8 | `a < 10` da doğru. İki taraf da `true` olunca `&&` sonucu `true`. || true && true → true
+= | Çıktı `true`.
+= | Bir sayının iki sınır arasında olup olmadığı Java'da böyle sorulur. `0 < a < 10` diye yazılamaz. || 0 < a < 10 yazılamaz
+# 5
+? Soru 5, kısa devre. Çıktı ne olur?
+1 > A=10,B=5,C=3 | `A` 10, `B` 5, `C` 3.
+2 > sonuc1=false | `A < B` yanlış. Arada `&&` olduğu için sonuç şimdiden `false`, `A > C`'ye hiç bakılmaz. || false && → kısa devre
+3 > sonuc2=false | `A > B` doğru, bu yüzden ikinci koşula bakmak gerekir. `A < C` yanlış, sonuç `false`. || true && false → false
+4 > sonuc3=true | İki koşul da doğru, sonuç `true`. || true && true → true
+5 > sonuc4=true | Bu kez `||` var. `A > B` doğru olduğu için sonuç hemen `true`, ikinci koşula bakılmaz. || true || → kısa devre
+6 | Sonra dört sonuç sırayla yazılır.
+7 | İkinci sonuç `false`,
+8 | üçüncüsü `true`,
+9 | dördüncüsü `true`.
+= | Çıktı: `false`, `false`, `true`, `true`.
+= | Kısa devre kuralı: `&&` ilk `false`'ta, `||` ilk `true`'da durur. || &&: ilk false'ta durur\n||: ilk true'da durur
+= | Yazdırmada `System.err` kullanılmış. Metin yine ekrana gelir, yalnızca hata kanalından yazılır.
+# 6
+? Soru 6, `for` ile toplama. Çıktı ne olur?
+1 > sum=0 | `sum` 0'dan başlar.
+2 > j=1 | `j` 1'den başlar, 10 dahil devam eder.
+3 j=1 > sum=1 | `j` 1, `sum` 1 olur.
+3 j=2 > sum=3 | `j` 2, `sum` 3 olur.
+3 j=3 > sum=6 | `j` 3, `sum` 6 olur.
+3 j=10 > sum=55 | Böyle devam eder. Son turda `j` 10, 45'in üstüne 10 eklenir ve `sum` 55 olur.
+5 sum=55 | Döngüden sonra toplam bir kez yazılır.
+= | Çıktı: Toplam 55.
+= | Kısa yol: 1'den n'e kadar toplam, n çarpı n artı 1, bölü 2. Burada 10 çarpı 11 bölü 2, yani 55. || 10 * 11 / 2 = 55
+= | Yazdırma satırı döngünün dışında. İçinde olsaydı her turda ara toplam da yazılırdı.
+# 7
+? Soru 7, `while` döngüsü. Çıktı ne olur?
+1 > i=0 | `i` 0.
+2 | Önce başlık yazılır, bir kez.
+3 i=0 | Koşul baştan kontrol edilir: 0, 10'dan küçük eşit, içeri girilir.
+4 i=0 | 0 yazılır.
+5 i=0 > i=2 | `i` ikişer artar, 2 olur.
+4 i=2 | 2 yazılır.
+4 i=4 | 4 yazılır.
+4 i=6 | 6 yazılır.
+4 i=8 | 8 yazılır.
+4 i=10 | `i` 10 olunca koşul hâlâ doğru, çünkü işaret `<=`. 10 da yazılır. || 10 <= 10 → true
+5 i=10 > i=12 | `i` 12 olur.
+3 i=12 | 12 için koşul yanlış, döngü biter.
+= | Çıktı: başlık, sonra 0, 2, 4, 6, 8, 10, her biri ayrı satırda.
+= | Tuzak sınırda: `<=` olduğu için 10 dahil. `<` olsaydı 8'de biterdi. || <= : 10 dahil
+# 8
+? Soru 8, aynı örneğin `do-while` hâli. Çıktı ne olur?
+1 > i=0 | `i` 0.
+2 | Başlık yazılır.
+4 i=0 | `do-while` koşula bakmadan gövdeye girer, 0 yazılır. || Önce gövde, sonra koşul
+5 i=0 > i=2 | `i` 2 olur.
+6 i=2 | Koşul ancak şimdi, turun sonunda kontrol edilir. Doğru, devam.
+4 i=2 | 2 yazılır.
+4 i=4 | 4 yazılır.
+4 i=6 | 6 yazılır.
+4 i=8 | 8 yazılır.
+4 i=10 | 10 yazılır.
+6 i=12 | `i` 12 olunca koşul yanlış, döngü biter.
+= | Çıktı `while` örneğiyle aynı: başlık ve 0'dan 10'a kadar çift sayılar.
+= | Fark, koşul baştan yanlışsa ortaya çıkar. `while` hiç çalışmaz, `do-while` bir kez çalışır. || while: 0 kez çalışabilir\ndo-while: en az 1 kez
+# 9
+? Soru 9, slayttaki `break` örneği. Çıktı ne olur?
+1 > i=0 | Döngü 0'dan 10'a kadar yazılmış ama içinde `break` var.
+2 i=0 | Önce yazdırma satırı çalışır: 0.
+3 i=0 | Sonra `i` 6 mı diye bakılır. Değil, devam.
+2 i=1 | 1 yazılır.
+2 i=2 | 2 yazılır.
+2 i=6 | 3, 4 ve 5 de böyle geçer. `i` 6 olduğunda önce 6 yazılır.
+3 i=6 | Koşul ancak şimdi doğru çıkar.
+4 i=6 | `break` döngüyü tamamen bitirir. 7 ve sonrası gelmez. || break: döngü biter
+= | Çıktı 0'dan 6'ya kadar, her sayı ayrı satırda.
+= | Tuzak: yazdırma `break`'ten önce, bu yüzden 6 da yazılır. `if` yukarıda olsaydı son sayı 5 olurdu. || Yazdırma break'ten önce → 6 dahil
+# 11
+? Soru 11, artık yıl. Dört yıl için çıktı ne olur?
+1 | Dizide dört yıl var, her biri aynı koşullardan geçecek.
+2 > yil=1900 | İlk yıl 1900.
+3 yil=1900 | 1900, 100'e tam bölünür, içteki `if`'e girilir. || 1900 % 100 = 0
+4 yil=1900 | 400'e bölünmez, 300 kalır. || 1900 % 400 = 300
+8 yil=1900 | İçteki `else` çalışır: Artık Yıl Değil.
+2 > yil=2000 | Sıradaki 2000.
+4 yil=2000 | 2000 hem 100'e hem 400'e bölünür. || 2000 % 400 = 0
+5 yil=2000 | Artık Yıl yazılır.
+2 > yil=2023 | Sıradaki 2023.
+3 yil=2023 | 100'e bölünmez, bu yüzden `else if`'e geçilir. || 2023 % 100 = 23
+11 yil=2023 | 4'e de bölünmez, 3 kalır. || 2023 % 4 = 3
+15 yil=2023 | En alttaki `else`: Artık Yıl Değil.
+2 > yil=2024 | Son yıl 2024.
+11 yil=2024 | 100'e bölünmez ama 4'e bölünür. || 2024 % 4 = 0
+12 yil=2024 | Artık Yıl.
+= | Çıktı: değil, artık, değil, artık.
+= | Tuzak yüzyıl yıllarında: 1900 4'e bölünür ama artık yıl değildir, çünkü 100'e bölünenlerde 400 şartı aranır. || 100'e bölünüyorsa 400'e de bölünmeli
+# 12
+? Soru 12, `for-each` ile dizi. Çıktı ne olur?
+1 | 12 elemanlı bir dizi var.
+2 > i=-45 | `for-each`'te `i` indeks değildir, elemanın kendisidir. İlk turda `i` eksi 45. || i = eleman, indeks değil
+3 i=-45 | Eksi 45 yazılır.
+3 i=2 | 2 yazılır.
+3 i=3 | 3 yazılır.
+3 i=25 > | Elemanlar böyle sırayla gider.
+3 i=89 | Sondan bir önceki 89,
+3 i=25 | ve son eleman 25 yazılır.
+= | Çıktı, dizinin elemanları verildiği sırayla, her biri ayrı satırda.
+= | Tuzak: `i` harfini görüp 0, 1, 2 diye indeks yazma. `for-each` elemanın kendisini verir. || for-each: elemanın kendisi
+# 13
+? Soru 13, Bubble Sort. Çıktı ne olur?
+1 | Dizi karışık sırada verilmiş.
+3 > i=0 | Dış döngü geçiş sayısını tutar. İlk geçişte `i` 0.
+5 i=0,j=0 | İç döngü yan yana iki elemanı karşılaştırır. Eksi 45, 2'den büyük değil, yerleri değişmez.
+5 i=0,j=1 | 2 ile 3 doğru sırada.
+5 i=0,j=2 | 3 ile 6 da doğru sırada.
+5 i=0,j=5 | `j` 5 olunca 25 ile 10 karşılaştırılır. 25 büyük, yer değişecek. || 25 > 10 → değiştir
+6 i=0,j=5 > temp=25 | Önce 25, `temp`'te saklanır, yoksa üzerine yazılınca kaybolur.
+7 i=0,j=5 | 10 sola yazılır.
+8 i=0,j=5 | `temp`'teki 25 sağa yazılır.
+8 i=0,j=6 | Sırada 25 ile 19 var, onlar da değişir.
+8 i=0,j=8 | 101 en büyük eleman. Önce 23 ile,
+8 i=0,j=9 | sonra 89 ile,
+8 i=0,j=10 | en son 25 ile yer değiştirir ve sona yerleşir. || 1. geçiş sonu: en büyük sonda
+3 i=0 > i=1 | İkinci geçiş başlar. Son eleman artık yerinde olduğu için iç döngü bir adım kısa sürer.
+8 i=1,j=7 | Bu geçişte 25 ile 23,
+8 i=1,j=9 | ve 89 ile 25 yer değiştirir. Dizi şimdiden sıralandı.
+3 i=1 > i=2 | Üçüncü geçişte değişecek bir şey kalmaz. Ama kod bunu bilmez, geçişleri sürdürür.
+3 i=9 > i=10 | Son geçişe kadar yalnızca karşılaştırma yapar.
+11 > x=-45 | Sıralama bitince dizi `for-each` ile yazılır.
+12 x=101 | Elemanlar yan yana, son olarak 101 gelir.
+= | Çıktı küçükten büyüğe: -45, 2, 3, 6, 8, 10, 19, 23, 25, 25, 89, 101.
+= | Püf noktası işarette: soldaki büyükse değiştir, küçükten büyüğe sıralar. Büyükten küçüğe için `>` yerine `<` yazılır. || > : küçükten büyüğe\n< : büyükten küçüğe
+= | İki tane 25 olduğunu unutma, ikisi de çıktıda.
+# 14
+? Soru 14, Linear Search. Çıktı ne olur?
+1 | Sıralı olmayan bir dizi,
+2 > key=25 | aranan değer 25.
+4 i=0 | Baştan başlayıp tek tek bakılır. İndeks 0'da eksi 45 var, değil.
+4 i=1 | İndeks 1'de 2, değil.
+4 i=2 | İndeks 2'de 3, değil.
+4 i=5 | İndeks 5'e gelince 25 bulunur.
+5 i=5 | Önce indeks, sonra değer yazılır: 5 ve 25.
+6 i=5 | `break` aramayı bitirir. || İlk bulunca durur
+= | Çıktı 5 boşluk 25.
+= | Tuzak: 25 dizide iki kez var, ikincisi 11 numaralı indekste. `break` olduğu için yalnızca ilki yazılır. || break yoksa: 11 25 de yazılırdı
+= | İlk sayı sıra değil indeks. Sayma 0'dan başlar.
+# 15
+? Soru 15, Binary Search. 25 aranıyor. Çıktı ne olur?
+1 | Binary Search için dizi sıralı olmalı, burada sıralı.
+2 > enb=8,enk=0,flag=0 | Arama sınırları indeks olarak tutulur: `enk` 0, `enb` 8. `flag` 0, yani henüz bulunmadı.
+3 enb=8,enk=0 | Sınırların farkı 1'den büyük olduğu sürece döngü sürer.
+4 > bakilan=4 | Ortadaki indeks: 8 artı 0 bölü 2, 4. || (8 + 0) / 2 = 4
+5 bakilan=4 | 4 numaralı indekste 96 var, 25 değil.
+10 bakilan=4 | 96, 25'ten küçük de değil.
+14 bakilan=4 > enb=4 | Öyleyse 25 sol yarıda olmalı, `enb` 4 olur. || Sağ yarı elendi
+4 enb=4 > bakilan=2 | Yeni orta 2.
+14 bakilan=2 > enb=2 | Orada 56 var, yine büyük. `enb` 2 olur.
+4 enb=2 > bakilan=1 | Yeni orta 1.
+11 bakilan=1 > enk=1 | Orada 21 var, bu kez küçük. `enk` 1 olur.
+3 enb=2,enk=1 | 2 eksi 1, 1 eder. 1'den büyük değil, döngü biter. || 2 - 1 > 1 → false
+17 flag=0 | `flag` hiç 1 olmadı.
+18 | Bu yüzden bulunamadı mesajı yazılır.
+= | Çıktı: Aranan Değer bulunamadı.
+= | Bakılan indeksler 4, 2, 1. Sınavda bu adımları tablo yaparak yaz. || bakilan: 4 → 2 → 1
+= | Bu kod ilk ve son elemana hiç bakmaz. Örneğin 256 aransa da bulunamadı yazar. || -10 ve 256 da bulunamaz
+# 16
+? Soru 16, aynı kod, bu kez 99 aranıyor. Çıktı ne olur?
+1 | Dizi aynı.
+2 > aranan=99,enb=8,enk=0 | Aranan 99, sınırlar yine 0 ve 8.
+4 > bakilan=4 | Orta indeks 4.
+5 bakilan=4 | Bu sürümde bakılan indeks her turda yazılıyor. Önce 4.
+12 bakilan=4 > enk=4 | 4'te 96 var, 99'dan küçük. Sağ yarıya geçilir, `enk` 4 olur. || 96 < 99 → sağ yarı
+4 enk=4 > bakilan=6 | 8 artı 4 bölü 2, 6.
+5 bakilan=6 | 6 yazılır.
+14 bakilan=6 > enb=6 | 6'da 101 var, 99'dan büyük. `enb` 6 olur. || 101 > 99 → sol yarı
+4 enb=6 > bakilan=5 | 6 artı 4 bölü 2, 5.
+5 bakilan=5 | 5 yazılır.
+6 bakilan=5 | 5 numaralı indekste tam olarak 99 var.
+7 bakilan=5 > flag=1 | `flag` 1 olur.
+8 bakilan=5 | İndeks numarası mesajı aynı satıra yazılır.
+9 bakilan=5 | `break` döngüyü bitirir.
+= | Çıktı: 4, 6, 5 ve aynı satırda Index No 5.
+= | Tuzak: ara indeksler `print` ile yazıldığı için alt satıra geçilmez, mesaj onların devamına gelir. || print: aynı satır
+# 17
+? Soru 17, Method Overriding: TV ve SmartTV. Çıktı ne olur?
+~3,4,7 | TV sınıfında iki metot var: açma ve kanal değiştirme.
+~10,14,18 | SmartTV, TV'den kalıtım alıyor ve ikisini de yeniden tanımlıyor. || Override: üst sınıfın metodunu yeniden yazmak
+25 | Referansın tipi TV, ama `new` ile oluşturulan nesne SmartTV. || Referans: TV\nNesne: SmartTV
+26 | `switchON` çağrılıyor. Hangisi çalışacak?
+14 | Metot nesneye göre seçilir. Nesne SmartTV olduğu için alt sınıfınki çalışır.
+27 | Kanal değiştirmede de aynı kural.
+18 | Yine SmartTV'nin metodu çalışır.
+= | Çıktı: Smart TV açıldı, SmartTV kanalı değişti.
+= | Püf noktası: override edilen metotta sol taraftaki tipe değil, `new`'den sonra yazan sınıfa bak. || Metodu nesne belirler
+# 18
+? Soru 18, Method Overloading. Çıktı ne olur?
+~2,5 | Aynı sınıfta `add` adında iki metot var. Biri iki `int`, diğeri üç `double` alıyor. || Aynı ad, farklı parametre
+11 | Nesne oluşturulur.
+12 | Önce iki değerle çağrılıyor.
+3 > | İki parametreli sürüm çalışır, 3 artı 4, 7 döner. || int döner
+13 | Şimdi üç değerle çağrılıyor.
+6 > | Üç parametreli sürüm çalışır. Gönderilen tam sayılar `double`'a çevrilir. || double döner
+= | Çıktı 7 ve 12.0.
+= | Tuzak ikinci satırda: dönüş tipi `double` olduğu için 12 değil, 12.0 yazılır. || double: .0 yazmayı unutma
+# 19
+? Soru 19, abstract sınıf: Bike ve Honda. Çıktı ne olur?
+~1,5 | Bike soyut bir sınıf. Kurucusu var, `display` ise gövdesiz.
+~7,8 | Honda, Bike'tan türüyor ve `display`'in gövdesini yazıyor.
+~14 | `Bike bike` yalnızca bir referans. `new` yok, nesne oluşmaz, hiçbir şey yazılmaz. || Referans serbest, nesne yok
+15 | `new Honda()` bir nesne oluşturur. Honda'nın kurucusu yazılmamış ama önce üst sınıfın kurucusu çağrılır.
+3 | Bike'ın kurucusu çalışır ve Bike yazılır. || Önce üst sınıfın kurucusu
+16 | Sonra `display` çağrılır.
+9 | Honda yazılır.
+= | Çıktı BikeHonda, bitişik.
+= | İki tuzak var: soyut sınıfın da kurucusu çalışır, ve `print` alt satıra geçmediği için araya boşluk girmez. || Üst sınıf kurucusu önce\nprint: bitişik yazar
+# 20
+? Soru 20, interface: Printable. Çıktı ne olur?
+~1,2 | Printable bir interface. `print` metodunun yalnızca başlığı var, gövdesi yok.
+~4,5 | Printer bu interface'i `implements` ile uyguluyor ve gövdeyi yazıyor.
+11 | Sol tarafta interface tipi, sağda onu uygulayan sınıfın nesnesi. Bu geçerli bir kullanım. || Referans: interface\nNesne: onu uygulayan sınıf
+12 | `print` çağrılır.
+6 | Nesne Printer olduğu için onun metodu çalışır.
+= | Çıktı: Hello.
+= | Interface'ten `new` ile nesne oluşturulamaz, ama interface tipinde referans tanımlanabilir. || new Printable() yazılamaz
+# 21
+? Soru 21, toplama mı, birleştirme mi? Çıktı ne olur?
+1 | İşlem soldan sağa gider. 5 artı 8'de iki taraf da sayı, 13 olur. Sonra metin gelir, 13Java. || 5 + 8 = 13, sonra metin
+2 | Burada metin başta. `"Java"` artı 5, Java5 olur, 8 de metne eklenir: Java58. || Metinden sonra toplama yok
+3 | Parantez önce hesaplanır, 13 bulunur ve metne eklenir. || Önce parantez
+= | Çıktı: 13Java, Java58, Java13.
+= | Kural: artı işareti, metin görene kadar toplar. Metinden sonra yalnızca yan yana ekler. || Metinden önce: toplar\nMetinden sonra: ekler
+# 22
+? Soru 22, çarpma ile metin. Çıktı ne olur?
+1 | Çarpma toplamadan önce yapılır: 4 çarpı 6, 24. Sonra TL eklenir. || * önce, + sonra
+2 | Metin başta olsa da çarpmanın önceliği değişmez. Yine önce 24 bulunur, sonra eklenir.
+= | Çıktı 24TL ve TL24.
+= | Önceki soruyla karıştırma: metinden sonra artı ekleme yapar, ama çarpma her zaman önce hesaplanır. || TL + 4 * 6 → TL24, TL46 değil
+# 23
+? Soru 23, karışık birleştirme. Çıktı ne olur?
+~1 | Önce çarpmaya bak: 2 çarpı 5, 10. Gerisi soldan sağa. || 2 * 5 = 10
+~1 | 1 artı 2, 3. A harfi gelince metin başlar: 3A. || 3A
+~1 | Bundan sonra 3 ve 4 toplanmaz, yan yana eklenir: 3A34. || 3A34
+1 | Sonra B, en sonda da 10. || 3A34B10
+= | Çıktı 3A34B10.
+= | En sık hata 3 ile 4'ü toplayıp 7 yazmak. Metin başladıktan sonra artı toplamaz. || 3A7B10 değil
+# 24
+? Soru 24, önce ve sonra artırma. Çıktı ne olur?
+1 > a=7,b=4 | `a` 7, `b` 4.
+~2 | `a++`: önce eski değer kullanılır, 7. Sonra `a` 8 olur. || a++ → 7 (sonra a = 8)
+~2 | `++b`: önce artar, sonra kullanılır. `b` 5 olur ve 5 kullanılır. || a++ → 7 (sonra a = 8)\n++b → 5 (b = 5)
+2 > a=8,b=5,c=12 | `c`, 7 artı 5, yani 12.
+3 | Üç değer yan yana yazılır.
+= | Çıktı 8, 5, 12.
+= | İşaret arkadaysa önce kullan sonra artır, öndeyse önce artır sonra kullan. || a++: önce kullan\n++a: önce artır
+# 25
+? Soru 25, zincirleme artırma ve azaltma. Çıktı ne olur?
+1 > p=2,q=6,r=9 | `p` 2, `q` 6, `r` 9.
+~2 | Soldan başla. `p++` 2 değerini verir, `p` 3 olur. || p++ → 2 (p = 3)
+~2 | `r--` 9 değerini verir, `r` 8 olur. || p++ → 2 (p = 3)\nr-- → 9 (r = 8)
+~2 | `q` 6, çıkarılacak. `++p` ise 3'ü önce 4 yapar ve 4 verir. || p++ → 2, r-- → 9\nq → 6, ++p → 4
+2 > p=4,q=6,r=8,s=9 | 2 artı 9 eksi 6 artı 4, 9 eder. || 2 + 9 - 6 + 4 = 9
+3 | Sırayla `p`, `q`, `r`, `s` yazılır.
+= | Çıktı 4, 6, 8, 9.
+= | Aynı değişken iki kez geçiyorsa ikinci kullanımda güncel değeri al. Buradaki `++p`, 2'den değil 3'ten başlar. || ++p: 3 → 4
+# 26
+? Soru 26, peş peşe yazdırma. Çıktı ne olur?
+1 > x=5 | `x` 5.
+2 > x=6 | `x++` önce eski değeri yazdırır: 5. Sonra `x` 6 olur.
+3 | Şimdi `x`'in kendisi yazılır: 6.
+4 > x=7 | `++x` önce artırır, 7 yapar, 7 yazılır.
+5 > x=6 | `x--` eski değeri yazdırır, yine 7. Sonra `x` 6'ya düşer.
+6 | Son değer 6.
+= | Çıktı 5, 6, 7, 7, 6.
+= | İki kez 7 çıkması tuzak gibi durur ama doğru: `x--` azaltmadan önceki değeri verir. || x-- → önce yaz, sonra azalt
+# 27
+? Soru 27, tekli işaretler. Çıktı ne olur?
+~1 | Artı ve eksiler arasında boşluk var. Bunlar artırma ya da azaltma değil, sayının işareti. || + - boşluklu: işaret
+~1 | 6'dan sonra artı, eksi, artı 2 var: yani 6 artı, eksi 2. Bu 4 eder. || 6 + (-2) = 4
+1 > s=7 | Sonra eksi eksi 3, yani artı 3. 4 artı 3, 7. || 6 + (-2) - (-3) = 7
+2 | `s` yazılır.
+= | Çıktı 7.
+= | Boşluk olmasaydı `--` azaltma operatörü sayılırdı ve kod derlenmezdi. || - - 3 ile --3 aynı değil
+# 28
+? Soru 28, tam sayı bölmesi. Çıktı ne olur?
+1 | `int` bölü `int` yine `int`'tir. 17 bölü 5, 3.4 eder ama ondalık atılır: 3. || int / int → int
+2 | Mod kalanı verir: 15 çıkar, 2 kalır.
+3 | 5.0 bir `double`. Bir taraf `double` olunca sonuç da `double`: 3.4. || int / double → double
+4 | Parantez önce: 17 bölü 5, `int` olarak 3. `double`'a sonra çevriliyor, kaybolan ondalık geri gelmez: 3.0. || Önce bölme, sonra çevirme
+= | Çıktı 3, 2, 3.4 ve 3.0.
+= | Son satır en çok yanılınan yer. Doğru ondalık sonucu almak için bölmeden önce çevirmek gerekir. || (double) 17 / 5 → 3.4\n(double) (17 / 5) → 3.0
+# 29
+? Soru 29, sıfıra bölme. Çıktı ne olur?
+1 | 8.0 `double` olduğu için sıfıra bölmek hata vermez, sonuç sonsuz olur. || double / 0 → Infinity
+2 | Ekrana `Infinity` yazılır.
+~3 | Burada 8 de 0 da `int`. `int` bölmede sıfıra bölme yasaktır. || int / 0 → ArithmeticException
+3 | Program burada istisna fırlatır ve durur. Sonucun `float`'a atanacak olması fark etmez, bölme önce yapılır.
+~4 | Son satıra hiç gelinmez.
+= | Çıktı: önce `Infinity`, sonra `ArithmeticException` mesajı.
+= | Bu derleme hatası değil, çalışma zamanı hatasıdır. Bu yüzden ilk satırın çıktısı ekranda kalır. || Derlenir, çalışırken durur
+# 30
+? Soru 30, atama operatörleri. Çıktı ne olur?
+1 > a=10 | `a` 10.
+2 > a=15 | 5 eklenir, 15.
+3 > a=12 | 3 çıkarılır, 12.
+4 > a=24 | 2 ile çarpılır, 24.
+5 > a=4 | 5'e bölünür. 4.8 eder ama `a` bir `int`, ondalık atılır: 4. || 24 / 5 = 4 (int)
+6 > a=1 | 4 mod 3, 1. || 4 % 3 = 1
+7 | `a` yazılır.
+= | Çıktı 1.
+= | Tuzak bölmede. Slaytta sonuç ondalıklı gibi yazıyor, ama iki taraf da `int` ise sonuç `int` kalır. || int /= int → int
+# 31
+? Soru 31, işlem önceliği. Çıktı ne olur?
+1 | Önce çarpma: 3 çarpı 5, 15. Sonra 2 eklenir: 17. || 2 + 15 = 17
+2 | Parantez her şeyden önce: 5 çarpı 5, 25. || 5 * 5 = 25
+~3 | Bölme ve mod aynı önceliktedir, soldan sağa yapılır. 12 bölü 4, 3. || 12 / 4 = 3
+3 | 3 mod 2, 1. En son çıkarma: 20 eksi 1, 19. || 3 % 2 = 1, 20 - 1 = 19
+= | Çıktı 17, 25, 19.
+= | Sıra şu: parantez, sonra çarpma, bölme ve mod, en son toplama ve çıkarma. || ( ) → * / % → + -
+# 32
+? Soru 32, kısa devrenin yan etkisi. Çıktı ne olur?
+1 > x=5 | `x` 5.
+2 x=5 > x=5 | `x > 10` yanlış. `&&` olduğu için sağ tarafa hiç bakılmaz, yani `++x` çalışmaz. || false && → ++x çalışmaz
+3 | `x` hâlâ 5.
+4 x=5 > x=6 | Bu kez `||` var. İlk koşul yanlış olunca ikinciye bakmak gerekir, `++x` çalışır ve `x` 6 olur. || false || → ++x çalışır
+5 | 6 yazılır.
+= | Çıktı 5 ve 6.
+= | `if`'in gövdesi boş ama koşulun kendisi `x`'i değiştirebilir. Koşuldaki artırmaları gözden kaçırma. || Koşuldaki ++x de çalışır
+# 33
+? Soru 33, üçlü operatör. Çıktı ne olur?
+1 > a=12,b=20 | `a` 12, `b` 20.
+2 | Soru işaretinden önce koşul var: 12, 20'den büyük mü? Hayır. O yüzden iki noktadan sonraki metin alınır. || koşul ? doğruysa : yanlışsa
+3 | a büyük değil yazılır.
+4 | 12 çift sayı, koşul doğru. İki noktadan önceki işlem yapılır: 12 bölü 2, 6. || true → a / 2
+= | Çıktı: a büyük değil, altında 6.
+= | Doğruysa soldaki, yanlışsa sağdaki. İkisinden yalnızca biri hesaplanır. || true → sol\nfalse → sağ
+# 34
+? Soru 34, XOR ile yer değiştirme. Çıktı ne olur?
+1 > a=4,b=9 | `a` 4, `b` 9. İkilik tabanda 0100 ve 1001. || 4 = 0100\n9 = 1001
+2 > a=13 | XOR, bitler farklıysa 1 verir. Sonuç 1101, yani 13. || 0100 ^ 1001 = 1101 = 13
+3 > b=4 | 13 ile 9'un XOR'u 0100, yani 4. `b` artık `a`'nın eski değeri. || 1101 ^ 1001 = 0100 = 4
+4 > a=9 | 13 ile 4'ün XOR'u 1001, yani 9. || 1101 ^ 0100 = 1001 = 9
+5 | Değerler yer değiştirmiş oldu.
+= | Çıktı 9 ve 4.
+= | Bu üç satır bir kalıptır: geçici değişken kullanmadan iki sayının yerini değiştirir. || Üç XOR = yer değiştirme
+# 35
+? Soru 35, `int` taşması. İki satır aynı şeyi mi yazar?
+~1 | Çarpma soldan sağa yapılır. 24, 60, 60 ve 1000'in çarpımı 86 milyon 400 bin, `int`'e sığar.
+1 | Son çarpan 30L, yani `long`. Son işlem `long` yapıldığı için sonuç doğru çıkar. || 30L → long çarpma
+2 | İkinci satırda her şey `int`. Sonuç yaklaşık 2 milyar 147 milyon olan sınırı aşar ve taşar, negatif bir sayı çıkar. || int sınırı: 2.147.483.647
+= | Çıktıda ilk satır doğru sonuç, ikinci satır negatif bir sayı.
+= | Sınavda bu sayıları ezberlemen gerekmez. Bilmen gereken, `int` taşınca hata vermez, sessizce yanlış sonuç üretir. || Taşma hata vermez
+# 36
+? Soru 36, `byte` ve tür dönüşümü. Çıktı ne olur?
+= | Bu kod derlenmez. Hata 4. satırda.
+= | 2. satırdaki `b += 5` sorunsuz, çünkü `+=` sonucu kendisi `byte`'a çevirir. || b += 5 → derlenir
+= | 4. satırda `b + 5` işleminin sonucu `int` olur. `int`'i `byte`'a doğrudan atamak veri kaybı riski taşır, derleyici izin vermez. || b + 5 → int
+= | Doğrusu, sonucu açıkça `byte`'a çevirmek. || Doğrusu: b = (byte) (b + 5);
+= | Hata derlemede olduğu için ilk yazdırma da çalışmaz, ekrana hiçbir şey gelmez. || Doğrusu: b = (byte) (b + 5);
+# 37
+? Soru 37, `float` tanımı. Çıktı ne olur?
+= | Derlenmez. Hata ilk satırda.
+= | Java'da 3.8 gibi ondalıklı bir sabit `double` sayılır. 64 bitlik değer 32 bitlik `float`'a kendiliğinden sığdırılmaz. || 3.8 → double
+= | Doğrusu sonuna f koymak. || Doğrusu: float f = 3.8f;
+# 38
+? Soru 38, yerel değişken. Çıktı ne olur?
+= | 0 yazmasını bekleyebilirsin ama kod derlenmez. Hata 2. satırda.
+= | `say`, `main` içinde tanımlı, yani yerel değişken. Yerel değişkenin varsayılan değeri yoktur. || Yerel değişken: varsayılan yok
+= | Doğrusu, kullanmadan önce değer vermek. || Doğrusu: int say = 0;
+= | Sınıf alanları ve dizi elemanları ise otomatik 0 alır. Farkı karıştırma. || Doğrusu: int say = 0;
+# 39
+? Soru 39, `final` değişken. Çıktı ne olur?
+~1 | `final`, değeri bir kez atanabilen değişken demek. Burada henüz değer yok.
+2 > x=20 | İlk atama burada yapılıyor, bu serbest. || İlk atama: serbest
+3 | 20 yazılır.
+= | Çıktı 20. Kod sorunsuz derlenir.
+= | Değerin bildirimle aynı satırda verilmesi şart değil. Ama ikinci kez değer atansaydı derleme hatası olurdu. || İkinci atama: derleme hatası
+# 40
+? Soru 40, `==` ve `equals`. Çıktı ne olur?
+1 | `s1` bir sabit metni gösteriyor.
+2 | `s2` aynı sabit metin. Java aynı sabitler için tek nesne kullanır, ikisi aynı yeri gösterir. || s1 ve s2 → aynı nesne
+3 | `new` ise her zaman yeni bir nesne oluşturur. İçerik aynı, nesne farklı. || s3 → ayrı nesne
+4 | `==` nesnenin aynı olup olmadığına bakar. `s1` ile `s2` aynı nesne: `true`.
+5 | `s1` ile `s3` farklı nesneler: `false`.
+6 | `equals` içeriğe bakar. İçerik aynı: `true`.
+= | Çıktı `true`, `false`, `true`.
+= | Metin karşılaştırırken doğrusu `equals` kullanmaktır. || ==: aynı nesne mi\nequals: içerik aynı mı
+# 41
+? Soru 41, StringBuffer. Çıktı ne olur?
+1 | İçinde Kalem yazan bir StringBuffer oluşturulur.
+2 | 0 numaralı karakter K. Yerine S yazılır: Salem. || 0:K 1:a 2:l 3:e 4:m
+3 | 4 numaralı karakter m. Yerine n yazılır: Salen. || 0:S 1:a 2:l 3:e 4:n
+4 | Sonuç yazdırılır.
+= | Çıktı Salen.
+= | İndeks 0'dan başlar, 4 beşinci harftir. StringBuffer yerinde değiştirilebilir, `String` değiştirilemez. || StringBuffer: değiştirilebilir\nString: değiştirilemez
+# 42
+? Soru 42, `if` ve `else if` sırası. Çıktı ne olur?
+1 | `not` 85.
+2 | İlk koşul: 85, 50'den büyük eşit mi? Evet.
+3 | Geçti yazılır.
+~4,5 | İlk doğru koşuldan sonra gerisine bakılmaz. 85 burayı da sağlardı ama buraya hiç gelinmez. || İlk doğru koşul kazanır
+= | Çıktı yalnızca Geçti.
+= | Koşullar yanlış sıralanmış. Büyük sınır önce yazılmalıydı: önce 80, sonra 50. || Önce >= 80, sonra >= 50
+# 43
+? Soru 43, süslü parantezsiz `if`. Çıktı ne olur?
+1 > x=3 | `x` 3.
+2 x=3 | 3, 5'ten büyük değil, koşul yanlış.
+~3 | Süslü parantez yoksa `if`'e yalnızca ilk satır bağlıdır. A atlanır. || Parantez yok → tek satır bağlı
+4 | B satırı içeride gibi duruyor ama `if`'e bağlı değil, yazılır.
+5 | C de yazılır.
+= | Çıktı B ve C.
+= | Java girintiye bakmaz, parantezlere bakar. Girintiye aldanma. || Girinti Java için anlamsız
+# 45
+? Soru 45, `for` koşulu 0. Çıktı ne olur?
+= | Derlenmez. Hata ilk satırda, döngünün koşulunda.
+= | Java'da koşul `boolean` olmak zorundadır. 0 ise bir `int`. || Koşul: boolean olmalı
+= | C dilinde 0 yanlış sayılırdı, Java'da sayılmaz. Doğrusu bir karşılaştırma yazmaktır. || Doğrusu: for (int i = 0; i < 5; i++)
+# 46
+? Soru 46, `for`'dan sonra noktalı virgül. Çıktı ne olur?
+~1 | `i` döngünün dışında tanımlanmış, bu yüzden döngüden sonra da kullanılabilir.
+~2 | Satırın sonunda noktalı virgül var. Döngünün gövdesi boş, yani döngü yalnızca `i`'yi artırır. || ; → gövde boş
+2 > i=4 | `i` 0, 1, 2, 3 olur. 4'te koşul bozulur ve döngü biter, `i` 4 kalır.
+3 i=4 | Yazdırma döngüye bağlı değil, bir kez çalışır.
+= | Çıktı 4.
+= | 0, 1, 2, 3 yazma. Noktalı virgül yüzünden `println` döngünün içinde değil. || println döngü dışında
+# 47
+? Soru 47, `while` ve üçlü operatör. Çıktı ne olur?
+1 > i=1 | `i` 1.
+3 i=1 | 1 tek sayı, koşul yanlış, iki noktadan sonraki yıldız yazılır. || çift: +  tek: *
+4 i=1 > i=2 | `i` artar.
+3 i=2 | 2 çift, artı yazılır.
+3 i=3 | 3 tek, yıldız.
+3 i=7 | Böyle sırayla gider. Son turda `i` 7, yıldız yazılır.
+2 i=8 | `i` 8 olunca döngü biter.
+= | Çıktı: yıldız, artı, yıldız, artı, yıldız, artı, yıldız.
+= | 7 sembol var: 4 yıldız, 3 artı. Tek sayıyla başlayıp tek sayıyla bittiği için yıldız bir fazla. || 1..7: 4 tek, 3 çift
+# 48
+? Soru 48, `while` içinde `i++`. Çıktı ne olur?
+1 > i=0 | `i` 0.
+2 i=0 > i=1 | `i++` karşılaştırmaya eski değeri verir: 0, 3'ten küçük, doğru. Hemen ardından `i` 1 olur. || 0 < 3 → true, sonra i = 1
+3 i=1 | Gövdeye artmış değer girer, 1 yazılır.
+2 i=1 > i=2 | 1, 3'ten küçük, `i` 2 olur.
+3 i=2 | 2 yazılır.
+2 i=2 > i=3 | 2, 3'ten küçük, `i` 3 olur.
+3 i=3 | 3 yazılır.
+2 i=3 > i=4 | Şimdi 3, 3'ten küçük mü? Hayır, döngü biter. Ama `i++` yine çalıştı ve `i` 4 oldu. || 3 < 3 → false, yine de i = 4
+5 i=4 | Son değer yazılır.
+= | Çıktı: 1, 2, 3 ve son 4.
+= | İki tuzak: 0 hiç yazılmaz, ve koşul yanlış çıksa da artırma yapılır. || Koşul yanlış olsa da i artar
+# 49
+? Soru 49, `do-while` en az bir kez. Çıktı ne olur?
+1 > x=10 | `x` 10.
+3 x=10 | `do-while` koşula bakmadan girer, 10 yazılır.
+4 x=10 > x=11 | `x` 11 olur.
+5 x=11 | Koşul şimdi kontrol edilir: 11, 5'ten küçük değil. Döngü biter.
+6 x=11 | Son değer yazılır.
+= | Çıktı 10, altında Son: 11.
+= | Aynı kod `while` ile yazılsaydı gövde hiç çalışmaz, yalnızca Son: 10 yazılırdı. || while olsaydı: Son: 10
+# 50
+? Soru 50, geriye sayan döngü. Çıktı ne olur?
+1 > i=10 | `i` 10'dan başlar ve her turda 3 azalır.
+2 i=10 | 10 yazılır.
+2 i=7 | 7 yazılır.
+2 i=4 | 4 yazılır.
+2 i=1 | 1 yazılır, çünkü 1 hâlâ 0'dan büyük.
+1 i=1 | Sıradaki değer eksi 2. 0'dan büyük değil, döngü biter. || -2 > 0 → false
+= | Çıktı 10, 7, 4, 1, aynı satırda.
+= | Koşul 0'dan büyük olması. Eksi 2 yazılmaz. || Eksi değer yazılmaz
+# 51
+? Soru 51, iç içe döngüyle üçgen. Çıktı ne olur?
+1 > i=1 | Dış döngü satırları sayar, `i` 1.
+3 i=1,j=1 | İç döngü `i` kadar döner. İlk satırda bir yıldız. || i. satırda i yıldız
+4 i=1 | Boş `println` alt satıra geçirir.
+1 > i=2 | `i` 2.
+3 i=2,j=1 | Bir yıldız,
+3 i=2,j=2 | ve yanına bir tane daha.
+4 i=2 | Alt satıra geçilir.
+1 > i=3 | `i` 3.
+3 i=3,j=1 | Bir,
+3 i=3,j=2 | iki,
+3 i=3,j=3 | üç yıldız.
+4 i=3 | Satır biter, dış döngü de biter.
+= | Çıktı: 1, 2 ve 3 yıldızlı üç satır.
+= | Yıldızları `print` yan yana dizer, satırı `println` bitirir. İkisi yer değiştirirse şekil bozulur. || print: yan yana\nprintln: satır sonu
+# 52
+? Soru 52, iç döngüde `break`. Çıktı ne olur?
+1 > i=1 | `i` 1.
+4 i=1,j=1 | `j` 1, 2 değil. 1-1 yazılır.
+3 i=1,j=2 | `j` 2 olunca `break` çalışır ve iç döngü biter. || break → yalnızca iç döngü biter
+1 > i=2 | Dış döngü devam eder, `i` 2.
+4 i=2,j=1 | `j` yeniden 1'den başlar, 2-1 yazılır.
+3 i=2,j=2 | Yine `break`.
+1 > i=3 | `i` 3.
+4 i=3,j=1 | 3-1 yazılır.
+3 i=3,j=2 | `break`, ardından dış döngü de tamamlanır.
+= | Çıktı üç satır: 1-1, 2-1, 3-1.
+= | `break` yalnızca içinde bulunduğu döngüyü bitirir. Bütün program ya da dış döngü durmaz. || break: en içteki döngü
+# 53
+? Soru 53, `continue` ve toplam. Çıktı ne olur?
+1 > t=0 | `t` 0.
+5 i=1 > t=1 | `i` 1. 3'e bölünmez, 8 değil, toplama eklenir: 1.
+5 i=2 > t=3 | `i` 2, `t` 3.
+3 i=3 | `i` 3, 3'e bölünür. `continue` ile tur atlanır, toplanmaz. || 3 atlanır
+5 i=4 > t=7 | `i` 4, `t` 7.
+5 i=5 > t=12 | `i` 5, `t` 12.
+3 i=6 | 6 da atlanır. || 3 ve 6 atlanır
+5 i=7 > t=19 | `i` 7, `t` 19.
+4 i=8 | `i` 8 olunca `break` döngüyü bitirir. 8 eklenmez, 9 ve 10'a hiç gelinmez. || 8'de döngü biter
+7 t=19 | Toplam yazılır.
+= | Çıktı 19.
+= | Toplanan sayılar 1, 2, 4, 5 ve 7. `continue` turu atlar, `break` döngüyü bitirir. || 1 + 2 + 4 + 5 + 7 = 19
+# 54
+? Soru 54, basamak toplamı. Çıktı ne olur?
+1 > n=472,t=0 | `n` 472, `t` 0.
+3 n=472 > t=2 | Mod 10 son basamağı verir: 2. `t` 2 olur. || 472 % 10 = 2
+4 n=472 > n=47 | 10'a bölmek son basamağı atar: 47. || 472 / 10 = 47
+3 n=47 > t=9 | Son basamak 7, `t` 9.
+4 n=47 > n=4 | `n` 4 olur.
+3 n=4 > t=13 | Son basamak 4, `t` 13.
+4 n=4 > n=0 | 4 bölü 10, `int` bölmede 0. || 4 / 10 = 0
+2 n=0 | `n` 0 olunca döngü biter.
+6 | `t` ve `n` yazılır.
+= | Çıktı 13 ve 0.
+= | `n` döngüde tükenir, sonunda 472 değil 0 olur. İlk değer lazımsa baştan saklanmalı. || n döngü sonunda 0
+# 55
+? Soru 55, sayıyı ters çevirme. Çıktı ne olur?
+1 > n=305,ters=0 | `n` 305, `ters` 0.
+3 n=305 > ters=5 | 0 çarpı 10, artı son basamak 5. `ters` 5. || 0 * 10 + 5 = 5
+4 n=305 > n=30 | Son basamak atılır, `n` 30.
+3 n=30 > ters=50 | 5 çarpı 10, artı 0. `ters` 50. || 5 * 10 + 0 = 50
+4 n=30 > n=3 | `n` 3.
+3 n=3 > ters=503 | 50 çarpı 10, artı 3. `ters` 503. || 50 * 10 + 3 = 503
+4 n=3 > n=0 | `n` 0 olur,
+2 n=0 | döngü biter.
+6 | Sonuç yazılır.
+= | Çıktı 503.
+= | 10 ile çarpmak eski basamakları bir sola kaydırır, yeni basamak sağa eklenir. || ters * 10 + son basamak
+# 56
+? Soru 56, faktöriyel. Çıktı ne olur?
+1 > f=1 | `f` 1'den başlar. 0 olsaydı çarpım hep 0 kalırdı. || Çarpımda başlangıç: 1
+3 i=5 > f=5 | `i` 5, `f` 5.
+3 i=4 > f=20 | `i` 4, `f` 20.
+3 i=3 > f=60 | `i` 3, `f` 60.
+3 i=2 > f=120 | `i` 2, `f` 120.
+2 i=2 | `i` 1 olunca koşul yanlış, döngü biter. 1 ile çarpmamak sonucu değiştirmez.
+4 f=120 | Sonuç yazılır.
+= | Çıktı 120, yani 5 faktöriyel.
+= | Toplamada başlangıç 0, çarpmada 1 alınır. || Toplam: 0'dan\nÇarpım: 1'den
+# 57
+? Soru 57, OBEB döngüsü. Çıktı ne olur?
+1 > a=12,b=18,obeb=1 | `a` 12, `b` 18. `obeb` 1'den başlar, çünkü 1 her sayıyı böler.
+4 i=1 > obeb=1 | `i` 1 ikisini de böler.
+4 i=2 > obeb=2 | `i` 2 de ikisini böler, `obeb` 2.
+4 i=3 > obeb=3 | `i` 3 de böler, `obeb` 3.
+4 i=6 > obeb=6 | 4 ve 5 ikisini birden bölmez. 6 böler, `obeb` 6 olur.
+3 i=12 | Kalan sayılar da denenir. Son turda `i` 12: 12'yi böler ama 18'i bölmez, `obeb` 6 kalır.
+5 | Şimdi OBEB ve OKEK yazılır. OKEK, iki sayının çarpımı bölü OBEB: 216 bölü 6, 36. || OKEK = a * b / OBEB
+= | Çıktı 6 ve 36.
+= | Her ortak bölen öncekinin üstüne yazılır. En son yazılan en büyüğüdür. || Son ortak bölen = en büyüğü
+# 58
+? Soru 58, `try`, `catch`, `finally`. Çıktı ne olur?
+2 | `try` bloğu başlar, A yazılır.
+3 | `int` sıfıra bölünüyor, `ArithmeticException` fırlar. || 5 / 0 → istisna
+~4 | `try`'ın kalanı atlanır, B yazılmaz.
+6 | Akış uygun `catch`'e geçer, C yazılır.
+8 | `finally` hata olsa da olmasa da çalışır, D yazılır. || finally: her durumda
+10 | Hata yakalandığı için program durmaz, E yazılır.
+= | Çıktı A, C, D, E.
+= | Hata olmasaydı C yazılmaz, B yazılırdı: A, B, D, E. || Hatasız olsaydı: A B D E

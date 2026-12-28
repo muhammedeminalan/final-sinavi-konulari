@@ -1,0 +1,375 @@
+2.2 | Birinci konu: Java programlama diline giriş.
+2.3
+2.4 | Kod yazmadan önce problemin ne olduğu netleşir.
+2.5
+2.6
+2.7
+2.8 | Kısıt, örneğin süre, bütçe ya da kullanılacak sistemdir.
+2.9
+2.10 = Girdiler, yani çalışılacak veriler, ve çıktılar, yani istenen sonuçlar | Not hesabında girdi vize ve final, çıktı ortalamadır.
+2.11
+2.12
+2.13 | Sözde kod, algoritmayı Türkçe cümlelerle yazmaktır. Akış şeması aynı şeyi şekille gösterir.
+2.14
+2.15 | Kod yazmak ancak dördüncü adım. Sırayı soran bir soruda bunu unutma.
+2.16
+2.17
+2.18
+2.19 | Altı adımın sırası: gereksinim, analiz, tasarım, uygulama, test, bakım.
+2.20
+2.21
+2.22 | İkisi birden. Tek başına dil demek eksik kalır.
+2.23 | Üst düzey, insan diline yakın demek. Sağlam, hataya dayanıklı demek.
+2.24 | Yıl ve şirket sorulabilir: 1995, Sun Microsystems. Bugün Oracle'ın.
+2.25
+2.26
+2.27 | Kısaca ad değişikliğinin sebebi, Oak adının başka bir şirkete ait olmasıydı.
+2.28
+2.29 | Yani Windows da bir platformdur, Java'nın kendisi de.
+2.30 | JRE programı çalıştıran ortam, API ise hazır sınıflar topluluğudur.
+2.31
+2.32
+2.33
+2.34 | Bilgisayara kurulup tek başına çalışan programlar. Slaytlardaki formlar bu türdendir.
+2.35
+2.36 | Kod sunucuda çalışır, tarayıcıya hazır sayfa gelir.
+2.37 = Günümüzde web uygulamaları için Servlet, JSP, Struts, Spring, Hibernate ve JSF gibi teknolojiler kullanılmaktadır | Listeden en az iki üçünü aklında tut, Spring en bilineni.
+3.1
+3.2 | Dağıtık yapı, işin birden çok sunucuya bölünmesi demek.
+3.3 | Yük dengeleme, gelen isteklerin sunuculara paylaştırılmasıdır.
+3.4 | Kurumsal uygulama denince aklına EJB gelsin.
+3.5
+3.6
+3.7 | Dört tür böylece tamam: masaüstü, web, kurumsal, mobil.
+3.8
+3.9
+3.10 | Bellekte değer koyduğun bir kutu gibi düşün.
+3.11 | Tür, kutuya ne konabileceğini söyler. `int` kutusuna metin konmaz.
+3.12
+3.13
+3.14
+3.15
+3.16 = vary ve able kelimelerinin birleşiminden oluşur, yani değeri değiştirilebilir | Vary değişmek, able yapılabilir demek.
+3.17 | Şekilde 20 değeri, bellekte ayrılmış alanın içinde duruyor. Değişken adı o alanın etiketidir.
+3.18
+3.19 | Tanımlanmamış bir ad kullanılırsa kod derlenmez.
+3.20 | Önce tür, sonra ad: `int say`.
+3.21 | Buradaki eşittir karşılaştırma değil, atamadır. Sağdaki değer soldaki değişkene konur.
+3.22 | Kâğıtta en kolay unutulan işaret noktalı virgül.
+3.23
+3.24 r1 | Genel yazım: veri tipi, değişken adı, noktalı virgül.
+3.24 r2 | Yalnızca bildirim: `int say`.
+3.24 r3 | Bildirim ve ilk değer birlikte: `int say = 25`.
+3.25 | Aynı türden birkaç değişken virgülle ayrılarak tek satırda tanımlanabilir. Tür yalnızca bir kez, en başta yazılır.
+3.26
+3.27
+3.28
+4.1 | Kısacası yerel değişken, tanımlandığı metodun dışında yoktur.
+4.2 5 | `say`, `main` metodunun içinde tanımlanmış. Bu yüzden yerel değişken.
+4.2 6 | Aynı metodun içinde kullanılabiliyor. Başka bir metotta kullanılsaydı derleme hatası olurdu.
+4.3 | Sınıfın içinde ama metotların dışında tanımlanır. Her nesnenin kendi kopyası olur.
+4.4 | `static` değişken sınıfa aittir, bütün nesneler aynı kopyayı paylaşır.
+4.5
+4.6
+4.7 | Bu yüzden her değişkenin türünü yazmak zorundasın.
+4.8
+4.9 | İlkel türler değerin kendisini tutar ve sekiz tanedir.
+4.10 | Tablo sorulabilir. `boolean` 1 bit, `byte` 8 bit.
+4.10 | `char` ve `short` 16 bit.
+4.10 | `int` ve `float` 32 bit, `long` ve `double` 64 bit.
+4.11 = 1 byte, 8 bit eder | 32 bitlik `int` bu yüzden 4 byte yer kaplar.
+4.12 | Bunlar değerin kendisini değil, nesnenin adresini tutar.
+4.13
+4.14
+4.15 | `String` büyük harfle başlar, çünkü bir sınıftır. İlkel tür sanma.
+4.16
+4.17 | Şema bütün türleri bir arada gösteriyor. Solda ilkel, sağda ilkel olmayan türler var.
+4.17 | İlkeller sayısal ve sayısal olmayan diye ikiye ayrılıyor. Sayısal olmayanlar `boolean` ve `char`.
+4.17 | Sayısallar da tam sayı ve ondalıklı diye ayrılıyor. `float` ile `double` ondalıklı olanlar.
+4.18
+4.19 = Bütün veri türlerini tanımlayıp yazdıran örnek program, birinci videoda Soru 1'de.
+5.1
+5.2 r2 | Aritmetik operatörler: toplama, çıkarma, çarpma, bölme ve mod. Mod, bölümden kalanı verir.
+5.2 r3 | Atama operatörleri. `+=` gibi olanlar işlemi yapıp sonucu aynı değişkene yazar.
+5.2 r4 | İlişkisel operatörler iki değeri karşılaştırır, sonuç `true` ya da `false` olur.
+5.2 r5 | Mantıksal operatörler: ve, veya, değil.
+5.2 r6 | Tekli operatörler tek değerle çalışır. `++` bir artırır, `--` bir azaltır.
+5.2 r7 | Bit düzeyindeki operatörler sayıların ikilik basamakları üzerinde çalışır. Örneği birinci videoda Soru 34'te.
+5.3
+5.4
+5.5 | Operand işleme giren değer, operatör işlemin işaretidir.
+5.6 = Örnek: x eşittir a artı b artı c. Burada a, b, c operandlar, artı operatördür.
+5.7 | Şekilde operandlar yukarıda, operatörler aşağıda gösterilmiş. İkisi birlikte ifadeyi oluşturuyor.
+5.8
+5.9
+5.10 | Yazılış sırası değil, öncelik belirler.
+5.11
+5.12
+5.13 | Slaytta geçiyor ama Java'da üs alma operatörü yoktur. Kodda `Math.pow` kullanılır.
+5.14 = Üç: çarpma, bölme ve modül | Üçü aynı önceliktedir, soldan sağa yapılır.
+5.15 = Dört: toplama ve çıkarma
+5.16 = Örnek: 2 artı 3 çarpı 5. Önce çarpma yapılır, 15. Sonra toplama, 17. | 25 yazan, soldan sağa gidip önceliği unutmuş demektir.
+5.17
+5.18
+5.19 = Genel biçim: değişken, operatör, eşittir, değer
+5.20 r2 | `a += b`, `a = a + b` ile aynıdır.
+5.20 r3 | `a -= b`, `a`'dan `b`'yi çıkarır.
+5.20 r4 | `a *= b`, `b` ile çarpar.
+5.20 r5 | `a /= b`, `b`'ye böler. Slaytta sonuç ondalıklı yazıyor, ama iki taraf da `int` ise sonuç yine `int` olur.
+5.20 r6 | Taban bölme. Bu operatör Java'da yok, Python'dan. Java'da çift bölü yorum satırı başlatır.
+5.20 r7 | `a %= b`, kalanı `a`'ya yazar.
+5.20 r8 | Üs alma. Bu da Java'da yok. Sözel soruda slaytı bil, kodda kullanma.
+6.1
+6.2
+6.3
+6.4
+6.5
+6.6
+6.7
+6.8 | Koşula göre hangi kodun çalışacağını seçer.
+6.9
+6.10
+6.11 | Aynı kodu tekrar tekrar çalıştırır.
+6.12
+6.13
+6.14
+6.15
+6.16 | Akışı bulunduğu yerden başka bir yere taşır.
+6.17 = `break`: döngüyü sonlandırmak için kullanılır
+6.18 = `continue`: döngü içerisinde atlama işlemlerinde kullanılır | Üç grup: karar verme, döngü, atlama. Hangi ifade hangi grupta diye sorulabilir.
+6.19
+6.20
+6.21 = Yaygın operatörler. Dönen değer true ya da false olur.
+6.22 | Eşitlik iki eşittirle sorulur, eşit değil ünlem ve eşittirle. Tek eşittir atamadır, koşulda kullanma.
+6.22 | Küçük, büyük, küçük eşit, büyük eşit. Eşittir işareti her zaman sağda yazılır.
+6.23
+6.24
+6.25
+6.26
+6.27
+6.28 1 | Parantez içindeki koşul doğruysa,
+6.28 2,3 | süslü parantezin içindeki satırlar çalışır. Yanlışsa atlanır.
+6.29
+6.30 1,2,3 | Koşul doğruysa ilk blok,
+6.30 5,6,7 | yanlışsa `else` bloğu çalışır. İkisinden biri mutlaka çalışır.
+7.1
+7.2 1,2,3 | Önce ilk koşula bakılır.
+7.2 5,6,7 | O yanlışsa ikinciye geçilir.
+7.2 9,10,11 | Hiçbiri tutmazsa `else` çalışır. İlk doğru koşuldan sonrasına bakılmaz.
+7.3 = Örnekler. Çözümleri bu videonun sonunda.
+7.4
+7.5
+7.6 | Üçü de Uygulama 10, 11 ve 13'te çözülüyor.
+7.7
+7.8 = Switch case ifadesi
+7.9
+7.10 | Slayt tek case çalışır diyor. Bu ancak `break` varsa doğru.
+7.11
+7.12
+7.13 1 | Parantez içindeki değer,
+7.13 2,3,4 | sırayla `case` değerleriyle karşılaştırılır. Eşleşen `case` çalışır ve `break` ile çıkılır.
+7.13 9,10 | Hiçbiri tutmazsa `default` çalışır.
+7.14 = Slayttaki örnek kod birinci videoda Soru 2'de. | `break` yazılmamış hâli de Soru 44'te.
+7.15
+7.16 = Birden fazla Boole ifadesini birleştirir. Sonuç true ya da false olur.
+7.17 r2 | Ve operatörü: her iki koşul da `true` ise `true` döndürür.
+7.17 r3 | Veya operatörü: en az bir koşul `true` ise `true` döndürür.
+8.1 = Bileşik koşullu ifadeler: a, b'den büyük ve a, c'den büyük
+8.2 1 | İki koşul `&&` ile bağlanır.
+8.2 2,3 | İkisi de doğruysa ilk blok,
+8.2 5,6,7 | biri bile yanlışsa `else` çalışır.
+8.3
+8.4 r2 | T doğru, F yanlış demek. İkisi de doğruysa sonuç doğru.
+8.4 r3 | Biri yanlışsa,
+8.4 r4 | hangisi olduğu fark etmez,
+8.4 r5 | sonuç yanlış. Dört satırın yalnızca birinde doğru çıkar.
+8.5 = Örnek 1 ve örnek 2 kodları birinci videoda Soru 3 ve 4'te.
+8.6
+8.7
+8.8 = Başka bir if veya else bloğunun içine bir if veya if else yerleştirebilirsiniz.
+8.9
+8.10 1,2,3 | Dıştaki koşul doğruysa bu bloğa girilir, içeride ikinci bir karar verilir.
+8.10 5,6,7 | Yanlışsa `else` tarafındaki karara geçilir.
+8.11
+8.12
+8.13
+8.14 | Bu örneğin kodu Uygulama 12'de.
+8.15 = if ve else if ile yazılışı | Slaytta elif yazıyor, o Python'da. Java'da `else if` yazılır.
+8.16 1,2,3 | Koşullar yukarıdan aşağıya denenir.
+8.16 5 | Sonda `else` kalanların hepsini karşılar.
+8.17
+8.18 | 1000'e kadar yüzde 10, 5000'e kadar 15, 10000'e kadar 20, üstü yüzde 25.
+8.19
+8.20
+8.21 = Formül: indirim tutarı, tutar çarpı indirim oranı
+9.1 = İndirimli toplam, tutar eksi indirim tutarı | Kodu Uygulama 14'te.
+9.2
+9.3 = Normal yıl 365 gün, artık yıl 366 gün, gerçekte ise yıl 365.242 gün | Artan küsurat her yıl birikir, artık yıl bu birikimi kapatmak için var.
+9.4
+9.5
+9.6 = Her 4 yılda bir gün eklenir
+9.7
+9.8 = 125 yılda bir günlük bir zaman hatası oluşur
+9.9 = Bu yüzden hatalı bir hesaplamadır | Tek kural 4'e bölünmek olunca takvim yavaş yavaş kayıyor.
+9.10
+9.11 = 365.242, 365 artı 0.25, eksi 0.01, artı 0.002 olarak yazılır
+9.12 = Yani 365, artı 4'te 1, eksi 100'de 1, artı 400'de 1 | Kural buradan çıkıyor: 4'e bölünen artık yıl, 100'e bölünen değil, 400'e bölünen yine artık yıl.
+9.13
+9.14
+9.15 4 | Scanner klavyeden okumak için oluşturulur.
+9.15 7 | Girilen yıl, `yil` değişkenine alınır.
+9.15 8 | Önce 100'e bölünüp bölünmediğine bakılır.
+9.15 9,10 | Bölünüyorsa 400'e de bakılır. O da tutarsa artık yıl.
+9.15 12,13 | 400'e bölünmüyorsa artık yıl değil.
+9.15 16,17 | 100'e bölünmeyen yıllarda 4'e bakılır.
+9.15 19,20 | O da olmazsa artık yıl değil. Dört yıl için çıktısı birinci videoda Soru 11'de.
+9.16
+9.17
+9.18 | Yani sonuç belli olduysa kalan koşula hiç bakılmaz.
+9.19 r2 | Tabloyu şöyle oku. İlk koşul doğruysa `||` için sonuç bellidir, kısa devre olur.
+9.19 r3 | İkinci durumda da aynı: `||` kısa devre yapar, `&&` ise ikinciye bakmak zorundadır.
+9.19 r4 | İlk koşul yanlışsa bu kez `&&` için sonuç bellidir: yanlış.
+9.19 r5 | Özet: `&&` ilk yanlışta, `||` ilk doğruda durur.
+9.20 = Slayttaki örnek kod birinci videoda Soru 5'te.
+10.1
+10.2
+10.3
+10.4
+10.5
+10.6
+10.7 | Tekrar sayısı belliyse `for`.
+10.8 1 | Parantezin içinde üç bölüm var: başlangıç, koşul, artırma ya da azaltma. Aralarına noktalı virgül konur, virgül değil.
+10.9
+10.10 | Başlangıç bir kez yapılır. Sonra koşula bakılır.
+10.10 | Doğruysa gövde çalışır, değer değişir ve yeniden koşula dönülür. Yanlış olunca döngü biter.
+10.11
+10.12
+10.13 | Tekrar sayısı belli değilse `while`.
+10.14 | Başlangıç döngüden önce, artırma gövdenin içinde yazılır. Artırmayı unutursan döngü hiç bitmez.
+10.15 1 | Parantezde yalnızca koşul var.
+10.16
+10.17 | Koşul en başta. İlk bakışta yanlışsa gövde hiç çalışmaz.
+11.1
+11.2
+11.3 | En az bir kez çalışması gerekiyorsa `do-while`.
+11.4 3 | Koşuldan sonra noktalı virgül var. `while` döngüsünde olmayan bu işaret burada zorunlu.
+11.5
+11.6 | Şemada önce gövde, sonra koşul geliyor. `while` ile farkı tam olarak bu sıra.
+11.7 = Slaytlardaki örnek kodlar birinci videoda Soru 6, 7 ve 8'de.
+11.8
+11.9
+11.10
+11.11
+11.12 = Java'da iki tür atlama ifadesi vardır: `break` ve `continue`.
+11.13
+11.14
+11.15
+11.16
+11.17 | `break` döngüden çıkar. `continue` yalnızca o turu atlar, döngü sürer.
+11.18 = `break` ve `continue` örnek kodları birinci videoda Soru 9 ve 10'da.
+11.19
+11.20 = Not ortalaması ve harf notu. Ortalama, vize çarpı 0.4, artı final çarpı 0.6.
+12.9 | Formda vize 78, final 95. Ortalama 88.2, harf notu AA.
+11.21
+11.22
+12.1 = Örnek: 6'nın bölenleri 1, 2 ve 3, toplamı 6. 28'inkiler 1, 2, 4, 7 ve 14, toplamı 28.
+12.10 | Formda 28 girilmiş, sonuç Mükemmel.
+12.2
+12.11 | Seçilen ürünler adetleriyle çarpılıp toplanıyor. Ekrandaki toplam 225.
+12.3
+12.4 = Tanım: a küçük b olmak üzere, OBEB en az 1, en çok a olabilir. OKEK en az b, en çok a çarpı b olabilir. | OBEB küçük sayıyı geçemez, OKEK büyük sayının altına inemez.
+12.5
+12.12 | Formda 12 ve 18 girilmiş. OBEB 6, OKEK 36.
+12.6
+12.7
+12.13 | Aralık 1 ile 20. Listede 2, 3, 5, 7, 11, 13, 17 ve 19 var. 1 yok, çünkü asal değil.
+12.8
+12.14 | Dizi listeleniyor, sıra numarası verilen eleman gösteriliyor, en büyük ve ortalama bulunuyor. Sonuçlar 30, 45 ve 24.4.
+12.15 = Hepsinin çözümü bu videonun sonunda, uygulamalar bölümünde.
+13.1 | İkinci konu: diziler.
+13.2
+13.3 = Konular: dizilerin bildirimi ve oluşturulması, referanslar, dizilerde sıralama, dizilerde arama ve çok boyutlu diziler.
+13.4
+13.5
+13.6
+13.7 | Data malzeme, işlem o malzemeyle yapılan iştir.
+13.8
+13.9
+13.10
+13.11
+13.12
+13.13 | Birden fazla değer tutan değişken, birazdan göreceğimiz dizidir.
+13.14
+13.15 | Tanımdaki anahtar kelime aynı tür. Bir dizide hem sayı hem metin tutulmaz.
+13.16 | Üç örnek var: tam sayı, ondalıklı ve `String` dizisi. Her satırdaki elemanların türü aynı.
+13.17
+13.18
+13.19 3 | On sayı için on ayrı değişken yazılmış. Yüz sayı olsaydı bu yol işe yaramazdı.
+13.20
+13.21
+13.22 | Üstte değerler, ortada indeks numaraları, altta erişim biçimi var. İndeks 0'dan başlıyor, on elemanın sonuncusu 9 numarada.
+13.23
+13.24
+13.25
+13.26 | İndeks her zaman tam sayıdır.
+13.27 | Bitişik olması, herhangi bir elemana doğrudan ulaşmayı sağlar.
+14.1 = Dizinin ismi S
+14.2 = Dizinin eleman sayısı 5, uzunluğu da 5'tir
+14.3
+14.4 = Dizinin ilk indeks numarası 0'dır | Bu yüzden 5 elemanlı dizide son indeks 4'tür.
+14.5 | RAM görselinde beş eleman art arda duruyor. Yanlarındaki etiketler 0'dan 4'e kadar indeksleri gösteriyor.
+14.6
+14.7
+14.8
+14.9
+14.10 | Dizi oluştuktan sonra uzunluğu değiştirilemez.
+14.11
+14.12
+14.13
+14.14 1 | Birinci yol: tanımlama ve oluşturma tek satırda. 12 elemanın hepsi 0 olur.
+14.14 3,4 | İkinci yol: önce değişken bildirilir, sonra dizi oluşturulur.
+14.14 6 | Üçüncü yol: değerler doğrudan yazılır. Burada `new` gerekmez, uzunluk eleman sayısından bulunur.
+14.15 = Dizi bu şekillerde tanımlanabilir. Örnek kod birinci videoda Soru 12'de.
+14.16
+14.17 = Bubble Sort'un zaman karmaşıklığı O n kare'dir | İç içe iki döngü olduğu için eleman sayısı iki katına çıkınca iş dört katına çıkar.
+14.18 = Özel bir durum olarak, N elemandan yalnızca C tanesi sıralı değilse zaman karmaşıklığı O c n'dir.
+14.19
+15.1
+15.2 4 | Dış döngü geçiş sayısını belirler.
+15.2 5 | İç döngü yan yana elemanları gezer. Her geçişte sona bir eleman yerleştiği için sınır küçülür.
+15.2 6 | Soldaki büyükse,
+15.2 7,8,9 | üç satırda yer değiştirirler. `temp` olmasaydı bir değer kaybolurdu. Adım adım izlemesi birinci videoda Soru 13'te.
+15.3
+15.4
+15.5 3,4 | Her elemana sırayla bakılır.
+15.5 5,6 | Bulununca indeksi ve değeri yazılır, `break` ile durulur. Çıktısı birinci videoda Soru 14'te.
+15.6
+15.7 | Dizi sıralı değilse Binary Search kullanılamaz.
+15.8 | 1000 elemanda en fazla 10 kadar bakış yeter.
+15.9
+15.10
+15.11
+15.12
+15.13 | Buradaki öğeyi aranan değer diye oku. Aranan küçükse sol yarıya gidilir.
+15.14
+15.15 | Aranan büyükse sağ yarıya.
+15.16
+15.17
+16.1
+16.2 3 | Üç yardımcı değişken var: üst sınır, alt sınır ve bulundu işareti.
+16.2 5 | Her turda ortadaki indeks hesaplanır.
+16.2 6,7,8,9 | Aranan oradaysa yazılır ve durulur.
+16.2 11,12 | Ortadaki küçükse alt sınır yukarı çekilir.
+16.2 14,15 | Büyükse üst sınır aşağı iner.
+16.2 18,19 | Hiç bulunamadıysa mesaj yazılır. Adımları birinci videoda Soru 15 ve 16'da.
+16.3 = Linear Search ile Binary Search karşılaştırması. 17 elemanlı dizide 37 aranıyor.
+16.4 | Üstte Binary Search var, ortadan başlayıp her adımda yarısını eliyor. Altta doğrusal arama baştan tek tek ilerliyor, 37'ye çok daha fazla adımda ulaşıyor.
+16.5
+16.6
+16.7
+16.8
+16.9 | İlk köşeli parantez satır, ikincisi sütun: 3 satır, 4 sütun.
+16.10
+16.11 | Her iç parantez bir satır. Burada üçe üç bir matris var.
+16.12 | Dış döngü satırları, iç döngü sütunları gezer. Örnekleri birinci videoda Soru 97'den 101'e kadar.
+16.13 | Örneği birinci videoda Soru 98'de.

@@ -1,0 +1,3806 @@
+[
+{
+"sayfa": 2,
+"tip": "h1",
+"metin": "Bölüm 1 – Konu anlatımı (slayt metinleri aynen)",
+"kalin": true,
+"id": "2.1"
+},
+{
+"sayfa": 2,
+"tip": "h1",
+"metin": "1.1 Java Programlama Diline Giriş",
+"kalin": true,
+"id": "2.2"
+},
+{
+"sayfa": 2,
+"tip": "h2",
+"metin": "Yazılım Geliştirme Yöntemi",
+"slayt": "2",
+"kalin": true,
+"id": "2.3"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "1. Gereksinimlerin belirlenmesi",
+"kalin": true,
+"id": "2.4"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Sorunun ne olduğunu,",
+"id": "2.5"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "sorunu çözmek için neyin gerekli olduğunu,",
+"id": "2.6"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "çözümün ne sağlaması gerektiğini,",
+"id": "2.7"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "mevcut kısıtlamaları anlamak",
+"id": "2.8"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "2. Analiz",
+"kalin": true,
+"id": "2.9"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Girdiler (çalışılacak veriler) / çıktılar (istenen sonuçlar),",
+"id": "2.10"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "formüller ve kullanılacak denklemler hakkında karar vermek",
+"id": "2.11"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "3. Tasarım",
+"kalin": true,
+"id": "2.12"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Bir algoritma geliştirmek (sözde kodlar ve akış şemaları)",
+"id": "2.13"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "4. Uygulama",
+"kalin": true,
+"id": "2.14"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Algoritmayı kullanarak bir programlama dilinde yazılımı yazmak",
+"id": "2.15"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "5. Test etme",
+"kalin": true,
+"id": "2.16"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Doğruluk gösterme ve doğrulama (programın kullanıcının gereksinimlerini karşıladığından emin olmak)",
+"id": "2.17"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "6. Bakım ve güncelleme",
+"kalin": true,
+"id": "2.18"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Tespit edilemeyen hataları gidermek ve programın dokümantasyonunu hazırlamak",
+"id": "2.19"
+},
+{
+"sayfa": 2,
+"tip": "h2",
+"metin": "Java Programlama Diline Giriş",
+"slayt": "3",
+"kalin": true,
+"id": "2.20"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "Java Nedir?",
+"kalin": true,
+"id": "2.21"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Java bir programlama dili ve bir platformdur.",
+"id": "2.22"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Java, üst düzey, sağlam, nesne yönelimli ve güvenli bir programlama dilidir.",
+"id": "2.23"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Java, 1995 yılında Sun Microsystems (şu anda Oracle'ın bir yan kuruluşu) tarafından geliştirilmiştir.",
+"id": "2.24"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "James Gosling, Java'nın babası olarak bilinir.",
+"id": "2.25"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Java'dan önce adı Oak'tı.",
+"id": "2.26"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Oak var olan bir şirket olduğundan, James Gosling ve ekibi adını Oak'tan Java'ya değiştirdi.",
+"id": "2.27"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "Platform Nedir?",
+"kalin": true,
+"id": "2.28"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Bir programın çalıştığı herhangi bir donanım veya yazılım ortamına platform denir.",
+"id": "2.29"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Java'nın bir çalışma zamanı ortamı (JRE) ve API'si olduğundan, buna platform denir.",
+"id": "2.30"
+},
+{
+"sayfa": 2,
+"tip": "h2",
+"metin": "Java Uygulama Türleri",
+"slayt": "4",
+"kalin": true,
+"id": "2.31"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "Java programlama dili kullanılarak oluşturulabilecek 4 tip uygulama bulunmaktadır:",
+"id": "2.32"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "1. Standalone Application",
+"kalin": true,
+"id": "2.33"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Bağımsız uygulamalara masaüstü uygulamaları veya pencere tabanlı uygulamalar da denir.",
+"id": "2.34"
+},
+{
+"sayfa": 2,
+"tip": "b1",
+"metin": "2. Web Application",
+"kalin": true,
+"id": "2.35"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Sunucu tarafında çalışan ve dinamik bir sayfa oluşturan uygulamalara web uygulaması denir.",
+"id": "2.36"
+},
+{
+"sayfa": 2,
+"tip": "b2",
+"metin": "Günümüzde Java'da web uygulamaları oluşturmak için Servlet, JSP, Struts, Spring, Hibernate, JSF vb. teknolojiler kullanılmaktadır.",
+"id": "2.37"
+},
+{
+"sayfa": 3,
+"tip": "b1",
+"metin": "3. Enterprise Application",
+"kalin": true,
+"id": "3.1"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Bankacılık uygulamaları vb. gibi dağıtık yapıdaki uygulamalara kurumsal uygulama denir.",
+"id": "3.2"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Üst düzey güvenlik, yük dengeleme ve kümeleme gibi avantajlara sahiptir.",
+"id": "3.3"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Java'da EJB, kurumsal uygulamalar oluşturmak için kullanılır.",
+"id": "3.4"
+},
+{
+"sayfa": 3,
+"tip": "b1",
+"metin": "4. Mobile Application",
+"kalin": true,
+"id": "3.5"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Mobil cihazlar için oluşturulan uygulamalara mobil uygulama denir.",
+"id": "3.6"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Günümüzde mobil uygulama oluşturmak için Android ve Java ME kullanılmaktadır.",
+"id": "3.7"
+},
+{
+"sayfa": 3,
+"tip": "h2",
+"metin": "Java'da Değişkenler",
+"slayt": "5-6",
+"kalin": true,
+"id": "3.8"
+},
+{
+"sayfa": 3,
+"tip": "b1",
+"metin": "Java Programlama dilinde değişken:",
+"kalin": true,
+"id": "3.9"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Java programı yürütülürken değeri tutan bir hafıza alanıdır.",
+"id": "3.10"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Değişkene bir veri türü atanır.",
+"id": "3.11"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Değişken, bellek konumunun adıdır.",
+"id": "3.12"
+},
+{
+"sayfa": 3,
+"tip": "b1",
+"metin": "Değişken:",
+"kalin": true,
+"id": "3.13"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "bellekte ayrılmış bir alanın adıdır.",
+"id": "3.14"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Başka bir deyişle, bellek konumunun adıdır.",
+"id": "3.15"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "\"vary + able\" birleşiminden oluşur, yani değeri değiştirilebilir.",
+"id": "3.16"
+},
+{
+"sayfa": 3,
+"tip": "resim",
+"kutu": [
+189.7,
+335.2,
+405.7,
+393.0
+],
+"id": "3.17"
+},
+{
+"sayfa": 3,
+"tip": "b1",
+"metin": "Değişken Bildirimi ve İlk değer atama",
+"kalin": true,
+"id": "3.18"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Değişkenlerin kullanılabilmeleri için tüm değişkenlerin bildiriminin yapılması gerekir.",
+"id": "3.19"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Java değişkenleri, veri türü ve ardından değişken adı belirtilerek bildirilir.",
+"id": "3.20"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Bir değer atamak için, atama (=) operatörünü ve ardından değeri kullanılır.",
+"id": "3.21"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Her bildirim veya ilk değer atama ifadesi noktalı virgülle (;) bitmelidir.",
+"id": "3.22"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Syntax (Sözdizimi)",
+"id": "3.23"
+},
+{
+"sayfa": 3,
+"tip": "tablo",
+"hucre": [
+[
+"data tipi",
+"değişken adı",
+"",
+";"
+],
+[
+"int",
+"say",
+"",
+";"
+],
+[
+"int",
+"say",
+"= 25",
+";"
+]
+],
+"id": "3.24"
+},
+{
+"sayfa": 3,
+"tip": "kod",
+"metin": "Data_type variable_name1 = value1, variable_name1 = value1, ….. variable_namen = valuen;",
+"id": "3.25"
+},
+{
+"sayfa": 3,
+"tip": "h2",
+"metin": "Java'da Değişken Türleri",
+"slayt": "7",
+"kalin": true,
+"id": "3.26"
+},
+{
+"sayfa": 3,
+"tip": "b1",
+"metin": "1. local değişken",
+"kalin": true,
+"id": "3.27"
+},
+{
+"sayfa": 3,
+"tip": "b2",
+"metin": "Metodun gövdesinde tanımlanan değişkene yerel değişken denir.",
+"id": "3.28"
+},
+{
+"sayfa": 4,
+"tip": "b2",
+"metin": "Bu değişkeni yalnızca o metot içinde kullanabilirsiniz ve sınıftaki diğer metotlar değişkenin varlığından bile haberdar olmaz.",
+"id": "4.1"
+},
+{
+"sayfa": 4,
+"tip": "kod",
+"metin": "public class Main {\n    public static void main(String[] args)\n    {\n        //Yerel Bir Değişkeni Tanımlanması\n        int say = 10;\n        System.out.println(\" Değişken: \" + say);\n    }\n}",
+"id": "4.2"
+},
+{
+"sayfa": 4,
+"tip": "b1",
+"metin": "2. instance değişken (Daha Sonraki Bölümlerde İşlenecek)",
+"id": "4.3"
+},
+{
+"sayfa": 4,
+"tip": "b1",
+"metin": "3. static değişken (Daha Sonraki Bölümlerde İşlenecek)",
+"id": "4.4"
+},
+{
+"sayfa": 4,
+"tip": "h2",
+"metin": "Java'da Veri Türleri",
+"slayt": "8-9",
+"kalin": true,
+"id": "4.5"
+},
+{
+"sayfa": 4,
+"tip": "b1",
+"metin": "Programlama dillerinde veri tipleri, değişken veya sabitlerde saklanabilecek farklı boyutları ve değerleri belirtir.",
+"id": "4.6"
+},
+{
+"sayfa": 4,
+"tip": "b1",
+"metin": "Java'da her veri türü önceden tanımlanmıştır.",
+"id": "4.7"
+},
+{
+"sayfa": 4,
+"tip": "b1",
+"metin": "Java'da iki veri türü vardır.",
+"kalin": true,
+"id": "4.8"
+},
+{
+"sayfa": 4,
+"tip": "b2",
+"metin": "İlkel Veri Türleri:",
+"id": "4.9"
+},
+{
+"sayfa": 4,
+"tip": "tablo",
+"hucre": [
+[
+"boolean",
+"char",
+"byte",
+"short",
+"int",
+"long",
+"float",
+"double"
+],
+[
+"1 bit",
+"16 bit",
+"8 bit",
+"16 bit",
+"32 bit",
+"64 bit",
+"32 bit",
+"64 bit"
+]
+],
+"id": "4.10"
+},
+{
+"sayfa": 4,
+"tip": "b2",
+"metin": "1 byte → 8 bit",
+"id": "4.11"
+},
+{
+"sayfa": 4,
+"tip": "b2",
+"metin": "İlkel Olmayan Veri Türleri:",
+"id": "4.12"
+},
+{
+"sayfa": 4,
+"tip": "b3",
+"metin": "Sınıflar (Classes)",
+"id": "4.13"
+},
+{
+"sayfa": 4,
+"tip": "b3",
+"metin": "Arayüzler (Interfaces)",
+"id": "4.14"
+},
+{
+"sayfa": 4,
+"tip": "b3",
+"metin": "String",
+"id": "4.15"
+},
+{
+"sayfa": 4,
+"tip": "b3",
+"metin": "Diziler (Arrays)",
+"id": "4.16"
+},
+{
+"sayfa": 4,
+"tip": "resim",
+"kutu": [
+117.0,
+499.5,
+478.5,
+709.5
+],
+"id": "4.17"
+},
+{
+"sayfa": 4,
+"tip": "h2",
+"metin": "Java'da Değişken Türleri",
+"slayt": "10",
+"kalin": true,
+"id": "4.18"
+},
+{
+"sayfa": 4,
+"tip": "b1",
+"metin": "Bütün veri türlerini tanımlayıp yazdıran örnek program, çıktısıyla birlikte Bölüm 4, Soru 1'de.",
+"id": "4.19"
+},
+{
+"sayfa": 5,
+"tip": "h2",
+"metin": "Java'da Operatörler",
+"slayt": "11",
+"kalin": true,
+"id": "5.1"
+},
+{
+"sayfa": 5,
+"tip": "tablo",
+"hucre": [
+[
+"Java Operators",
+""
+],
+[
+"1. Arithmetic Operators",
+"+ - * / %"
+],
+[
+"2. Assignment Operators",
+"= += -= *= /= %="
+],
+[
+"3. Relational Operators",
+"== != > < >= <="
+],
+[
+"4. Logical Operators",
+"&& || !"
+],
+[
+"5. Unary Operators",
+"+ - ++ --"
+],
+[
+"6. Bitwise Operators",
+"& | ^ ~ >> << >>>"
+]
+],
+"id": "5.2"
+},
+{
+"sayfa": 5,
+"tip": "h2",
+"metin": "Java'da İfadeler (Expressions)",
+"slayt": "12-13",
+"kalin": true,
+"id": "5.3"
+},
+{
+"sayfa": 5,
+"tip": "b1",
+"metin": "İfade Nedir?",
+"kalin": true,
+"id": "5.4"
+},
+{
+"sayfa": 5,
+"tip": "b2",
+"metin": "Bir ifade: Java'nın bir değer üretmek için değerlendirdiği operandlar ve operatörlerin birleşimidir.",
+"id": "5.5"
+},
+{
+"sayfa": 5,
+"tip": "b2",
+"metin": "Örnek: x = a + b +c, burada `a, b, c` operandlar ve `+, ` operatörlerdir.",
+"id": "5.6"
+},
+{
+"sayfa": 5,
+"tip": "resim",
+"kutu": [
+174.0,
+300.7,
+421.5,
+396.0
+],
+"id": "5.7"
+},
+{
+"sayfa": 5,
+"tip": "b1",
+"metin": "Operatör Önceliği",
+"kalin": true,
+"id": "5.8"
+},
+{
+"sayfa": 5,
+"tip": "b2",
+"metin": "Öncelik, bir ifadedeki farklı operatörlerin değerlendirilme sırasını belirler.",
+"id": "5.9"
+},
+{
+"sayfa": 5,
+"tip": "b2",
+"metin": "Daha yüksek önceliğe sahip operatörler, daha düşük önceliğe sahip olanlardan önce değerlendirilir.",
+"id": "5.10"
+},
+{
+"sayfa": 5,
+"tip": "b2",
+"metin": "Aritmetik operatörler için genel öncelik hiyerarşisi (en yüksekten en düşüğe):",
+"id": "5.11"
+},
+{
+"sayfa": 5,
+"tip": "b3",
+"metin": "1. Parantez",
+"id": "5.12"
+},
+{
+"sayfa": 5,
+"tip": "b3",
+"metin": "2. Üs Alma",
+"id": "5.13"
+},
+{
+"sayfa": 5,
+"tip": "b3",
+"metin": "3. Çarpma '*', Bölme `/`, Modül `%`",
+"id": "5.14"
+},
+{
+"sayfa": 5,
+"tip": "b3",
+"metin": "4. Toplama `+`, Çıkarma `-`",
+"id": "5.15"
+},
+{
+"sayfa": 5,
+"tip": "b2",
+"metin": "Örnek: 2 + 3 *5 → önce çarpma (3*5=15), sonra toplama (2+15=17).",
+"id": "5.16"
+},
+{
+"sayfa": 5,
+"tip": "h2",
+"metin": "Aritmetik Atama Operatörleri",
+"slayt": "14-15",
+"kalin": true,
+"id": "5.17"
+},
+{
+"sayfa": 5,
+"tip": "b1",
+"metin": "Bu operatörler, değişken üzerinde bir aritmetik işlem gerçekleştirir ve sonucu değişkene geri atar.",
+"id": "5.18"
+},
+{
+"sayfa": 5,
+"tip": "b1",
+"metin": "Genel biçim: değişken <operatör>= değer;",
+"id": "5.19"
+},
+{
+"sayfa": 5,
+"tip": "tablo",
+"hucre": [
+[
+"Operatör",
+"Slayttaki adı",
+"Örnek"
+],
+[
+"+=",
+"Addition",
+"a += b, a = a + b ile eşdeğerdir"
+],
+[
+"-=",
+"Subtraction",
+"a -= b, a = a - b ile eşdeğerdir"
+],
+[
+"*=",
+"Multiplication",
+"a *= b, a = a* b ile eşdeğerdir"
+],
+[
+"/=",
+"Division (float result)",
+"a /= b, a = a / b ile eşdeğerdir"
+],
+[
+"//=",
+"Floor Division",
+"a //= b, a = a // b (taban bölme) ile eşdeğerdir"
+],
+[
+"%=",
+"Modulus (remainder)",
+"a %= b, a = a % b (mod) ile eşdeğerdir"
+],
+[
+"**=",
+"Exponentiation (power)",
+""
+]
+],
+"id": "5.20"
+},
+{
+"sayfa": 6,
+"tip": "h2",
+"metin": "Java'da Kontrol İfadeleri",
+"slayt": "16",
+"kalin": true,
+"id": "6.1"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Java derleyicisi kodu yukarıdan aşağıya doğru yürütür.",
+"id": "6.2"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Koddaki ifadeler, göründükleri sıraya göre yürütülür.",
+"id": "6.3"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Ancak Java, kodun akışını kontrol etmek için kullanılabilecek ifadeler sağlar.",
+"id": "6.4"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Bu tür ifadelere kontrol akış ifadeleri denir.",
+"id": "6.5"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Java'nın temel özelliklerinden biri olan bu ifadeler, program akışının sorunsuz olmasını sağlar.",
+"id": "6.6"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Java üç tür kontrol akışı ifadesi sağlar.",
+"id": "6.7"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "1. Karar Verme ifadeleri",
+"kalin": true,
+"id": "6.8"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "if statements",
+"id": "6.9"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "switch statement",
+"id": "6.10"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "2. Döngü ifadeleri",
+"kalin": true,
+"id": "6.11"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "do while loop",
+"id": "6.12"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "while loop",
+"id": "6.13"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "for loop",
+"id": "6.14"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "for-each loop",
+"id": "6.15"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "3. Atlama ifadeleri",
+"kalin": true,
+"id": "6.16"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "break statement: döngüyü sonlandırmak için kullanılır",
+"id": "6.17"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "continue statement: döngü içerisinde atlama işlemlerinde kullanılır",
+"id": "6.18"
+},
+{
+"sayfa": 6,
+"tip": "h2",
+"metin": "İlişkisel Operatörler",
+"slayt": "17",
+"kalin": true,
+"id": "6.19"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Değerleri karşılaştırmak için kullanılır.",
+"id": "6.20"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Yaygın operatörler: (Return → True/False)",
+"id": "6.21"
+},
+{
+"sayfa": 6,
+"tip": "tablo",
+"hucre": [
+[
+"Operatör",
+"==",
+"!=",
+"<",
+">",
+"<=",
+">="
+],
+[
+"Açıklama",
+"Eşit",
+"Eşit değil",
+"Küçük",
+"Büyük",
+"Küçük Eşit",
+"Büyük Eşit"
+]
+],
+"id": "6.22"
+},
+{
+"sayfa": 6,
+"tip": "h2",
+"metin": "Kontrol İfadeleri (Conditional Statements)",
+"slayt": "18-21",
+"kalin": true,
+"id": "6.23"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "Java'da Koşullu İfadeler",
+"kalin": true,
+"id": "6.24"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "Koşullara bağlı olarak kod bloklarını yürütmek için kullanılır.",
+"id": "6.25"
+},
+{
+"sayfa": 6,
+"tip": "b2",
+"metin": "Temel formlar arasında `if`, `if-else` ve `if-else if` bulunur.",
+"id": "6.26"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "If Statement – Syntax:",
+"id": "6.27"
+},
+{
+"sayfa": 6,
+"tip": "kod",
+"metin": "if (koşul){\n   statement1;\n   statement2;\n}",
+"id": "6.28"
+},
+{
+"sayfa": 6,
+"tip": "b1",
+"metin": "If - Else Statement – Syntax:",
+"id": "6.29"
+},
+{
+"sayfa": 6,
+"tip": "kod",
+"metin": "if (koşul){\n   statement1;\n   statement2;\n}\nelse{\n   statement3;\n   statement4;\n}",
+"id": "6.30"
+},
+{
+"sayfa": 7,
+"tip": "b1",
+"metin": "If – Else if Statement – Syntax:",
+"id": "7.1"
+},
+{
+"sayfa": 7,
+"tip": "kod",
+"metin": "if (koşul1){\n   statement1;\n   statement2;\n}\nelse if(koşul2){\n   statement3;\n   statement4;\n}\nelse{\n   statement5;\n   statement6;\n}",
+"id": "7.2"
+},
+{
+"sayfa": 7,
+"tip": "b1",
+"metin": "Örnekler: (çözümleri Bölüm 3'te)",
+"id": "7.3"
+},
+{
+"sayfa": 7,
+"tip": "b2",
+"metin": "Klavyeden girilen bir sayının tek mi çift mi olduğunu bulan programı yazınız",
+"id": "7.4"
+},
+{
+"sayfa": 7,
+"tip": "b2",
+"metin": "Klavyeden girilen bir sayının pozitif, negatif veya sıfır olma durumunu kontrol eden programın java kodunu yazınız.",
+"id": "7.5"
+},
+{
+"sayfa": 7,
+"tip": "b2",
+"metin": "Bir arayüz tasarlayarak öğrencinin harf notunu bulan programın java kodunu yazınız",
+"id": "7.6"
+},
+{
+"sayfa": 7,
+"tip": "h2",
+"metin": "Kontrol İfadeleri (Switch Statement)",
+"slayt": "22-23",
+"kalin": true,
+"id": "7.7"
+},
+{
+"sayfa": 7,
+"tip": "b1",
+"metin": "Switc Case Statement",
+"kalin": true,
+"id": "7.8"
+},
+{
+"sayfa": 7,
+"tip": "b2",
+"metin": "Java'da Switch ifadeleri, if-else-if ifadelerine benzer.",
+"id": "7.9"
+},
+{
+"sayfa": 7,
+"tip": "b2",
+"metin": "Switch ifadesi, case adı verilen birden fazla kod bloğu içerir ve değiştirilen değişkene bağlı olarak tek bir case çalıştırılır.",
+"id": "7.10"
+},
+{
+"sayfa": 7,
+"tip": "b2",
+"metin": "Switch ifadesi, if-else-if ifadeleri yerine kullanımı daha kolaydır.",
+"id": "7.11"
+},
+{
+"sayfa": 7,
+"tip": "b2",
+"metin": "Ayrıca programın okunabilirliğini de artırır.",
+"id": "7.12"
+},
+{
+"sayfa": 7,
+"tip": "kod",
+"metin": "switch (expression){\n    case value1:\n     statement1;\n     break;\n    …..\n    case valueN:\n     statementN;\n     break;\n    default:\n     default statement;\n}",
+"id": "7.13"
+},
+{
+"sayfa": 7,
+"tip": "b1",
+"metin": "Slayt 22'deki örnek kod: Bölüm 4, Soru 2.",
+"id": "7.14"
+},
+{
+"sayfa": 7,
+"tip": "h2",
+"metin": "Mantıksal Operatörler",
+"slayt": "24-26",
+"kalin": true,
+"id": "7.15"
+},
+{
+"sayfa": 7,
+"tip": "b1",
+"metin": "Birden fazla Boole ifadesini birleştirir. (Return → True/False)",
+"id": "7.16"
+},
+{
+"sayfa": 7,
+"tip": "tablo",
+"hucre": [
+[
+"Operatör",
+"Anlam",
+"Açıklama"
+],
+[
+"&&",
+"ve",
+"her iki koşul da True ise True değerini döndürür"
+],
+[
+"||",
+"veya",
+"en az bir koşul True ise True değerini döndürür"
+]
+],
+"id": "7.17"
+},
+{
+"sayfa": 8,
+"tip": "b1",
+"metin": "Bileşik Koşullu İfadeler (and) – a>b and a>c",
+"kalin": true,
+"id": "8.1"
+},
+{
+"sayfa": 8,
+"tip": "kod",
+"metin": "if (<cond1> && <cond2>) {\n    statement1;\n    statement2;\n}\nelse{\n    statement5;\n    statement6;}",
+"id": "8.2"
+},
+{
+"sayfa": 8,
+"tip": "b1",
+"metin": "Doğrulama Tablosu",
+"id": "8.3"
+},
+{
+"sayfa": 8,
+"tip": "tablo",
+"hucre": [
+[
+"cond1 (a>b)",
+"cond2 (a>c)",
+"cond1 and cond2 (a>b and a>c)"
+],
+[
+"T",
+"T",
+"T"
+],
+[
+"T",
+"F",
+"F"
+],
+[
+"F",
+"T",
+"F"
+],
+[
+"F",
+"F",
+"F"
+]
+],
+"id": "8.4"
+},
+{
+"sayfa": 8,
+"tip": "b1",
+"metin": "Örnek1 ve Örnek2 kodları: Bölüm 4, Soru 3 ve 4.",
+"id": "8.5"
+},
+{
+"sayfa": 8,
+"tip": "h2",
+"metin": "İç içe Bileşik Koşullu İfadeler",
+"slayt": "27-30",
+"kalin": true,
+"id": "8.6"
+},
+{
+"sayfa": 8,
+"tip": "b1",
+"metin": "İç İçe If İfadeleri:",
+"kalin": true,
+"id": "8.7"
+},
+{
+"sayfa": 8,
+"tip": "b2",
+"metin": "Başka bir `if` veya `else` bloğunun içine bir `if` veya `if -else` yerleştirebilirsiniz.",
+"id": "8.8"
+},
+{
+"sayfa": 8,
+"tip": "b2",
+"metin": "Kararların birden fazla koşula bağlı olduğu durumlarda kullanışlıdır.",
+"id": "8.9"
+},
+{
+"sayfa": 8,
+"tip": "kod",
+"metin": "if (<cond>){\n    if (<cond>) { }\n    else{ }\n}\nelse{\n    if (<cond>) { }\n    else{ }\n}",
+"id": "8.10"
+},
+{
+"sayfa": 8,
+"tip": "b1",
+"metin": "Örnek (if-else): Klavyeden sıcaklık girişine bağlı olarak:",
+"id": "8.11"
+},
+{
+"sayfa": 8,
+"tip": "b2",
+"metin": "Değer 25 ise: Ekrana \"Normal\" yazdır",
+"id": "8.12"
+},
+{
+"sayfa": 8,
+"tip": "b2",
+"metin": "25'ten az ise: Ekrana \"Soğuk\" yazdır",
+"id": "8.13"
+},
+{
+"sayfa": 8,
+"tip": "b2",
+"metin": "25'ten büyük ise: Ekrana \"Sıcak\" yazdır",
+"id": "8.14"
+},
+{
+"sayfa": 8,
+"tip": "b1",
+"metin": "(if-elif)",
+"id": "8.15"
+},
+{
+"sayfa": 8,
+"tip": "kod",
+"metin": "if (<condition>){ }\nelse if(<condition>){ }\nelse if(<condition>){ }\n…………………….…\nelse { }",
+"id": "8.16"
+},
+{
+"sayfa": 8,
+"tip": "b1",
+"metin": "Örnek (if-else if): Alınan ürün fiyatı toplamına göre indirim yapma",
+"id": "8.17"
+},
+{
+"sayfa": 8,
+"tip": "tablo",
+"hucre": [
+[
+"Tutar",
+"1000'e kadar",
+"1000 – 5000",
+"5000 – 10000",
+"10000 üstü"
+],
+[
+"İndirim",
+"%10",
+"%15",
+"%20",
+"%25"
+]
+],
+"id": "8.18"
+},
+{
+"sayfa": 8,
+"tip": "b2",
+"metin": "İndirim Hesaplaması:",
+"id": "8.19"
+},
+{
+"sayfa": 8,
+"tip": "b2",
+"metin": "İndirim tutarı, orijinal faturanın yüzdesi olarak hesaplanır.",
+"id": "8.20"
+},
+{
+"sayfa": 8,
+"tip": "b2",
+"metin": "Formül: indirim_tutari = tutar*indirim_orani",
+"id": "8.21"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "İndirimli toplam = tutar - indirim_tutari",
+"id": "9.1"
+},
+{
+"sayfa": 9,
+"tip": "h2",
+"metin": "Bileşik Koşullu İfadeler: Arttık yıl hesaplama",
+"slayt": "31-33",
+"kalin": true,
+"id": "9.2"
+},
+{
+"sayfa": 9,
+"tip": "b1",
+"metin": "Normal yıl 365 gün · Artık yıl 366 gün · Gerçekte yıl 365.242 gün",
+"id": "9.3"
+},
+{
+"sayfa": 9,
+"tip": "b1",
+"metin": "Jülyen Takvim Kuralı",
+"kalin": true,
+"id": "9.4"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "365.25 gün yuvarlamadan dolayı 0.008 lik hata oranı",
+"id": "9.5"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "365+0.25*4=366 her 4 yılda 1 gün ekle",
+"id": "9.6"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "Durum: eğer yıl 4'de tam bölünüyorsa artık yıldır",
+"id": "9.7"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "125*0.008=1 → 125 yılda bir günlük bir zaman hatası",
+"id": "9.8"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "Hatalı hesaplama",
+"id": "9.9"
+},
+{
+"sayfa": 9,
+"tip": "b1",
+"metin": "Gregoryen Takvim Kuralı",
+"kalin": true,
+"id": "9.10"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "365.242= 365+ 0.25 - 0.01 + 0.002",
+"id": "9.11"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "365.242= 365+ (1/4) - (1/100) + (1/400)",
+"id": "9.12"
+},
+{
+"sayfa": 9,
+"tip": "b1",
+"metin": "Programlama Yaklaşımı",
+"kalin": true,
+"id": "9.13"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "Kodlamadan önce problem tam olarak anlaşılmalıdır (Algoritma ve Akış Diyagramı).",
+"id": "9.14"
+},
+{
+"sayfa": 9,
+"tip": "kod",
+"metin": "import java.util.Scanner; // import the Scanner class\npublic class Mavenproject10 {\n  public static void main(String[] args) {\n    Scanner myObj = new Scanner(System.in);\n    int yil;\n    System.out.println(\"Yıl Değerini Giriniz..:\");\n    yil = myObj.nextInt();\n    if(yil%100==0){\n        if(yil%400==0){\n            System.out.println(\"Artık Yıl\");\n        }\n        else{\n            System.out.println(\"Artık Yıl Değil\");\n        }\n    }\n    else if(yil%4==0){\n        System.out.println(\"Artık Yıl\");\n    }\n    else{\n        System.out.println(\"Artık Yıl Değil\");\n    }\n  }\n}",
+"id": "9.15"
+},
+{
+"sayfa": 9,
+"tip": "h2",
+"metin": "Kısa Devre – Short Cut (and / or)",
+"slayt": "34-37",
+"kalin": true,
+"id": "9.16"
+},
+{
+"sayfa": 9,
+"tip": "b1",
+"metin": "Kısa Devre Nedir?",
+"kalin": true,
+"id": "9.17"
+},
+{
+"sayfa": 9,
+"tip": "b2",
+"metin": "Genel sonuç belirlendiği anda koşulların değerlendirilmesinin durdurulduğu mekanizmayı ifade eder.",
+"id": "9.18"
+},
+{
+"sayfa": 9,
+"tip": "tablo",
+"hucre": [
+[
+"Durum",
+"cond1",
+"cond2",
+"and: Sonuç",
+"and: Short Cut",
+"or: Sonuç",
+"or: Short Cut"
+],
+[
+"1",
+"T",
+"T",
+"T",
+"–",
+"T",
+"Short Cut"
+],
+[
+"2",
+"T",
+"F",
+"F",
+"–",
+"T",
+"Short Cut"
+],
+[
+"3",
+"F",
+"T",
+"F",
+"Short Cut",
+"T",
+"–"
+],
+[
+"4",
+"F",
+"F",
+"F",
+"Short Cut",
+"F",
+"–"
+]
+],
+"id": "9.19"
+},
+{
+"sayfa": 9,
+"tip": "b1",
+"metin": "Slayt 37'deki örnek kod: Bölüm 4, Soru 5.",
+"id": "9.20"
+},
+{
+"sayfa": 10,
+"tip": "h2",
+"metin": "Döngü İfadeleri",
+"slayt": "38-43",
+"kalin": true,
+"id": "10.1"
+},
+{
+"sayfa": 10,
+"tip": "b1",
+"metin": "Döngü İfadeleri",
+"kalin": true,
+"id": "10.2"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "Programlamada bazen bazı koşullar doğru sonuç verdiğinde kod bloğunu tekrar tekrar çalıştırmamız gerekebilir.",
+"id": "10.3"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "Ancak, döngü ifadeleri, talimat kümesini tekrarlanan bir sırayla yürütmek için kullanılır.",
+"id": "10.4"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "Talimat kümesinin yürütülmesi belirli bir koşula bağlıdır.",
+"id": "10.5"
+},
+{
+"sayfa": 10,
+"tip": "b1",
+"metin": "Java for döngüsü",
+"kalin": true,
+"id": "10.6"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "For döngüsü kod bloğunu kaç kez çalıştırmak istediğimizi tam olarak bildiğimizde kullanırız.",
+"id": "10.7"
+},
+{
+"sayfa": 10,
+"tip": "kod",
+"metin": "for(başlangıç; koşul; artırma/azaltma) {\n//block of statements\n}",
+"id": "10.8"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "For döngüsünün akış şeması",
+"id": "10.9"
+},
+{
+"sayfa": 10,
+"tip": "resim",
+"kutu": [
+143.2,
+259.5,
+452.2,
+393.7
+],
+"id": "10.10"
+},
+{
+"sayfa": 10,
+"tip": "b1",
+"metin": "Java while döngüsü",
+"kalin": true,
+"id": "10.11"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "While döngüsü, aynı sayıda ifadeyi birden çok kez yinelemek için de kullanılır.",
+"id": "10.12"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "Ancak, yineleme sayısını önceden bilmiyorsak, while döngüsünü kullanmamız önerilir.",
+"id": "10.13"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "For döngüsünden farklı olarak while döngüsünde başlatma ve artırma/azaltma işlemi döngü ifadesinin içinde gerçekleşmez.",
+"id": "10.14"
+},
+{
+"sayfa": 10,
+"tip": "kod",
+"metin": "while(koşul) {\n//block of statements\n}",
+"id": "10.15"
+},
+{
+"sayfa": 10,
+"tip": "b2",
+"metin": "while döngüsünün akış şeması",
+"id": "10.16"
+},
+{
+"sayfa": 10,
+"tip": "resim",
+"kutu": [
+204.7,
+566.2,
+390.7,
+780.7
+],
+"id": "10.17"
+},
+{
+"sayfa": 11,
+"tip": "b1",
+"metin": "Java do-while döngüsü",
+"kalin": true,
+"id": "11.1"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "do-while döngüsü, döngü ifadeleri yürütüldükten sonra döngünün sonunda koşulu kontrol eder.",
+"id": "11.2"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "Yineleme sayısı bilinmediğinde ve döngüyü en az bir kez yürütmemiz gerektiğinde, do-while döngüsünü kullanabiliriz.",
+"id": "11.3"
+},
+{
+"sayfa": 11,
+"tip": "kod",
+"metin": "do {\n//block of statements\n} while(koşul);",
+"id": "11.4"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "do-while döngüsünün akış şeması",
+"id": "11.5"
+},
+{
+"sayfa": 11,
+"tip": "resim",
+"kutu": [
+220.5,
+185.2,
+375.0,
+426.7
+],
+"id": "11.6"
+},
+{
+"sayfa": 11,
+"tip": "b1",
+"metin": "Slaytlardaki örnek kodlar (1-10 toplamı, çift sayılar): Bölüm 4, Soru 6-8.",
+"id": "11.7"
+},
+{
+"sayfa": 11,
+"tip": "h2",
+"metin": "Atlama İfadeleri",
+"slayt": "44-46",
+"kalin": true,
+"id": "11.8"
+},
+{
+"sayfa": 11,
+"tip": "b1",
+"metin": "Java'da atlama ifadeleri:",
+"kalin": true,
+"id": "11.9"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "Atlama ifadeleri, programın kontrolünü belirli ifadelere aktarmak için kullanılır.",
+"id": "11.10"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "Başka bir deyişle, atlama ifadeleri yürütme kontrolünü programın diğer kısmına aktarır.",
+"id": "11.11"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "Java'da iki tür atlama ifadesi vardır: break ve continue.",
+"id": "11.12"
+},
+{
+"sayfa": 11,
+"tip": "b1",
+"metin": "Java break ifadesi:",
+"kalin": true,
+"id": "11.13"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "break ifadesi, programın mevcut akışını kesmek ve kontrolü bir döngü veya switch ifadesinin dışındaki bir sonraki ifadeye aktarmak için kullanılır.",
+"id": "11.14"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "break ifadesi Java programında tek başına kullanılamaz, yani sadece döngü veya switch ifadesinin içerisinde yazılabilir.",
+"id": "11.15"
+},
+{
+"sayfa": 11,
+"tip": "b1",
+"metin": "Java continue ifadesi:",
+"kalin": true,
+"id": "11.16"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "break ifadesinin aksine, continue ifadesi döngüyü kırmaz, ancak döngünün belirli bir kısmını atlar ve hemen döngünün bir sonraki yinelemesine atlar.",
+"id": "11.17"
+},
+{
+"sayfa": 11,
+"tip": "b1",
+"metin": "break ve continue örnek kodları: Bölüm 4, Soru 9 ve 10.",
+"id": "11.18"
+},
+{
+"sayfa": 11,
+"tip": "h2",
+"metin": "Form Uygulamaları (Sınıf Uygulamaları)",
+"slayt": "47-52",
+"kalin": true,
+"id": "11.19"
+},
+{
+"sayfa": 11,
+"tip": "b1",
+"metin": "Not Ortalaması ve Harf Notu Hesaplama Örneği – Ortalama=vize*0.4+final*0.6",
+"kalin": true,
+"id": "11.20"
+},
+{
+"sayfa": 11,
+"tip": "b1",
+"metin": "Bir sayının mükemmel olma durumunu kontrol etme",
+"kalin": true,
+"id": "11.21"
+},
+{
+"sayfa": 11,
+"tip": "b2",
+"metin": "Tanım: Kendisi hariç pozitif tam bölenlerinin toplamı kendisine eşit olan sayılara mükemmel sayı denir",
+"id": "11.22"
+},
+{
+"sayfa": 12,
+"tip": "b2",
+"metin": "Örnek: 6→1 + 2 +3 = 6, 28→1 + 2 + 4 + 7 + 14 = 28",
+"id": "12.1"
+},
+{
+"sayfa": 12,
+"tip": "b1",
+"metin": "Kafe Uygulaması",
+"kalin": true,
+"id": "12.2"
+},
+{
+"sayfa": 12,
+"tip": "b1",
+"metin": "OBEB – OKEK Uygulaması",
+"kalin": true,
+"id": "12.3"
+},
+{
+"sayfa": 12,
+"tip": "b2",
+"metin": "Tanım: a, b tam sayılar olmak üzere a<b ise 1<=OBEB(a,b)<=a b<=OKEK(a,b)<=a*b",
+"id": "12.4"
+},
+{
+"sayfa": 12,
+"tip": "b2",
+"metin": "Yukarıdaki tanıma ve aşağıdaki formda belirtilen senaryoya göre forma ait ilgili java kodunu yazınız",
+"id": "12.5"
+},
+{
+"sayfa": 12,
+"tip": "b1",
+"metin": "Asal Sayı Listeleme Uygulaması",
+"kalin": true,
+"id": "12.6"
+},
+{
+"sayfa": 12,
+"tip": "b2",
+"metin": "Tanım: 1 ve kendinden başka tam böleni olmayan pozitif sayılara asal sayı denir. Bu tanıma göre ve aşağıdaki 'Asal Listeleme' formunda senaryosu belirtilen kullanıcının girdiği aralıktaki asal sayıları ListBox'a yazdıran programın java kodunu yazınız",
+"id": "12.7"
+},
+{
+"sayfa": 12,
+"tip": "b1",
+"metin": "Diziler – Sınıf Uygulaması",
+"kalin": true,
+"id": "12.8"
+},
+{
+"sayfa": 12,
+"tip": "resim",
+"kutu": [
+77.2,
+211.5,
+254.2,
+387.0
+],
+"id": "12.9"
+},
+{
+"sayfa": 12,
+"tip": "resim",
+"kutu": [
+309.0,
+211.5,
+550.5,
+387.0
+],
+"id": "12.10"
+},
+{
+"sayfa": 12,
+"tip": "resim",
+"kutu": [
+39.7,
+398.2,
+291.7,
+574.5
+],
+"id": "12.11"
+},
+{
+"sayfa": 12,
+"tip": "resim",
+"kutu": [
+333.7,
+398.2,
+525.7,
+574.5
+],
+"id": "12.12"
+},
+{
+"sayfa": 12,
+"tip": "resim",
+"kutu": [
+44.2,
+585.7,
+287.3,
+761.2
+],
+"id": "12.13"
+},
+{
+"sayfa": 12,
+"tip": "resim",
+"kutu": [
+303.7,
+606.0,
+555.7,
+741.0
+],
+"id": "12.14"
+},
+{
+"sayfa": 12,
+"tip": "b1",
+"metin": "Hepsinin çözümü Bölüm 3'te.",
+"id": "12.15"
+},
+{
+"sayfa": 13,
+"tip": "h1",
+"metin": "1.2 Diziler",
+"kalin": true,
+"id": "13.1"
+},
+{
+"sayfa": 13,
+"tip": "h2",
+"metin": "Diziler – Konular ve Giriş",
+"slayt": "2-3",
+"kalin": true,
+"id": "13.2"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Konular: Giriş · Diziler · Dizilerin Bildirimi ve Oluşturulması · Dizi Örnekleri · Referanslar ve Referans Parametreleri · Dizilerde Sıralama · Dizilerde Arama · Çok Boyutlu Diziler",
+"id": "13.3"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Data ve Komutlar",
+"kalin": true,
+"id": "13.4"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Programlar genel olarak iki bileşenden oluşur:",
+"id": "13.5"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Data: Hesaplama için gereken girdiler veya bilgiler (örneğin sayılar, listeler).",
+"id": "13.6"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "İşlemler (Talimatlar): İstenen sonucu elde etmek için veriler üzerinde gerçekleştirilen eylemler veya hesaplamalar.",
+"id": "13.7"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Değişkenler",
+"kalin": true,
+"id": "13.8"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Veriler genellikle barındırıcı olarak adlandırılan değişkenlerde saklanır.",
+"id": "13.9"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Değişkenler, programın verileri tutmasını ve işlemesini sağlar.",
+"id": "13.10"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Değişkenler, bir programda depolanan verilere atanan adlardır.",
+"id": "13.11"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Değişkenler, program içinde verilere kolay erişim ve değişiklik olanağı sağlarlar.",
+"id": "13.12"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Değişkenler, tek bir değer veya birden fazla değer depolayabilir.",
+"id": "13.13"
+},
+{
+"sayfa": 13,
+"tip": "h2",
+"metin": "Dizilerin tanımı",
+"slayt": "8-9",
+"kalin": true,
+"id": "13.14"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Aynı türden birden fazla veriyi saklamak için kullanılan veri yapıları.",
+"id": "13.15"
+},
+{
+"sayfa": 13,
+"tip": "tablo",
+"hucre": [
+[
+"Tam sayı tipinde bir dizi",
+"5 25 29 -2 36 42 -3 59 34 101"
+],
+[
+"Ondalıklı sayı tipinde bir dizi",
+"1.5 2.5 2.9 -2.1 3.6 4.2 -3.0 5.9 3.4 1.0"
+],
+[
+"String tipinde bir dizi",
+"\"elma\" \"ayva\" \"erik\" \"nar\" \"incir\""
+]
+],
+"id": "13.16"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Problem:",
+"kalin": true,
+"id": "13.17"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Benzer türdeki çok sayıda değişkeni ayrı ayrı tanımlamanın zahmetli olması.",
+"id": "13.18"
+},
+{
+"sayfa": 13,
+"tip": "kod",
+"metin": "int vize, fnl, proje;\ndouble ort;\nint say1, say2, say3, say4…….say10;",
+"id": "13.19"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Çözüm:",
+"kalin": true,
+"id": "13.20"
+},
+{
+"sayfa": 13,
+"tip": "b2",
+"metin": "Tüm bu verileri tek bir isim altında ve indeks numaralarıyla yönetmek.",
+"id": "13.21"
+},
+{
+"sayfa": 13,
+"tip": "resim",
+"kutu": [
+111.7,
+585.0,
+483.8,
+672.7
+],
+"id": "13.22"
+},
+{
+"sayfa": 13,
+"tip": "h2",
+"metin": "Diziler",
+"id": "13.23",
+"slayt": "10-11"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Diziler, modern programlama dillerinde bulunan kullanışlı ve güçlü bir toplu veri yapısıdır",
+"id": "13.24"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Diziler, depoladıkları değerlere/nesnelere kolay erişim ve düzenleme olanağı sağlar",
+"id": "13.25"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Diziler bir tam sayı dizisiyle indekslenir",
+"id": "13.26"
+},
+{
+"sayfa": 13,
+"tip": "b1",
+"metin": "Bir dizi, tek bir bitişik bellek bloğunda saklanan aynı türdeki öğelerin bir araya gelmesiyle oluşur.",
+"id": "13.27"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Dizinin is 'S'",
+"id": "14.1"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Dizinin eleman sayısı '5' ayrıca dizinin uzunluğu '5' tir",
+"id": "14.2"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Javada sabit bir eleman kümesini saklayabiliriz.",
+"id": "14.3"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Dizinin ilk index numarası sıfır(0) dır.",
+"id": "14.4"
+},
+{
+"sayfa": 14,
+"tip": "resim",
+"kutu": [
+215.2,
+114.0,
+380.2,
+297.7
+],
+"id": "14.5"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Avantajlar:",
+"kalin": true,
+"id": "14.6"
+},
+{
+"sayfa": 14,
+"tip": "b2",
+"metin": "Kod Optimizasyonu: Kodu optimize eder, verileri verimli bir şekilde alabilir veya sıralayabiliriz.",
+"id": "14.7"
+},
+{
+"sayfa": 14,
+"tip": "b2",
+"metin": "Rastgele erişim: Bir indeks konumunda bulunan herhangi bir veriye erişebiliriz.",
+"id": "14.8"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Dezavantajlar:",
+"kalin": true,
+"id": "14.9"
+},
+{
+"sayfa": 14,
+"tip": "b2",
+"metin": "Boyut Sınırı: Diziler sabit bir boyuta sahiptir ve çalışma zamanında dinamik olarak büyümezler.",
+"id": "14.10"
+},
+{
+"sayfa": 14,
+"tip": "h2",
+"metin": "Dizileri Tanımlama ve Oluşturma",
+"slayt": "12",
+"kalin": true,
+"id": "14.11"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Diziler, belleği işgal eden nesnelerdir",
+"id": "14.12"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "new anahtar kelimesi ile dizi dinamik olarak oluşturulur",
+"id": "14.13"
+},
+{
+"sayfa": 14,
+"tip": "kod",
+"metin": "int c[] = new int[ 12 ];\nveya\nint c[];              // dizi değişkenini bildir\nc = new int[ 12 ];    // dizi oluştur\nveya\nint c[] ={-45, 2, 3,6,8,25,10,19,101,23,89,25};",
+"id": "14.14"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "şekillerinde dizi tanımlamaları yapılabilir (Örnek kod: Bölüm 4, Soru 12)",
+"id": "14.15"
+},
+{
+"sayfa": 14,
+"tip": "h2",
+"metin": "Dizilerde Sıralama – Bubble Sort (Kabarcık Sıralama)",
+"slayt": "13-14",
+"kalin": true,
+"id": "14.16"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Bubble - Sort zaman karmaşıklığı O(n²) dir",
+"id": "14.17"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Özel bir durum olarak N elemandan yalnızca C tanesi sıralı değilse zaman karmaşıklığı O(cn) dir.",
+"id": "14.18"
+},
+{
+"sayfa": 14,
+"tip": "b1",
+"metin": "Tasarımı basit ancak etkin bir algoritma değildir.",
+"id": "14.19"
+},
+{
+"sayfa": 15,
+"tip": "b1",
+"metin": "Örnek: Bir diziyi küçükten-büyüğe sıralama",
+"id": "15.1"
+},
+{
+"sayfa": 15,
+"tip": "kod",
+"metin": "public static void main(String[] args) {\n    int c[] ={-45, 2, 3,6,8,25,10,19,101,23,89,25};\n    int temp;\n    for (int i = 0; i < c.length - 1; i++){\n        for (int j = 0; j < c.length - i - 1; j++)\n            if (c[j] > c[j + 1]) {\n                temp = c[j];\n                c[j] = c[j + 1];\n                c[j + 1] = temp;\n            }\n    }\n}",
+"id": "15.2"
+},
+{
+"sayfa": 15,
+"tip": "h2",
+"metin": "Dizilerde Arama İşlemi – Linear Search",
+"slayt": "15-16",
+"kalin": true,
+"id": "15.3"
+},
+{
+"sayfa": 15,
+"tip": "b1",
+"metin": "Sıralanmamış bir dizide, arama işlemi ilk elemandan son elemana doğru doğrusal geçişle gerçekleştirilebilir",
+"id": "15.4"
+},
+{
+"sayfa": 15,
+"tip": "kod",
+"metin": "int c[] ={-45,2,3,6,8,25,10,19,101,23,89,25};\nint key=25;\nfor (int i = 0; i < c.length; i++) {\n    if(c[i]==key){\n        System.out.println(i+\" \"+c[i]);\n        break;\n    }\n}",
+"id": "15.5"
+},
+{
+"sayfa": 15,
+"tip": "h2",
+"metin": "Dizilerde Arama İşlemi – Binary Search",
+"slayt": "17-20",
+"kalin": true,
+"id": "15.6"
+},
+{
+"sayfa": 15,
+"tip": "b1",
+"metin": "Büyük, sıralı diziler için verimli",
+"id": "15.7"
+},
+{
+"sayfa": 15,
+"tip": "b1",
+"metin": "Her geçişte aramada öğelerin yarısını eler",
+"id": "15.8"
+},
+{
+"sayfa": 15,
+"tip": "b1",
+"metin": "Ortadaki dizi öğesini arama anahtarıyla karşılaştır",
+"id": "15.9"
+},
+{
+"sayfa": 15,
+"tip": "b2",
+"metin": "Öğe anahtara eşitse",
+"id": "15.10"
+},
+{
+"sayfa": 15,
+"tip": "b3",
+"metin": "Dizi dizinini döndür",
+"id": "15.11"
+},
+{
+"sayfa": 15,
+"tip": "b2",
+"metin": "Öğe anahtardan küçükse",
+"id": "15.12"
+},
+{
+"sayfa": 15,
+"tip": "b3",
+"metin": "Dizinin ilk yarısında aramayı tekrarla",
+"id": "15.13"
+},
+{
+"sayfa": 15,
+"tip": "b2",
+"metin": "Öğe anahtardan büyükse",
+"id": "15.14"
+},
+{
+"sayfa": 15,
+"tip": "b3",
+"metin": "Dizinin ikinci yarısında aramayı tekrarla",
+"id": "15.15"
+},
+{
+"sayfa": 15,
+"tip": "b2",
+"metin": "Aramaya devam et",
+"id": "15.16"
+},
+{
+"sayfa": 15,
+"tip": "b3",
+"metin": "Öğe arama anahtarına eşit olana kadar aramaya devam et (başarılı)",
+"id": "15.17"
+},
+{
+"sayfa": 16,
+"tip": "b3",
+"metin": "Arama, anahtara eşit olmayan bir öğe içeriyorsa (başarısız)",
+"id": "16.1"
+},
+{
+"sayfa": 16,
+"tip": "kod",
+"metin": "public static void main(String[] args) {\n    int c[] ={-10,21,56,85,96,99,101,125,256};\n    int aranan=25, enb=c.length-1, enk=0,flag=0;\n    while (enb-enk>1) {\n        int bakilan=(enb+enk)/2;\n        if(c[bakilan]==aranan){\n            flag=1;\n            System.out.println(\"Index No...:\"+bakilan);\n            break;\n        }\n        else if(c[bakilan]<aranan){\n            enk=bakilan;\n        }\n        else{\n            enb=bakilan;\n        }\n    }\n    if(flag==0){\n        System.err.println(\"Aranan Değer bulunamadı\");\n    }}",
+"id": "16.2"
+},
+{
+"sayfa": 16,
+"tip": "b1",
+"metin": "Linear Search vs. Binary Search (slayttaki 17 elemanlı dizide 37 aranıyor)",
+"id": "16.3"
+},
+{
+"sayfa": 16,
+"tip": "resim",
+"kutu": [
+156.0,
+336.7,
+439.5,
+500.2
+],
+"id": "16.4"
+},
+{
+"sayfa": 16,
+"tip": "h2",
+"metin": "Çok Boyutlu Diziler (Multidimensional Arrays)",
+"slayt": "21-22",
+"kalin": true,
+"id": "16.5"
+},
+{
+"sayfa": 16,
+"tip": "b1",
+"metin": "İki boyutlu dizilere odaklanma.",
+"id": "16.6"
+},
+{
+"sayfa": 16,
+"tip": "b1",
+"metin": "Görsel: Satır ve sütunlardan oluşan bir tablo (matrix) olarak düşünmek.",
+"id": "16.7"
+},
+{
+"sayfa": 16,
+"tip": "b1",
+"metin": "Bildirim ve Oluşturma:",
+"id": "16.8"
+},
+{
+"sayfa": 16,
+"tip": "kod",
+"metin": "int[][] matris = new int[3][4]; // 3 satır, 4 sütun",
+"id": "16.9"
+},
+{
+"sayfa": 16,
+"tip": "b1",
+"metin": "Dizi Başlatıcıları ile Oluşturma:",
+"id": "16.10"
+},
+{
+"sayfa": 16,
+"tip": "kod",
+"metin": "int[][] matris = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };",
+"id": "16.11"
+},
+{
+"sayfa": 16,
+"tip": "b1",
+"metin": "İç içe geçmiş döngülerle (nested loops) çok boyutlu dizilerde gezinme.",
+"id": "16.12"
+},
+{
+"sayfa": 16,
+"tip": "b1",
+"metin": "Düzensiz Diziler (Jagged Arrays): Her satırın farklı uzunlukta olabildiği diziler.",
+"id": "16.13"
+},
+{
+"sayfa": 17,
+"tip": "h1",
+"metin": "1.3 Nesne Yönelimli Programlamada Genel Kavramlar: Kalıtım ve Polimorfizim (Kavramlar 1)",
+"kalin": true,
+"id": "17.1"
+},
+{
+"sayfa": 17,
+"tip": "h2",
+"metin": "Nesne Yönelimli Programlamanın İlkeleri",
+"slayt": "2-7",
+"kalin": true,
+"id": "17.3"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Soyutlama (Abstraction).",
+"id": "17.4"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Kalıtım (Inheritance).",
+"id": "17.5"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Kapsülleme (Encapsulation).",
+"id": "17.6"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Çok Biçimlilik (Polymorphism).",
+"id": "17.7"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Soyutlama (Abstraction):",
+"kalin": true,
+"id": "17.8"
+},
+{
+"sayfa": 17,
+"tip": "b2",
+"metin": "Soyutlama, içsel detayların gizlenmesi ve ihtiyaç duyulan şeylerin ortaya çıkarılması anlamına gelir.",
+"id": "17.9"
+},
+{
+"sayfa": 17,
+"tip": "b2",
+"metin": "Örnek1: Araba kullanan bir adamı düşünelim, araba kullanırken direksiyon, vites, gaz pedalı vb. kullanımına odaklanır. Arabanın iç mekanizmasını bilmesine gerek yoktur.",
+"id": "17.10"
+},
+{
+"sayfa": 17,
+"tip": "b2",
+"metin": "Örnek 2: Telefon kullanan bir adamı düşünelim, telefon kullanırken sadece telefonun kullanımına odaklanır. Telefonun iç mekanizmasını bilmesine gerek yoktur.",
+"id": "17.11"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Kapsülleme (Encapsulation):",
+"kalin": true,
+"id": "17.12"
+},
+{
+"sayfa": 17,
+"tip": "b2",
+"metin": "Kapsülleme, verileri tek bir bölümde gruplandırma işlemidir.",
+"id": "17.13"
+},
+{
+"sayfa": 17,
+"tip": "b2",
+"metin": "Örnek1: Komple televizyon tek bir kutudur ve tüm mekanizma kutunun içinde gizlenmiştir, hepsi kapsüllenmiştir.",
+"id": "17.14"
+},
+{
+"sayfa": 17,
+"tip": "resim",
+"kutu": [
+179.2,
+351.0,
+416.2,
+516.7
+],
+"id": "17.15"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Kalıtım (Inheritance):",
+"kalin": true,
+"id": "17.16"
+},
+{
+"sayfa": 17,
+"tip": "b2",
+"metin": "Kalıtım, bir nesnenin veya sınıfın, var olan sınıfın ve nesnenin özelliklerini yeniden kullanarak tasarlanması anlamına gelir.",
+"id": "17.17"
+},
+{
+"sayfa": 17,
+"tip": "b2",
+"metin": "Örnek1: Örnek: Eski tip bir televizyon ekstra özelliklerle, eski televizyonun özelliklerinin tekrar kullanıldığı ince ve akıllı bir televizyona dönüştürülüyor.",
+"id": "17.18"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Polymorphism (Polimorfizm):",
+"kalin": true,
+"id": "17.19"
+},
+{
+"sayfa": 17,
+"tip": "b2",
+"metin": "Polimorfizm: Polimorfizm, tek bir işlemi farklı şekillerde gerçekleştirebilmemiz anlamına gelen bir kavramdır.",
+"id": "17.20"
+},
+{
+"sayfa": 17,
+"tip": "h2",
+"metin": "Sınıf ve Nesne",
+"slayt": "8-10",
+"kalin": true,
+"id": "17.21"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Nesne, özellikleri ve davranışları açısından tanımlanır.",
+"id": "17.22"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Davranışların işleyişi, özellikleri etkiler.",
+"id": "17.23"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Dünyadaki her şey, özellikleri ve davranışları açısından tanımlanabilir.",
+"id": "17.24"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Tek bir sınıf için birçok nesne olabilir.",
+"id": "17.25"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Tek bir sınıf tarafından birden fazla nesne oluşturulabilir.",
+"id": "17.26"
+},
+{
+"sayfa": 17,
+"tip": "b1",
+"metin": "Bir ev, bir araba veya bir televizyon bir nesnedir ama nesnenin tasarımı veya planı bir sınıftır.",
+"id": "17.27"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Örnek 1: Aşağıda bilgileri verilen sınıfı oluşturup kullanın",
+"id": "18.1"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Örnek 2: Aşağıda bilgileri verilen sınıfı oluşturup kullanın. (Data Hiding kullan)",
+"id": "18.2"
+},
+{
+"sayfa": 18,
+"tip": "resim",
+"kutu": [
+303.7,
+80.2,
+555.7,
+192.0
+],
+"id": "18.3"
+},
+{
+"sayfa": 18,
+"tip": "resim",
+"kutu": [
+39.7,
+84.0,
+291.7,
+188.2
+],
+"id": "18.4"
+},
+{
+"sayfa": 18,
+"tip": "h2",
+"metin": "Kalıtım: Generalisation ve Specialisation",
+"slayt": "11-12",
+"kalin": true,
+"id": "18.5"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Genelleme:",
+"kalin": true,
+"id": "18.6"
+},
+{
+"sayfa": 18,
+"tip": "b2",
+"metin": "Genellemede, sınıf gruplarına tek bir isimle Süper Sınıf denir.",
+"id": "18.7"
+},
+{
+"sayfa": 18,
+"tip": "b2",
+"metin": "Genelleme, Aşağıdan Yukarıya anlamına gelir.",
+"id": "18.8"
+},
+{
+"sayfa": 18,
+"tip": "b2",
+"metin": "Genellemede, Süper Sınıf, birden fazla alt sınıfın gruplandırılmasıyla oluşturulur.",
+"id": "18.9"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Specialisation :",
+"kalin": true,
+"id": "18.10"
+},
+{
+"sayfa": 18,
+"tip": "b2",
+"metin": "Specialisationda, mevcut somut sınıfın özellikleri ödünç alınarak ve yeni özellikler eklenerek yeni bir Alt Sınıf oluşturulur.",
+"id": "18.11"
+},
+{
+"sayfa": 18,
+"tip": "b2",
+"metin": "Specialisation, Yukarıdan Aşağıya anlamına gelir.",
+"id": "18.12"
+},
+{
+"sayfa": 18,
+"tip": "b2",
+"metin": "Specialisationda, yeni bir Sınıf mevcut bir Üst Sınıftan türetilir",
+"id": "18.13"
+},
+{
+"sayfa": 18,
+"tip": "resim",
+"kutu": [
+39.7,
+383.2,
+291.7,
+450.7
+],
+"id": "18.14"
+},
+{
+"sayfa": 18,
+"tip": "resim",
+"kutu": [
+303.7,
+384.0,
+555.7,
+450.0
+],
+"id": "18.15"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Kalıtım (Inheritance), mevcut bir Sınıfın özelliklerini yeni bir Sınıfa aktarma sürecidir.",
+"id": "18.16"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Örnek: Daire ve Silindir alan ve hacim hesaplamalarında kalıtım kullanarak bir uygulama geliştiriniz",
+"id": "18.17"
+},
+{
+"sayfa": 18,
+"tip": "h2",
+"metin": "Polymorfizim: Method Overriding",
+"slayt": "13-15",
+"kalin": true,
+"id": "18.18"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Üst Sınıf'ın metodu Alt Sınıf'ta yeniden tanımlanır.",
+"id": "18.19"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Metot, nesneye bağlı olarak çağrılır.",
+"id": "18.20"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "Metot geçersiz kılma, Kalıtım yoluyla gerçekleştirilir.",
+"id": "18.21"
+},
+{
+"sayfa": 18,
+"tip": "kod",
+"metin": "class super{\n  public void display(){\n  System.out.println(\"Merhaba\");\n  }\n}\nclass sub extends super{\n  public void display(){\n  System.out.println(\"Merhaba Hoşgeldin\");\n  }}",
+"id": "18.22"
+},
+{
+"sayfa": 18,
+"tip": "b1",
+"metin": "TV / SmartTV örneği: Bölüm 4, Soru 17.",
+"id": "18.23"
+},
+{
+"sayfa": 19,
+"tip": "h2",
+"metin": "Polymorfizim: Method Overloading",
+"slayt": "16",
+"kalin": true,
+"id": "19.1"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "Java'da overloading, bir sınıfta aynı isme sahip ancak farklı tip ve parametre sayısına sahip birden fazla metot tanımlamaya olanak sağlayan özelliktir.",
+"id": "19.2"
+},
+{
+"sayfa": 19,
+"tip": "kod",
+"metin": "public class MathOperations {\n    public int add (int a, int b) {\n        return a + b;\n    }\n    public double add (double a, double b, double c) {\n        return a + b + c;\n    }\n}",
+"id": "19.3"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "Aynı Class → add (a, b) ve add (a, b, c)",
+"id": "19.4"
+},
+{
+"sayfa": 19,
+"tip": "h1",
+"metin": "1.4 Soyut Sınıflar(Astract Classes) (Kavramlar 2)",
+"kalin": true,
+"id": "19.5"
+},
+{
+"sayfa": 19,
+"tip": "h2",
+"metin": "Soyut Sınıflar (Abstract Classes)",
+"slayt": "3-4",
+"kalin": true,
+"id": "19.6"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "Soyut Sınıf Nedir?",
+"kalin": true,
+"id": "19.7"
+},
+{
+"sayfa": 19,
+"tip": "b2",
+"metin": "Sınıflar; Soyut (abstract class) sınıf ve Somut sınıf olmak üzere ikiye ayrılır.",
+"id": "19.8"
+},
+{
+"sayfa": 19,
+"tip": "kod",
+"metin": "abstract class Bike {\n    Bike() {\n        System.out.print(\"Bike\");\n    }\n    abstract void display();\n}\nclass Honda extends Bike {\n    void display() {\n        System.out.print(\"Honda\");\n    }\n}",
+"id": "19.9"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "abstract anahtar kelimesi class'tan önce kullanılıyorsa, abstract Sınıf'tır.",
+"id": "19.10"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "class'tan önce hiçbir şey yazılmamışsa, Somut Sınıf'tır.",
+"id": "19.11"
+},
+{
+"sayfa": 19,
+"tip": "kod",
+"metin": "class MainClass {\n    public static void main(String[] args) {\n        Bike bike = new Bike();      ✗\n        Bike bike;                   ✓\n        Honda h = new Honda();       ✓\n        h.display();\n    }\n}",
+"id": "19.12"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "abstract sınıfın nesnesi oluşturulamaz",
+"id": "19.13"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "Somut sınıfın nesnesi oluşturulabilir.",
+"id": "19.14"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "abstract sınıfa referans verilmesine izin verilir.",
+"id": "19.15"
+},
+{
+"sayfa": 19,
+"tip": "h2",
+"metin": "Soyut Metotlar (Abstract Methods)",
+"slayt": "5-6",
+"kalin": true,
+"id": "19.16"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "Gövdesi olmayan metotlara abstract metot denir. (Örnek: yukarıdaki Bike / Honda kodu)",
+"id": "19.17"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "Metot abstract olarak tanımlanmalıdır.",
+"id": "19.18"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "Bir sınıfın yöntemlerinden en az biri abstract ise o sınıfta abstract olmak zorundadır.",
+"id": "19.19"
+},
+{
+"sayfa": 19,
+"tip": "b1",
+"metin": "Başka bir sınıf abstract sınıfı miras alırsa, o sınıf da abstract sınıf olur.",
+"id": "19.20"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Kalıtım alan sınıf somut bir sınıf olmak için kalıtım olarak aldığı abstract metodları (override) geçersiz kılması gerekir.",
+"id": "20.1"
+},
+{
+"sayfa": 20,
+"tip": "h2",
+"metin": "Abstract Sınıfların Kullanım Amacı",
+"slayt": "7-8",
+"kalin": true,
+"id": "20.2"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "abstract sınıflar, standartları uygulamak ve metotları paylaşmak için kullanılır.",
+"id": "20.3"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Alt sınıflar, standartları takip etmek içindir.",
+"id": "20.4"
+},
+{
+"sayfa": 20,
+"tip": "kod",
+"metin": "abstract class Standartlar {\n    abstract void metot1();\n    abstract void metot2();\n    abstract void metot3();\n}\nclass StandartUygulama extends Standartlar {\n    Honda(){\n    metot1() {\n        ……….\n    }\n    metot2() {\n        ……….\n    }\n    metot3() {\n        ……….\n    }\n}",
+"id": "20.5"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Abstract Sınıf UML Diyagramı",
+"id": "20.6"
+},
+{
+"sayfa": 20,
+"tip": "resim",
+"kutu": [
+127.5,
+385.5,
+468.0,
+581.2
+],
+"id": "20.7"
+},
+{
+"sayfa": 20,
+"tip": "h1",
+"metin": "1.5 Arayüzler (Interfaces) (Kavramlar 3 ve 4)",
+"kalin": true,
+"id": "20.8"
+},
+{
+"sayfa": 20,
+"tip": "h2",
+"metin": "Interface Nedir?",
+"slayt": "3",
+"kalin": true,
+"id": "20.9"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Java'da arayüz bir sınıfın taslağıdır.",
+"id": "20.10"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Interfaceler, Java'da abstraction ve polymorphism sağlamak için kullanılan yapılardır.",
+"id": "20.11"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Tamamen soyut (abstract) metotlar ve sabitler (final variables) içerebilirler.",
+"id": "20.12"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Tüm metotlar varsayılan olarak soyuttur (Java 8 öncesi).",
+"id": "20.13"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Sınıflar genişletilir (extends), ancak Interfaceler uygulanır (implement).",
+"id": "20.14"
+},
+{
+"sayfa": 20,
+"tip": "b1",
+"metin": "Interfacede, Interface ve uygulanan sınıfın nesnesine referans verebiliriz.",
+"id": "20.15"
+},
+{
+"sayfa": 21,
+"tip": "b1",
+"metin": "Çoklu Arayüz Uygulama",
+"kalin": true,
+"id": "21.1"
+},
+{
+"sayfa": 21,
+"tip": "b1",
+"metin": "Java'da bir sınıf, yalnızca tek bir sınıftan miras alabilir (genişletebilir)",
+"id": "21.2"
+},
+{
+"sayfa": 21,
+"tip": "b1",
+"metin": "Ancak, bir sınıf birden fazla arayüzü uygulayabilir.",
+"id": "21.3"
+},
+{
+"sayfa": 21,
+"tip": "b2",
+"metin": "Bu özellik, Java'da birden fazla kalıtımın (çoklu miras) yol açabileceği sorunlardan kaçınırken, sınıfların birden fazla davranış kümesini benimsemesine olanak tanır.",
+"id": "21.4"
+},
+{
+"sayfa": 21,
+"tip": "h2",
+"metin": "Örnek: Interface oluşturulması ve kullanılması",
+"slayt": "4-6",
+"kalin": true,
+"id": "21.5"
+},
+{
+"sayfa": 21,
+"tip": "kod",
+"metin": "interface Printable{\n  void print();\n}\nclass Printer implements Printable{\n  public void print(){\n    System.out.println(\"Hello\");\n  }\n}\npublic class Main{\n  public static void main(String args[]){\n    Printable p=new Printer();\n    p.print();\n  }\n}",
+"id": "21.6"
+},
+{
+"sayfa": 21,
+"tip": "tablo",
+"hucre": [
+[
+"Kod parçası",
+"Slayttaki açıklama"
+],
+[
+"interface Printable{ ... }",
+"Interface bildirimi"
+],
+[
+"class Printer implements Printable{ ... }",
+"Interface'den iplements kullanılarak kalıtım alınması"
+],
+[
+"Printable p=new Printer();",
+"Interface'den kalıtım alan sınıfın nesnesinin interfaceden oluşturulması"
+]
+],
+"id": "21.7"
+},
+{
+"sayfa": 21,
+"tip": "h2",
+"metin": "UML diyagramı verilen classların ve interfacelerin java kodlarını yazınız",
+"slayt": "7-8",
+"kalin": true,
+"id": "21.8"
+},
+{
+"sayfa": 21,
+"tip": "resim",
+"kutu": [
+111.7,
+464.2,
+483.8,
+726.7
+],
+"id": "21.9"
+},
+{
+"sayfa": 22,
+"tip": "resim",
+"kutu": [
+111.7,
+42.7,
+483.8,
+342.0
+],
+"id": "22.1"
+},
+{
+"sayfa": 22,
+"tip": "b1",
+"metin": "İkisinin de Java kodu Bölüm 3'te.",
+"id": "22.2"
+},
+{
+"sayfa": 22,
+"tip": "h1",
+"metin": "1.6 Java Veri Tabanı İşlemleri (JDBC)",
+"kalin": true,
+"id": "22.3"
+},
+{
+"sayfa": 22,
+"tip": "h2",
+"metin": "Giriş",
+"slayt": "2",
+"id": "22.3b"
+},
+{
+"sayfa": 22,
+"tip": "b1",
+"metin": "Java Programlama Dilinde Veri Tabanı İşlemler (JDBC)",
+"kalin": true,
+"id": "22.4"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "JDBC nedir?",
+"id": "22.5"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "Java – Veritabanı bağlantısı",
+"id": "22.6"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "Statement & PreparedStatement",
+"id": "22.7"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "CRUD işlemleri",
+"id": "22.8"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "Hatalar ve iyi yöntemler",
+"id": "22.9"
+},
+{
+"sayfa": 22,
+"tip": "h2",
+"metin": "JDBC Nedir?",
+"slayt": "3",
+"kalin": true,
+"id": "22.10"
+},
+{
+"sayfa": 22,
+"tip": "b1",
+"metin": "JDBC (Java Database Connectivity)",
+"kalin": true,
+"id": "22.11"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "Java'nın veritabanları ile iletişim kurmasını sağlar",
+"id": "22.12"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "SQL sorgularını Java üzerinden çalıştırır",
+"id": "22.13"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "MySQL, PostgreSQL, Oracle gibi DB'leri destekler",
+"id": "22.14"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "JDBC → Java ile Veritabanı arasında köprü",
+"id": "22.15"
+},
+{
+"sayfa": 22,
+"tip": "h2",
+"metin": "JDBC MİMARİSİ",
+"slayt": "4-5",
+"kalin": true,
+"id": "22.16"
+},
+{
+"sayfa": 22,
+"tip": "b1",
+"metin": "JDBC Bileşenleri",
+"kalin": true,
+"id": "22.17"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "Driver → Veritabanına özel sürücü",
+"id": "22.18"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "Connection → Veritabanı bağlantısı",
+"id": "22.19"
+},
+{
+"sayfa": 22,
+"tip": "b2",
+"metin": "Statement / PreparedStatement → SQL çalıştırma",
+"id": "22.20"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "ResultSet → Sonuçları alma",
+"id": "23.1"
+},
+{
+"sayfa": 23,
+"tip": "resim",
+"kutu": [
+156.0,
+63.0,
+439.5,
+258.7
+],
+"id": "23.2"
+},
+{
+"sayfa": 23,
+"tip": "h2",
+"metin": "Java Application (Java Uygulaması)",
+"slayt": "6",
+"kalin": true,
+"id": "23.3"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "Programcının yazdığın Java programıdır",
+"id": "23.4"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "Swing, Console, Web (Servlet, Spring) olabilir",
+"id": "23.5"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "Veri tabanına doğrudan değil, JDBC üzerinden erişir",
+"id": "23.6"
+},
+{
+"sayfa": 23,
+"tip": "h2",
+"metin": "JDBC API",
+"slayt": "7",
+"kalin": true,
+"id": "23.7"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "Java'nın sunduğu standart veritabanı arayüzüdür",
+"id": "23.8"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "java.sql paketi burada bulunur",
+"id": "23.9"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "İçinde bulunan önemli sınıflar:",
+"id": "23.10"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "Connection",
+"id": "23.11"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "PreparedStatement",
+"id": "23.12"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "ResultSet",
+"id": "23.13"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "SQLException",
+"id": "23.14"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "DriverManager",
+"id": "23.15"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "Avantajı:",
+"id": "23.16"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "Java kodun hangi veritabanı olursa olsun aynı kalır",
+"id": "23.17"
+},
+{
+"sayfa": 23,
+"tip": "h2",
+"metin": "DriverManager",
+"slayt": "8-9",
+"kalin": true,
+"id": "23.18"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "DriverManager",
+"kalin": true,
+"id": "23.19"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "JDBC ile veri tabanı sürücüleri arasında köprü görevi görür",
+"id": "23.20"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "Hangi veri tabanına bağlanacağını URL'den anlar",
+"id": "23.21"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "Uygun driver'ı otomatik seçer",
+"id": "23.22"
+},
+{
+"sayfa": 23,
+"tip": "kod",
+"metin": "Connection conn = DriverManager.getConnection(url, user, pass);",
+"id": "23.23"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "URL'ye bakarak karar verir:",
+"kalin": true,
+"id": "23.24"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "jdbc:mysql:// → MySQL",
+"id": "23.25"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "jdbc:oracle: → Oracle",
+"id": "23.26"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "jdbc:postgresql: → PostgreSQL",
+"id": "23.27"
+},
+{
+"sayfa": 23,
+"tip": "b1",
+"metin": "JDBC Driver (Veritabanı Sürücüsü)",
+"kalin": true,
+"id": "23.28"
+},
+{
+"sayfa": 23,
+"tip": "b2",
+"metin": "Her veri tabanı için özel bir driver vardır",
+"id": "23.29"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "JDBC çağrılarını, veri tabanının anlayacağı dile çevirir",
+"id": "24.1"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Örnek Driver'lar:",
+"id": "24.2"
+},
+{
+"sayfa": 24,
+"tip": "b3",
+"metin": "Oracle JDBC Driver",
+"id": "24.3"
+},
+{
+"sayfa": 24,
+"tip": "b3",
+"metin": "MySQL Connector/J",
+"id": "24.4"
+},
+{
+"sayfa": 24,
+"tip": "b3",
+"metin": "PostgreSQL JDBC Driver",
+"id": "24.5"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Driver olmadan bağlantı kurulamaz",
+"id": "24.6"
+},
+{
+"sayfa": 24,
+"tip": "b1",
+"metin": "Veritabanları (Oracle – MySQL – PostgreSQL)",
+"kalin": true,
+"id": "24.7"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Gerçek verilerin tutulduğu katmandır",
+"id": "24.8"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "JDBC Driver sayesinde Java ile haberleşir",
+"id": "24.9"
+},
+{
+"sayfa": 24,
+"tip": "h2",
+"metin": "DataBase Connection Class",
+"slayt": "10-14",
+"kalin": true,
+"id": "24.10"
+},
+{
+"sayfa": 24,
+"tip": "b1",
+"metin": "Gerekli Sınıflar(Classes):",
+"id": "24.11"
+},
+{
+"sayfa": 24,
+"tip": "kod",
+"metin": "import java.sql.Connection;\nimport java.sql.DriverManager;\nimport java.sql.SQLException;\nimport java.sql.PreparedStatement;\nimport java.sql.ResultSet;",
+"id": "24.12"
+},
+{
+"sayfa": 24,
+"tip": "b1",
+"metin": "Connection",
+"kalin": true,
+"id": "24.13"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Java ile veritabanı arasındaki bağlantıyı temsil eder",
+"id": "24.14"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "SQL işlemleri bu bağlantı üzerinden yapılır",
+"id": "24.15"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Açılmalı ve iş bitince kapatılmalıdır",
+"id": "24.16"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Bağlantı ifadesi:",
+"id": "24.17"
+},
+{
+"sayfa": 24,
+"tip": "kod",
+"metin": "Connection conn = DriverManager.getConnection(url, user, pass);",
+"id": "24.18"
+},
+{
+"sayfa": 24,
+"tip": "b1",
+"metin": "PreparedStatement",
+"kalin": true,
+"id": "24.19"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Parametreli SQL sorguları çalıştırmak için kullanılır",
+"id": "24.20"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "SQL Injection'a karşı güvenlidir",
+"id": "24.21"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "? ile parametre alır",
+"id": "24.22"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Bağlantı ifadesi:",
+"id": "24.23"
+},
+{
+"sayfa": 24,
+"tip": "kod",
+"metin": "PreparedStatement ps =\n    conn.prepareStatement(\"SELECT * FROM ogrenci WHERE id=?\");",
+"id": "24.24"
+},
+{
+"sayfa": 24,
+"tip": "b1",
+"metin": "ResultSet",
+"kalin": true,
+"id": "24.25"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "SELECT sorgusundan dönen sonuç kümesini tutar",
+"id": "24.26"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Satır satır verileri okumamızı sağlar",
+"id": "24.27"
+},
+{
+"sayfa": 24,
+"tip": "kod",
+"metin": "while (rs.next()) {\n    System.out.println(rs.getString(\"ad\"));\n}",
+"id": "24.28"
+},
+{
+"sayfa": 24,
+"tip": "b1",
+"metin": "DriverManager",
+"kalin": true,
+"id": "24.29"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "JDBC driver'larını yönetir ve seçer",
+"id": "24.30"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Verilen URL'ye göre doğru veritabanı sürücüsünü kullanır",
+"id": "24.31"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Connection oluşturur",
+"id": "24.32"
+},
+{
+"sayfa": 24,
+"tip": "b1",
+"metin": "SQLException",
+"kalin": true,
+"id": "24.33"
+},
+{
+"sayfa": 24,
+"tip": "b2",
+"metin": "Veritabanı işlemleri sırasında oluşan hataları yakalar",
+"id": "24.34"
+},
+{
+"sayfa": 25,
+"tip": "b2",
+"metin": "Bağlantı, sorgu, parametre hatalarını bildirir",
+"id": "25.1"
+},
+{
+"sayfa": 25,
+"tip": "kod",
+"metin": "catch (SQLException e) {\n    e.printStackTrace();\n}",
+"id": "25.2"
+},
+{
+"sayfa": 25,
+"tip": "h2",
+"metin": "Örnek Uygulama: Bağlantı",
+"slayt": "15-16",
+"kalin": true,
+"id": "25.3"
+},
+{
+"sayfa": 25,
+"tip": "b1",
+"metin": "Database Bağlantı Değişkenleri:",
+"id": "25.4"
+},
+{
+"sayfa": 25,
+"tip": "kod",
+"metin": "private String url = \"jdbc:mysql://localhost:3306/deneme\";\nprivate String driverName = \"com.mysql.cj.jdbc.Driver\";\nprivate String username = \"root\";\nprivate String password = \"MyS12345*\";\nprivate Connection con = null;",
+"id": "25.5"
+},
+{
+"sayfa": 25,
+"tip": "b1",
+"metin": "Database Bağlantı Metodu:",
+"id": "25.6"
+},
+{
+"sayfa": 25,
+"tip": "kod",
+"metin": "public Connection getConnection(){\n    try {\n        Class.forName(driverName);\n        con = DriverManager.getConnection(url, username, password);\n        System.out.println(\"Veritabani baglantisi basarili.\");\n    } catch (ClassNotFoundException e) {\n        System.out.println(\"Driver bulunamadi.\");\n        e.printStackTrace();\n    } catch (SQLException e) {\n        System.out.println(\"Veritabani baglantisi basarisiz.\");\n        e.printStackTrace();\n    }\n    return con;\n}",
+"id": "25.7"
+},
+{
+"sayfa": 25,
+"tip": "h2",
+"metin": "Örnek Uygulama: Insert-Update-Delete ve Select Metotları",
+"slayt": "17-18",
+"kalin": true,
+"id": "25.8"
+},
+{
+"sayfa": 25,
+"tip": "b1",
+"metin": "Database Insert-Update-Delete Metodu:",
+"id": "25.9"
+},
+{
+"sayfa": 25,
+"tip": "kod",
+"metin": "public void ogrenciEkle1(String query, Object...params) {\n    try (Connection con = getConnection();\n         PreparedStatement ps = con.prepareStatement(query)) {\n        for (int i = 0; i < params.length; i++) {\n            ps.setObject(i + 1, params[i]);\n        }\n        ps.executeUpdate();\n        con.close();\n    } catch (SQLException ex) {\n        System.getLogger(DataBaseOperations.class.getName())\n            .log(System.Logger.Level.ERROR,(String) null, ex);\n    }\n}",
+"id": "25.10"
+},
+{
+"sayfa": 26,
+"tip": "b1",
+"metin": "Database Select(Search) Metodu:",
+"id": "26.1"
+},
+{
+"sayfa": 26,
+"tip": "kod",
+"metin": "public ResultSet selectSearch(String query, Object...params){\n    ResultSet rs=null;\n    Connection con=getConnection();\n    PreparedStatement ps=null;\n    try {\n        ps=con.prepareStatement(query);\n        for (int i = 0; i < params.length; i++) {\n            ps.setObject(i+1, params[i]);\n        }\n        rs=ps.executeQuery();\n    } catch (SQLException ex) {\n        System.getLogger(NewClassDataBase.class.getName())\n            .log(System.Logger.Level.ERROR, (String) null, ex);\n    }\n    return rs;\n}",
+"id": "26.2"
+},
+{
+"sayfa": 26,
+"tip": "h2",
+"metin": "Ekleme, Güncelleme, Silme",
+"slayt": "19-21",
+"kalin": true,
+"id": "26.3"
+},
+{
+"sayfa": 26,
+"tip": "b1",
+"metin": "Database Ekleme(Insert) :",
+"id": "26.4"
+},
+{
+"sayfa": 26,
+"tip": "kod",
+"metin": "int o_id=Integer.parseInt(jtxt_Id.getText());\nString o_ad=jtxt_ad.getText();\nString o_soyad=jtxt_soyad.getText();\nString o_email=jtxt_email.getText();\nString query=\"Insert into T_Ogrenci(O_Id, O_Ad, O_Soyad, O_Email) values(?,?,?,?)\";\nncdb.insertUpdateDelete(query, o_id, o_ad, o_soyad,o_email);\nJOptionPane.showMessageDialog(rootPane, \"Kayıt Eklendi\");",
+"id": "26.5"
+},
+{
+"sayfa": 26,
+"tip": "b1",
+"metin": "Database Güncelleme(Update) :",
+"id": "26.6"
+},
+{
+"sayfa": 26,
+"tip": "kod",
+"metin": "int o_id=Integer.parseInt(jtxt_Id.getText());\nString o_ad=jtxt_ad.getText();\nString o_soyad=jtxt_soyad.getText();\nString o_email=jtxt_email.getText();\nString query=\"Update T_Ogrenci SET O_Ad=?, O_Soyad=?, O_Email=? where O_Id=?\";\nncdb.insertUpdateDelete(query, o_ad, o_soyad, o_email, o_id);\nJOptionPane.showMessageDialog(rootPane, \"KayıtGüncellendi\");",
+"id": "26.7"
+},
+{
+"sayfa": 26,
+"tip": "b1",
+"metin": "Database Silme(Delete) :",
+"id": "26.8"
+},
+{
+"sayfa": 26,
+"tip": "kod",
+"metin": "int o_id=Integer.parseInt(jtxt_Id.getText());\nString query=\"Delete from T_Ogrenci where O_Id=?\";\nncdb.insertUpdateDelete(query, o_id);\nJOptionPane.showMessageDialog(rootPane, \"Kayıt Silindi\");",
+"id": "26.9"
+},
+{
+"sayfa": 27,
+"tip": "h2",
+"metin": "Listeleme (Select)",
+"slayt": "22-23",
+"kalin": true,
+"id": "27.1"
+},
+{
+"sayfa": 27,
+"tip": "b1",
+"metin": "Tek kayıt:",
+"id": "27.2"
+},
+{
+"sayfa": 27,
+"tip": "kod",
+"metin": "int o_id=Integer.parseInt(jtxt_Id.getText());\nString query=\"Select * from T_Ogrenci where O_Id=?\";\nResultSet rs=ncdb.selectSearch(query, o_id);\ntry {\n    if(rs.next()){\n        jtxt_Id.setText(String.valueOf(rs.getInt(\"O_Id\")));\n        jtxt_ad.setText(rs.getString(\"O_Ad\"));\n        jtxt_soyad.setText(rs.getString(\"O_Soyad\"));\n        jtxt_email.setText(rs.getString(\"O_Email\"));\n    }\n} catch (SQLException ex) {\n    System.getLogger(NewJFrameDBdeneme.class.getName())\n        .log(System.Logger.Level.ERROR, (String) null, ex);\n}",
+"id": "27.3"
+},
+{
+"sayfa": 27,
+"tip": "b1",
+"metin": "Bütün kayıtlar (JTable'a):",
+"id": "27.4"
+},
+{
+"sayfa": 27,
+"tip": "kod",
+"metin": "String query=\"select * from T_Ogrenci\";\nResultSet rs=dbo.ogrencileriListele1(query);\nDefaultTableModel model = (DefaultTableModel) jtable_liste.getModel();\nmodel.setRowCount(0);\nwhile (rs.next()) {\n    Object[] row={\n        rs.getInt(\"O_Id\"),\n        rs.getString(\"O_Ad\"),\n        rs.getString(\"O_Soyad\"),\n        rs.getString(\"O_Email\")\n    };\n    model.addRow(row);\n}",
+"id": "27.5"
+},
+{
+"sayfa": 28,
+"tip": "h1",
+"metin": "Bölüm 2 – Slaytlarda ve sitede dikkat edilecek yerler",
+"kalin": true,
+"id": "28.1"
+},
+{
+"sayfa": 28,
+"tip": "tablo",
+"hucre": [
+[
+"Yer",
+"Slaytta",
+"Java'da"
+],
+[
+"Java Giriş 10",
+"\"float: \" + value, \"double: \" + temp",
+"Etiketler ters. Çıktı float: 2.4546778 ve double: 3.8 olur."
+],
+[
+"Java Giriş 13-15",
+"//=, **= ve üs alma operatörü",
+"Java'da yok (Python operatörleri). // Java'da yorum satırıdır. Üs için Math.pow(a, b) kullanılır."
+],
+[
+"Java Giriş 14",
+"/= → \"float result\"",
+"İki taraf int ise sonuç yine int: 24/5 = 4."
+],
+[
+"Java Giriş 23",
+"\"tek bir case çalıştırılır\"",
+"Yalnızca break varsa. Yoksa alttaki case'ler de çalışır (Bölüm 4, break'siz switch sorusu)."
+],
+[
+"Diziler 17",
+"\"Öğe anahtardan küçükse ilk yarıda ara\"",
+"Burada \"öğe\" ortadaki eleman diye okunursa ters olur. Doğrusu: aranan ortadakinden küçükse ilk yarı, büyükse ikinci yarı. Slayt 19'daki kod bunu doğru yapıyor."
+],
+[
+"Diziler 19",
+"while (enb-enk>1)",
+"İlk ve son elemana hiç bakılmaz: -10 veya 256 aransa \"bulunamadı\" yazar. Düzeltilmiş hali Bölüm 3'te."
+],
+[
+"Kavramlar 1, 13",
+"class super",
+"super ayrılmış kelimedir, sınıf adı olamaz; kod derlenmez."
+],
+[
+"Kavramlar 2, 4",
+"Bike bike iki kez",
+"Slayt izinli/izinsiz kullanımı gösteriyor. ✗ satır silinmeden kod derlenmez."
+],
+[
+"Kavramlar 2, 6",
+"\"abstract sınıfı miras alan sınıf da abstract olur\"",
+"Abstract metotların hepsini override etmezse geçerli. Hepsini override ederse somut sınıftır (Honda gibi)."
+],
+[
+"Kavramlar 2, 7",
+"StandartUygulama kodu",
+"Şema niteliğinde: Honda() fazladan yazılmış, metotlarda void yok. Yazarken void metot1() { ... } kullan."
+],
+[
+"JDBC 17, 19-23",
+"ogrenciEkle1 / insertUpdateDelete, selectSearch / ogrencileriListele1",
+"Aynı işi yapan metotların adı slaytlar arasında farklı. Kendi kodunda tanımladığın adla çağırdığın ad aynı olmalı."
+]
+],
+"id": "28.2"
+},
+{
+"sayfa": 28,
+"tip": "h1",
+"metin": "Sitedeki (tpointtech) hatalı cevaplar",
+"kalin": true,
+"id": "28.3"
+},
+{
+"sayfa": 28,
+"tip": "tablo",
+"hucre": [
+[
+"Soru",
+"Sitenin cevabı",
+"Doğrusu"
+],
+[
+"Operators MCQ: x=10, y=20 iken x++ + ++y",
+"33",
+"31 (10 + 21). Aynı sorunun Core Java MCQ sayfasındaki cevabı doğru: 31."
+],
+[
+"Java MCQ: float a = 35 / 0",
+"Infinity",
+"ArithmeticException. int/int bölme olduğu için sonucun float'a atanması fark etmez."
+],
+[
+"Core Java soruları: sum(int, long) ve sum(long, int) varken sum(20, 20L)",
+"Çıktıyı doğru veriyor, açıklamada \"belirsiz, derlenmez\" diyor",
+"Derlenir, (int, long) sürümü çalışır. sum(20, 20) olsaydı belirsiz olurdu."
+]
+],
+"id": "28.4"
+}
+]

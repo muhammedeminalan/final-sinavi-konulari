@@ -1,0 +1,1481 @@
+{
+  "uygulamalar": [
+    {
+      "no": 1,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Dizideki en büyük elemanı bulma",
+      "tur": "cikti",
+      "kod": "int[] d = {20, 2, 30, 45, 25};\nint enb = d[0];\nfor (int i = 1; i < d.length; i++) {\n  if (d[i] > enb)\n    enb = d[i];\n}\nSystem.out.println(\"En büyük: \" + enb);",
+      "cikti": "En büyük: 45",
+      "aciklama": "Kalıp: ilk elemanı en büyük kabul et, gerisini tek tek karşılaştır. Başlangıcı 0 alma, negatif sayılarda yanlış sonuç verir."
+    },
+    {
+      "no": 2,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Dizideki en küçük elemanı bulma",
+      "tur": "cikti",
+      "kod": "int[] d = {20, 2, 30, 45, 25};\nint enk = d[0];\nfor (int i = 1; i < d.length; i++) {\n  if (d[i] < enk)\n    enk = d[i];\n}\nSystem.out.println(\"En küçük: \" + enk);",
+      "cikti": "En küçük: 2",
+      "aciklama": "En büyükten tek farkı karşılaştırma işareti: <."
+    },
+    {
+      "no": 3,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Dizi Uygulaması Formu: listele, eleman göster, en büyük, ortalama",
+      "tur": "cikti",
+      "kod": "int[] d = {20, 2, 30, 45, 25};\nint sira = 2;\nint enb = d[0], toplam = 0;\nfor (int x : d) {\n  System.out.println(x);\n  if (x > enb) enb = x;\n  toplam += x;\n}\nSystem.out.println(\"Eleman: \" + d[sira]);\nSystem.out.println(\"En büyük: \" + enb);\nSystem.out.println(\"Ortalama: \" + (double) toplam / d.length);",
+      "cikti": "20\n2\n30\n45\n25\nEleman: 30\nEn büyük: 45\nOrtalama: 24.4",
+      "aciklama": "Sonuçlar slayttaki formla aynı (30, 45, 24.4). Formda \"sıra numarası\" doğrudan indeks olarak kullanılmış: 2 → 30."
+    },
+    {
+      "no": 4,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Dizideki asal sayıları bulma",
+      "tur": "cikti",
+      "kod": "public class Main {\n  static boolean asalMi(int n) {\n    if (n < 2) return false;\n    for (int i = 2; i < n; i++)\n      if (n % i == 0) return false;\n    return true;\n  }\n  public static void main(String[] args) {\n    int[] d = {5, 25, 29, 2, 36, 1, 59, 34, 101};\n    for (int x : d)\n      if (asalMi(x))\n        System.out.print(x + \" \");\n  }\n}",
+      "cikti": "5 29 2 59 101",
+      "aciklama": "Kalıp: 2'den n-1'e kadar bölen ara, bulursan asal değil. 1, 0 ve negatifler için n < 2 kontrolü şart."
+    },
+    {
+      "no": 5,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Dizideki mükemmel sayıları bulma",
+      "tur": "cikti",
+      "kod": "public class Main {\n  static boolean mukemmelMi(int n) {\n    int toplam = 0;\n    for (int i = 1; i < n; i++)\n      if (n % i == 0) toplam += i;\n    return n > 0 && toplam == n;\n  }\n  public static void main(String[] args) {\n    int[] d = {6, 10, 28, 45, 496, 100};\n    for (int x : d)\n      if (mukemmelMi(x))\n        System.out.print(x + \" \");\n  }\n}",
+      "cikti": "6 28 496",
+      "aciklama": "Kalıp: kendisi hariç (i < n) bölenleri topla, sayıya eşitse mükemmel."
+    },
+    {
+      "no": 6,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Dizide tek ve çift sayıları sayma",
+      "tur": "cikti",
+      "kod": "int[] d = {5, 25, 29, -2, 36, 42, -3};\nint tek = 0, cift = 0;\nfor (int x : d) {\n  if (x % 2 == 0) cift++;\n  else tek++;\n}\nSystem.out.println(\"Tek: \" + tek + \" Çift: \" + cift);",
+      "cikti": "Tek: 4 Çift: 3",
+      "aciklama": "Tek kontrolünü x % 2 == 1 ile yapma: Java'da -3 % 2 = -1 olduğu için negatif tekleri kaçırır."
+    },
+    {
+      "no": 7,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Diziyi büyükten küçüğe sıralama (Bubble Sort)",
+      "tur": "cikti",
+      "kod": "int[] c = {5, 25, 29, -2, 36};\nfor (int i = 0; i < c.length - 1; i++)\n  for (int j = 0; j < c.length - i - 1; j++)\n    if (c[j] < c[j + 1]) {\n      int temp = c[j];\n      c[j] = c[j + 1];\n      c[j + 1] = temp;\n    }\nfor (int x : c)\n  System.out.print(x + \" \");",
+      "cikti": "36 29 25 5 -2",
+      "aciklama": "Slayttaki kodun > yerine < ile yazılmış hali."
+    },
+    {
+      "no": 8,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Binary Search – baştaki ve sondaki elemanı da bulan sürüm",
+      "tur": "cikti",
+      "kod": "int[] c = {-10, 21, 56, 85, 96, 99, 101, 125, 256};\nint aranan = 256, enk = 0, enb = c.length - 1, sonuc = -1;\nwhile (enk <= enb) {\n  int bakilan = (enk + enb) / 2;\n  if (c[bakilan] == aranan) {\n    sonuc = bakilan;\n    break;\n  }\n  else if (c[bakilan] < aranan)\n    enk = bakilan + 1;\n  else\n    enb = bakilan - 1;\n}\nSystem.out.println(\"Index No...:\" + sonuc);",
+      "cikti": "Index No...:8",
+      "aciklama": "Slayttaki kod (enb-enk>1) ilk ve son elemanı hiç kontrol etmez. Farkı Bölüm 2'de anlatılıyor."
+    },
+    {
+      "no": 9,
+      "bolum": "Dizi algoritmaları",
+      "baslik": "Dizide eleman kaç kez geçiyor (frekans)",
+      "tur": "cikti",
+      "kod": "int[] d = {25, 10, 25, 3, 25};\nint key = 25, say = 0;\nfor (int x : d)\n  if (x == key) say++;\nSystem.out.println(key + \" sayısı \" + say + \" kez var\");",
+      "cikti": "25 sayısı 3 kez var",
+      "aciklama": "Linear Search'ün break'siz hali: ilk bulunca durmaz, hepsini sayar."
+    },
+    {
+      "no": 10,
+      "bolum": "Sayı ve koşul soruları",
+      "baslik": "Klavyeden girilen sayı tek mi çift mi?",
+      "tur": "cikti",
+      "kod": "import java.util.Scanner;\npublic class Main {\n  public static void main(String[] args) {\n    Scanner sc = new Scanner(System.in);\n    int s = sc.nextInt();\n    if (s % 2 == 0)\n      System.out.println(\"Çift\");\n    else\n      System.out.println(\"Tek\");\n  }\n}",
+      "girdi": "17",
+      "cikti": "Tek",
+      "aciklama": "Örnek giriş: 17"
+    },
+    {
+      "no": 11,
+      "bolum": "Sayı ve koşul soruları",
+      "baslik": "Sayı pozitif mi, negatif mi, sıfır mı?",
+      "tur": "cikti",
+      "kod": "import java.util.Scanner;\npublic class Main {\n  public static void main(String[] args) {\n    Scanner sc = new Scanner(System.in);\n    int s = sc.nextInt();\n    if (s > 0)\n      System.out.println(\"Pozitif\");\n    else if (s < 0)\n      System.out.println(\"Negatif\");\n    else\n      System.out.println(\"Sıfır\");\n  }\n}",
+      "girdi": "-4",
+      "cikti": "Negatif",
+      "aciklama": "Örnek giriş: -4"
+    },
+    {
+      "no": 12,
+      "bolum": "Sayı ve koşul soruları",
+      "baslik": "Sıcaklık (iç içe if ile)",
+      "tur": "cikti",
+      "kod": "import java.util.Scanner;\npublic class Main {\n  public static void main(String[] args) {\n    Scanner sc = new Scanner(System.in);\n    int derece = sc.nextInt();\n    if (derece == 25)\n      System.out.println(\"Normal\");\n    else {\n      if (derece < 25)\n        System.out.println(\"Soğuk\");\n      else\n        System.out.println(\"Sıcak\");\n    }\n  }\n}",
+      "girdi": "31",
+      "cikti": "Sıcak",
+      "aciklama": "Örnek giriş: 31"
+    },
+    {
+      "no": 13,
+      "bolum": "Sayı ve koşul soruları",
+      "baslik": "Not ortalaması ve harf notu",
+      "tur": "cikti",
+      "kod": "double vize = 78, fnl = 95;\ndouble ort = vize * 0.4 + fnl * 0.6;\nString harf;\nif (ort >= 88) harf = \"AA\";\nelse if (ort >= 80) harf = \"BA\";\nelse if (ort >= 70) harf = \"BB\";\nelse if (ort >= 60) harf = \"CB\";\nelse if (ort >= 50) harf = \"CC\";\nelse harf = \"FF\";\nSystem.out.printf(java.util.Locale.US, \"%.1f %s%n\", ort, harf);",
+      "cikti": "88.2 AA",
+      "aciklama": "Slaytta yalnızca 88.2 → AA örneği var, harf aralıkları slaytta yok. Buradaki sınırlar örnektir, hocanın verdiği aralıkları kullan. final Java'da ayrılmış kelime olduğu için değişken adı fnl."
+    },
+    {
+      "no": 14,
+      "bolum": "Sayı ve koşul soruları",
+      "baslik": "Tutara göre indirim",
+      "tur": "cikti",
+      "kod": "double tutar = 6000, oran;\nif (tutar <= 1000) oran = 0.10;\nelse if (tutar <= 5000) oran = 0.15;\nelse if (tutar <= 10000) oran = 0.20;\nelse oran = 0.25;\ndouble indirimTutari = tutar * oran;\ndouble toplam = tutar - indirimTutari;\nSystem.out.println(indirimTutari + \" \" + toplam);",
+      "cikti": "1200.0 4800.0",
+      "aciklama": "Slaytta tam sınır değerlerinin (1000, 5000, 10000) hangi gruba girdiği yazmıyor, burada alt gruba dahil edildi."
+    },
+    {
+      "no": 15,
+      "bolum": "Sayı ve koşul soruları",
+      "baslik": "OBEB – OKEK",
+      "tur": "cikti",
+      "kod": "int a = 12, b = 18, obeb = 1;\nfor (int i = 1; i <= Math.min(a, b); i++)\n  if (a % i == 0 && b % i == 0)\n    obeb = i;\nint okek = a * b / obeb;\nSystem.out.println(\"OBEB: \" + obeb + \" OKEK: \" + okek);",
+      "cikti": "OBEB: 6 OKEK: 36",
+      "aciklama": "OBEB en fazla küçük sayı kadardır (tanımdaki 1<=OBEB<=a). OKEK = a*b / OBEB."
+    },
+    {
+      "no": 16,
+      "bolum": "Sayı ve koşul soruları",
+      "baslik": "Aralıktaki asal sayıları listeleme",
+      "tur": "cikti",
+      "kod": "int bas = 1, bit = 20;\nfor (int n = bas; n <= bit; n++) {\n  int say = 0;\n  for (int i = 1; i <= n; i++)\n    if (n % i == 0) say++;\n  if (say == 2)\n    System.out.print(n + \" \");\n}",
+      "cikti": "2 3 5 7 11 13 17 19",
+      "aciklama": "Tam iki böleni (1 ve kendisi) olan sayı asaldır. say her sayı için yeniden sıfırlanmalı. Sonuç slayttaki formla aynı."
+    },
+    {
+      "no": 17,
+      "bolum": "Sayı ve koşul soruları",
+      "baslik": "Kafe uygulaması (toplam hesabı)",
+      "tur": "cikti",
+      "kod": "String[] urun = {\"Simit\", \"Poğaça\", \"Ayran\", \"Çay\"};\nint[] fiyat = {25, 20, 30, 20};\nint[] adet = {3, 2, 1, 4};\nint toplam = 0;\nfor (int i = 0; i < urun.length; i++) {\n  int tutar = fiyat[i] * adet[i];\n  System.out.println(urun[i] + \" \" + fiyat[i] + \" \" + tutar);\n  toplam += tutar;\n}\nSystem.out.println(\"Toplam Tutar: \" + toplam);",
+      "cikti": "Simit 25 75\nPoğaça 20 40\nAyran 30 30\nÇay 20 80\nToplam Tutar: 225",
+      "aciklama": "Formun hesap kısmı. Değerler slayttaki ekranla aynı (225)."
+    },
+    {
+      "no": 18,
+      "bolum": "Nesne tabanlı uygulamalar (UML → kod)",
+      "baslik": "Daire sınıfı (Kavramlar 1, slayt 9)",
+      "tur": "cikti",
+      "kod": "class Daire {\n  public double y_cap;\n  public double alan() {\n    return Math.PI * y_cap * y_cap;\n  }\n  public double cevre() {\n    return 2 * Math.PI * y_cap;\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Daire d = new Daire();\n    d.y_cap = 3;\n    System.out.println(d.alan());\n    System.out.println(d.cevre());\n  }\n}",
+      "cikti": "28.274333882308138\n18.84955592153876",
+      "aciklama": "UML'de + public, - private demektir. İlk kutu sınıf adı, ikinci özellikler, üçüncü davranışlar."
+    },
+    {
+      "no": 19,
+      "bolum": "Nesne tabanlı uygulamalar (UML → kod)",
+      "baslik": "DikDortgen sınıfı – Data Hiding (Kavramlar 1, slayt 10)",
+      "tur": "cikti",
+      "kod": "class DikDortgen {\n  private int kenar1;\n  private int kenar2;\n  public void setKenar1(int k) { if (k > 0) kenar1 = k; }\n  public void setKenar2(int k) { if (k > 0) kenar2 = k; }\n  public int getKenar1() { return kenar1; }\n  public int getKenar2() { return kenar2; }\n  public int alan() { return kenar1 * kenar2; }\n  public int cevre() { return 2 * (kenar1 + kenar2); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    DikDortgen d = new DikDortgen();\n    d.setKenar1(4);\n    d.setKenar2(6);\n    System.out.println(d.alan() + \" \" + d.cevre());\n  }\n}",
+      "cikti": "24 20",
+      "aciklama": "Data hiding istendiği için alanlar private, erişim get/set ile. UML'de alanlar + kenear1, + kenear2 diye geçiyor."
+    },
+    {
+      "no": 20,
+      "bolum": "Nesne tabanlı uygulamalar (UML → kod)",
+      "baslik": "Daire – Silindir kalıtımı (Kavramlar 1, slayt 12)",
+      "tur": "cikti",
+      "kod": "class Daire {\n  protected double r;\n  Daire(double r) { this.r = r; }\n  double alan() { return Math.PI * r * r; }\n}\nclass Silindir extends Daire {\n  private double h;\n  Silindir(double r, double h) {\n    super(r);\n    this.h = h;\n  }\n  @Override\n  double alan() { return 2 * super.alan() + 2 * Math.PI * r * h; }\n  double hacim() { return super.alan() * h; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Silindir s = new Silindir(2, 5);\n    System.out.printf(java.util.Locale.US, \"%.2f %.2f%n\", s.alan(), s.hacim());\n  }\n}",
+      "cikti": "87.96 62.83",
+      "aciklama": "super(r) üst sınıfın kurucusunu, super.alan() üst sınıfın metodunu çağırır. Hacimde super. yazılmazsa silindirin kendi (override edilmiş) alanı kullanılır ve sonuç yanlış çıkar."
+    },
+    {
+      "no": 21,
+      "bolum": "Nesne tabanlı uygulamalar (UML → kod)",
+      "baslik": "Shape – Circle – Rectangle (Kavramlar 2, slayt 8)",
+      "tur": "cikti",
+      "kod": "abstract class Shape {\n  public abstract double area();\n  public abstract double perimeter();\n}\nclass CircleClass extends Shape {\n  public int radius;\n  public double area() { return Math.PI * radius * radius; }\n  public double perimeter() { return 2 * Math.PI * radius; }\n}\nclass RectangleClass extends Shape {\n  public int length;\n  public int breadth;\n  public double area() { return length * breadth; }\n  public double perimeter() { return 2 * (length + breadth); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    RectangleClass r = new RectangleClass();\n    r.length = 5;\n    r.breadth = 3;\n    CircleClass c = new CircleClass();\n    c.radius = 1;\n    Shape[] s = {r, c};\n    for (Shape x : s)\n      System.out.println(x.area() + \" \" + x.perimeter());\n  }\n}",
+      "cikti": "15.0 16.0\n3.141592653589793 6.283185307179586",
+      "aciklama": "Alt sınıflar somut olduğu için metotlar gövdeli yazılır; UML'de alt sınıflarda da \"abstract\" geçse bile kodda yazılmaz."
+    },
+    {
+      "no": 22,
+      "bolum": "Nesne tabanlı uygulamalar (UML → kod)",
+      "baslik": "SmartPhone (Kavramlar 3 ve 4, slayt 7)",
+      "tur": "cikti",
+      "kod": "class Phone {\n  public void call() { System.out.println(\"call\"); }\n  public void sms() { System.out.println(\"sms\"); }\n}\ninterface ICamera {\n  void click();\n  void record();\n}\ninterface IMusicPlayer {\n  void play();\n  void stop();\n}\nclass SmartPhone extends Phone implements ICamera, IMusicPlayer {\n  public void videoCall() { System.out.println(\"videoCall\"); }\n  public void click() { System.out.println(\"click\"); }\n  public void record() { System.out.println(\"record\"); }\n  public void play() { System.out.println(\"play\"); }\n  public void stop() { System.out.println(\"stop\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    SmartPhone s = new SmartPhone();\n    s.call();\n    s.videoCall();\n    s.click();\n    s.play();\n  }\n}",
+      "cikti": "call\nvideoCall\nclick\nplay",
+      "aciklama": "Sıra önemli: önce extends, sonra implements. UML'deki + field: Type satırı şablon metnidir, gerçek alan değil."
+    },
+    {
+      "no": 23,
+      "bolum": "Nesne tabanlı uygulamalar (UML → kod)",
+      "baslik": "DatabaseManager (Kavramlar 3 ve 4, slayt 8)",
+      "tur": "cikti",
+      "kod": "interface IDataBaseOperations {\n  void add();\n  void delete();\n  void update();\n  void select();\n}\nclass MsSqlServer implements IDataBaseOperations {\n  public void add() { System.out.println(\"MsSql add\"); }\n  public void delete() { System.out.println(\"MsSql delete\"); }\n  public void update() { System.out.println(\"MsSql update\"); }\n  public void select() { System.out.println(\"MsSql select\"); }\n}\nclass Oracle implements IDataBaseOperations {\n  public void add() { System.out.println(\"Oracle add\"); }\n  public void delete() { System.out.println(\"Oracle delete\"); }\n  public void update() { System.out.println(\"Oracle update\"); }\n  public void select() { System.out.println(\"Oracle select\"); }\n}\nclass DatabaseManager {\n  public void addDatabase(IDataBaseOperations database) { database.add(); }\n  public void deleteDatabase(IDataBaseOperations database) { database.delete(); }\n  public void updateDatabase(IDataBaseOperations database) { database.update(); }\n  public void selectDatabase(IDataBaseOperations database) { database.select(); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    DatabaseManager m = new DatabaseManager();\n    m.addDatabase(new MsSqlServer());\n    m.selectDatabase(new Oracle());\n  }\n}",
+      "cikti": "MsSql add\nOracle select",
+      "aciklama": "UML'de MsSqlServer kutusu iki kez çizilmiş (aynı isimde iki sınıf olamaz, biri muhtemelen başka bir veritabanı). Üçüncü sınıf da aynı kalıpla yazılır. Metot parametresi UML'de IDatabase, interface'in adı IDataBaseOperations; kodda interface'in adı kullanılmalı."
+    }
+  ],
+  "sorular": [
+    {
+      "no": 1,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Veri türleri (Java Giriş, slayt 10)",
+      "tur": "cikti",
+      "kod": "public class Main\n{\n  public static void main(String args[])\n  {\n    boolean flag = true;\n    char ch = 'z';\n    int num = 1234;\n    byte size = 2;\n    short srt = 78;\n    double value = 2.4546778;\n    float temp = 3.8f;\n    long val = 1888889;\n    System.out.println(\"boolean: \" + flag);\n    System.out.println(\"char: \" + ch);\n    System.out.println(\"integer: \" + num);\n    System.out.println(\"byte: \" + size);\n    System.out.println(\"short: \" + srt);\n    System.out.println(\"float: \" + value);\n    System.out.println(\"double: \" + temp);\n    System.out.println(\"long: \" + val);\n  }\n}",
+      "cikti": "boolean: true\nchar: z\ninteger: 1234\nbyte: 2\nshort: 78\nfloat: 2.4546778\ndouble: 3.8\nlong: 1888889",
+      "aciklama": "Tuzak: slaytta etiketler ters. \"float: \" yazısının yanında value (double), \"double: \" yazısının yanında temp (float) basılıyor. Etikete değil değişkene bak."
+    },
+    {
+      "no": 2,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "switch (Java Giriş, slayt 22)",
+      "tur": "cikti",
+      "kod": "int num = 2;\nswitch (num){\n  case 0:\n    System.out.println(\"number is 0\");\n    break;\n  case 1:\n    System.out.println(\"number is 1\");\n    break;\n  default:\n    System.out.println(num);\n}",
+      "cikti": "2",
+      "aciklama": "2 için case yok, default çalışır ve num değerini basar."
+    },
+    {
+      "no": 3,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Mantıksal operatör (Java Giriş, slayt 26 – Örnek1)",
+      "tur": "cikti",
+      "kod": "int a = 5, b = 7, c = 3;\nSystem.out.println(a>b && a>c);",
+      "cikti": "false",
+      "aciklama": "a>b false. && için iki koşul da true olmalı, sonuç false (ikinci koşula bakılmaz)."
+    },
+    {
+      "no": 4,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Mantıksal operatör (Java Giriş, slayt 26 – Örnek2)",
+      "tur": "cikti",
+      "kod": "int a = 8;\nSystem.out.println(a > 0 && a < 10);",
+      "cikti": "true",
+      "aciklama": "8 hem 0'dan büyük hem 10'dan küçük: true && true = true."
+    },
+    {
+      "no": 5,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Kısa devre (Java Giriş, slayt 37)",
+      "tur": "cikti",
+      "kod": "int A = 10, B = 5, C = 3;\nboolean sonuc1=(A < B) && (A > C);\nboolean sonuc2=(A > B) && (A < C);\nboolean sonuc3=(A > B) && (A > C);\nboolean sonuc4=(A > B) || (A < C);\nSystem.err.println(\"Sonuc1..:\"+sonuc1);\nSystem.err.println(\"Sonuc2..:\"+sonuc2);\nSystem.err.println(\"Sonuc3..:\"+sonuc3);\nSystem.err.println(\"Sonuc4..:\"+sonuc4);",
+      "cikti": "Sonuc1..:false\nSonuc2..:false\nSonuc3..:true\nSonuc4..:true",
+      "aciklama": "F&&T=F, T&&F=F, T&&T=T, T||F=T. Kısa devre: sonuc1'de ve sonuc4'te ikinci koşul hiç değerlendirilmez."
+    },
+    {
+      "no": 6,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "for döngüsü (Java Giriş, slayt 39)",
+      "tur": "cikti",
+      "kod": "int sum = 0;\nfor(int j = 1; j<=10; j++) {\n  sum = sum + j;\n}\nSystem.out.println(\"Toplam…:\" + sum);",
+      "cikti": "Toplam…:55",
+      "aciklama": "1+2+...+10 = 10*11/2 = 55."
+    },
+    {
+      "no": 7,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "while döngüsü (Java Giriş, slayt 41)",
+      "tur": "cikti",
+      "kod": "int i = 0;\nSystem.out.println(\"0 ile 10 arasıntaki çift sayılar\");\nwhile(i<=10) {\n  System.out.println(i);\n  i = i + 2;\n}",
+      "cikti": "0 ile 10 arasıntaki çift sayılar\n0\n2\n4\n6\n8\n10",
+      "aciklama": "Koşul <= olduğu için 10 da yazılır."
+    },
+    {
+      "no": 8,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "do-while döngüsü (Java Giriş, slayt 43)",
+      "tur": "cikti",
+      "kod": "int i = 0;\nSystem.out.println(\"0 ile 10 arasıntaki çift sayılar\");\ndo{\n  System.out.println(i);\n  i = i + 2;\n} while(i<=10);",
+      "cikti": "0 ile 10 arasıntaki çift sayılar\n0\n2\n4\n6\n8\n10",
+      "aciklama": "Bu örnekte while ile aynı çıktı. Fark, koşul baştan yanlış olduğunda ortaya çıkar: do-while yine bir kez çalışır."
+    },
+    {
+      "no": 9,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "break (Java Giriş, slayt 45)",
+      "tur": "cikti",
+      "kod": "for(int i = 0; i<= 10; i++) {\n  System.out.println(i);\n  if(i==6) {\n    break;\n  }\n}",
+      "cikti": "0\n1\n2\n3\n4\n5\n6",
+      "aciklama": "Tuzak: yazdırma break'ten önce olduğu için 6 da ekrana yazılır."
+    },
+    {
+      "no": 10,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "continue (Java Giriş, slayt 46)",
+      "tur": "cikti",
+      "kod": "for(int i = 0; i<= 2; i++) {\n  for (int j = i; j<=5; j++) {\n    if(j == 4) {\n      continue;\n    }\n    System.out.println(j);\n  }\n}",
+      "cikti": "0\n1\n2\n3\n5\n1\n2\n3\n5\n2\n3\n5",
+      "aciklama": "İç döngü j = i'den başlar. i=0: 0 1 2 3 5, i=1: 1 2 3 5, i=2: 2 3 5. Her turda sadece 4 atlanır, döngü bitmez."
+    },
+    {
+      "no": 11,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Artık yıl (Java Giriş, slayt 33) – 1900, 2000, 2023, 2024 için çıktılar",
+      "tur": "cikti",
+      "kod": "int[] yillar = {1900, 2000, 2023, 2024};\nfor (int yil : yillar) {\n  if(yil%100==0){\n    if(yil%400==0){\n      System.out.println(\"Artık Yıl\");\n    }\n    else{\n      System.out.println(\"Artık Yıl Değil\");\n    }\n  }\n  else if(yil%4==0){\n    System.out.println(\"Artık Yıl\");\n  }\n  else{\n    System.out.println(\"Artık Yıl Değil\");\n  }\n}",
+      "cikti": "Artık Yıl Değil\nArtık Yıl\nArtık Yıl Değil\nArtık Yıl",
+      "aciklama": "1900: 100'e bölünür, 400'e bölünmez. 2000: 400'e bölünür. 2023: 4'e bölünmez. 2024: 4'e bölünür. (Slaytta yıl klavyeden alınıyor; burada dört değer dizide verildi.)"
+    },
+    {
+      "no": 12,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "for-each ile dizi (Diziler, slayt 12)",
+      "tur": "cikti",
+      "kod": "int c[] ={-45, 2, 3,6,8,25,10,19,101,23,89,25};\nfor (int i : c) {\n  System.out.println(i);\n}",
+      "cikti": "-45\n2\n3\n6\n8\n25\n10\n19\n101\n23\n89\n25",
+      "aciklama": "for-each'te i indeks değil, elemanın kendisidir. Elemanlar verildiği sırayla yazılır."
+    },
+    {
+      "no": 13,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Bubble Sort (Diziler, slayt 14 + yazdırma)",
+      "tur": "cikti",
+      "kod": "int c[] ={-45, 2, 3,6,8,25,10,19,101,23,89,25};\nint temp;\nfor (int i = 0; i < c.length - 1; i++){\n  for (int j = 0; j < c.length - i - 1; j++)\n    if (c[j] > c[j + 1]) {\n      temp = c[j];\n      c[j] = c[j + 1];\n      c[j + 1] = temp;\n    }\n}\nfor (int x : c)\n  System.out.print(x + \" \");",
+      "cikti": "-45 2 3 6 8 10 19 23 25 25 89 101",
+      "aciklama": "c[j] > c[j+1] iken yer değiştirildiği için küçükten büyüğe sıralar. Büyükten küçüğe istenirse < yapılır."
+    },
+    {
+      "no": 14,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Linear Search (Diziler, slayt 16)",
+      "tur": "cikti",
+      "kod": "int c[] ={-45,2,3,6,8,25,10,19,101,23,89,25};\nint key=25;\nfor (int i = 0; i < c.length; i++) {\n  if(c[i]==key){\n    System.out.println(i+\" \"+c[i]);\n    break;\n  }\n}",
+      "cikti": "5 25",
+      "aciklama": "25 dizide iki kez var (indeks 5 ve 11). break olduğu için sadece ilki yazılır."
+    },
+    {
+      "no": 15,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Binary Search – aranan=25 (Diziler, slayt 19)",
+      "tur": "cikti",
+      "kod": "int c[] ={-10,21,56,85,96,99,101,125,256};\nint aranan=25, enb=c.length-1, enk=0,flag=0;\nwhile (enb-enk>1) {\n  int bakilan=(enb+enk)/2;\n  if(c[bakilan]==aranan){\n    flag=1;\n    System.out.println(\"Index No...:\"+bakilan);\n    break;\n  }\n  else if(c[bakilan]<aranan){\n    enk=bakilan;\n  }\n  else{\n    enb=bakilan;\n  }\n}\nif(flag==0){\n  System.err.println(\"Aranan Değer bulunamadı\");\n}",
+      "cikti": "Aranan Değer bulunamadı",
+      "aciklama": "Adımlar: bakilan=4 (96>25, enb=4) → 2 (56>25, enb=2) → 1 (21<25, enk=1) → enb-enk=1, döngü biter. 25 dizide yok, flag 0 kalır."
+    },
+    {
+      "no": 16,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Binary Search – aynı kod, aranan=99 olsaydı?",
+      "tur": "cikti",
+      "kod": "int c[] ={-10,21,56,85,96,99,101,125,256};\nint aranan=99, enb=c.length-1, enk=0,flag=0;\nwhile (enb-enk>1) {\n  int bakilan=(enb+enk)/2;\n  System.out.print(bakilan + \" \");\n  if(c[bakilan]==aranan){\n    flag=1;\n    System.out.println(\"Index No...:\"+bakilan);\n    break;\n  }\n  else if(c[bakilan]<aranan)\n    enk=bakilan;\n  else\n    enb=bakilan;\n}",
+      "cikti": "4 6 5 Index No...:5",
+      "aciklama": "bakilan sırasıyla 4 (96<99, enk=4), 6 (101>99, enb=6), 5 (99, bulundu)."
+    },
+    {
+      "no": 17,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Method Overriding: TV / SmartTV (Kavramlar 1, slayt 14-15)",
+      "tur": "cikti",
+      "kod": "class TV\n{\n  public void switchON(){\n    System.out.println(\"TV açıldı\");\n  }\n  public void changeChannel() {\n    System.out.println(\"TV kanalı değişti\");\n  }\n}\nclass SmartTV extends TV\n{\n  @Override\n  public void switchON(){\n    System.out.println(\"Smart TV açıldı\");\n  }\n  @Override\n  public void changeChannel() {\n    System.out.println(\"SmartTV kanalı değişti\");\n  }\n}\npublic class Main\n{\n  public static void main(String[] args)\n  {\n    TV t=new SmartTV();\n    t.switchON();\n    t.changeChannel();\n  }\n}",
+      "cikti": "Smart TV açıldı\nSmartTV kanalı değişti",
+      "aciklama": "Referans tipi TV ama nesne SmartTV. Override edilen metot nesneye bağlı çağrılır, alt sınıfınki çalışır."
+    },
+    {
+      "no": 18,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Method Overloading: MathOperations (Kavramlar 1, slayt 16)",
+      "tur": "cikti",
+      "kod": "class MathOperations {\n  public int add (int a, int b) {\n    return a + b;\n  }\n  public double add (double a, double b, double c) {\n    return a + b + c;\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    MathOperations m = new MathOperations();\n    System.out.println(m.add(3, 4));\n    System.out.println(m.add(3, 4, 5));\n  }\n}",
+      "cikti": "7\n12.0",
+      "aciklama": "İki parametre → int sürümü (7). Üç parametre → double sürümü, sonuç double olduğu için 12 değil 12.0 yazılır."
+    },
+    {
+      "no": 19,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Abstract sınıf: Bike / Honda (Kavramlar 2, slayt 3-4)",
+      "tur": "cikti",
+      "kod": "abstract class Bike {\n  Bike() {\n    System.out.print(\"Bike\");\n  }\n  abstract void display();\n}\nclass Honda extends Bike {\n  void display() {\n    System.out.print(\"Honda\");\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Bike bike;\n    Honda h = new Honda();\n    h.display();\n  }\n}",
+      "cikti": "BikeHonda",
+      "aciklama": "new Honda() önce üst sınıfın (Bike) kurucusunu çalıştırır, sonra display(). print alt satıra geçmez, bitişik yazılır. Bike bike; sadece referanstır, nesne oluşturmaz, çıktı üretmez."
+    },
+    {
+      "no": 20,
+      "bolum": "Slayttaki kodların çıktıları",
+      "baslik": "Interface: Printable (Kavramlar 3 ve 4, slayt 4)",
+      "tur": "cikti",
+      "kod": "interface Printable{\n  void print();\n}\nclass Printer implements Printable{\n  public void print(){\n    System.out.println(\"Hello\");\n  }\n}\npublic class Main{\n  public static void main(String args[]){\n    Printable p=new Printer();\n    p.print();\n  }\n}",
+      "cikti": "Hello",
+      "aciklama": "Interface tipinde referans, onu uygulayan sınıfın nesnesini gösterebilir. Çalışan metot Printer'ınkidir."
+    },
+    {
+      "no": 21,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Toplama mı, birleştirme mi?",
+      "tur": "cikti",
+      "kod": "System.out.println(5 + 8 + \"Java\");\nSystem.out.println(\"Java\" + 5 + 8);\nSystem.out.println(\"Java\" + (5 + 8));",
+      "cikti": "13Java\nJava58\nJava13",
+      "aciklama": "+ soldan sağa işler. String görülene kadar sayılar toplanır, String'den sonra her şey metne eklenir. Parantez önceliği değiştirir."
+    },
+    {
+      "no": 22,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Çarpma + String",
+      "tur": "cikti",
+      "kod": "System.out.println(4 * 6 + \"TL\");\nSystem.out.println(\"TL\" + 4 * 6);",
+      "cikti": "24TL\nTL24",
+      "aciklama": "* operatörünün önceliği +'dan yüksek, iki satırda da önce 24 hesaplanır."
+    },
+    {
+      "no": 23,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Karışık birleştirme",
+      "tur": "cikti",
+      "kod": "System.out.println(1 + 2 + \"A\" + 3 + 4 + \"B\" + 2 * 5);",
+      "cikti": "3A34B10",
+      "aciklama": "1+2=3, sonra \"A\" gelince metin başlar: 3A, 3, 4, B. En sondaki 2*5 çarpma olduğu için önce hesaplanır: 10."
+    },
+    {
+      "no": 24,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Önce / sonra artırma",
+      "tur": "cikti",
+      "kod": "int a = 7, b = 4;\nint c = a++ + ++b;\nSystem.out.println(a + \" \" + b + \" \" + c);",
+      "cikti": "8 5 12",
+      "aciklama": "a++ önce 7'yi kullanır sonra 8 yapar. ++b önce 5 yapar sonra kullanır. c = 7 + 5 = 12."
+    },
+    {
+      "no": 25,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Zincirleme ++ ve --",
+      "tur": "cikti",
+      "kod": "int p = 2, q = 6, r = 9;\nint s = p++ + r-- - q + ++p;\nSystem.out.println(p + \" \" + q + \" \" + r + \" \" + s);",
+      "cikti": "4 6 8 9",
+      "aciklama": "p++ → 2 (p=3), r-- → 9 (r=8), q=6, ++p → 4. s = 2 + 9 - 6 + 4 = 9."
+    },
+    {
+      "no": 26,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Peş peşe yazdırma",
+      "tur": "cikti",
+      "kod": "int x = 5;\nSystem.out.println(x++);\nSystem.out.println(x);\nSystem.out.println(++x);\nSystem.out.println(x--);\nSystem.out.println(x);",
+      "cikti": "5\n6\n7\n7\n6",
+      "aciklama": "x++ eski değeri (5) verir, sonra x=6. ++x → 7. x-- eski değeri (7) verir, sonra x=6."
+    },
+    {
+      "no": 27,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Tekli işaretler (++ sanma)",
+      "tur": "cikti",
+      "kod": "int s = 6 + - + 2 - - 3;\nSystem.out.println(s);",
+      "cikti": "7",
+      "aciklama": "Boşluklu yazılan + ve - işaret operatörüdür. 6 + (-2) - (-3) = 7."
+    },
+    {
+      "no": 28,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Tam sayı bölmesi",
+      "tur": "cikti",
+      "kod": "System.out.println(17 / 5);\nSystem.out.println(17 % 5);\nSystem.out.println(17 / 5.0);\nSystem.out.println((double) (17 / 5));",
+      "cikti": "3\n2\n3.4\n3.0",
+      "aciklama": "int/int sonucu int'tir, ondalık atılır. Bir taraf double ise sonuç double. Son satırda bölme parantez içinde int olarak yapılır (3), sonra double'a çevrilir."
+    },
+    {
+      "no": 29,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Sıfıra bölme",
+      "tur": "cikti",
+      "kod": "double d = 8.0 / 0;\nSystem.out.println(d);\nfloat f = 8 / 0;\nSystem.out.println(f);",
+      "cikti": "Infinity\nException in thread \"main\" java.lang.ArithmeticException: / by zero",
+      "aciklama": "double bölmede sıfıra bölme Infinity verir. int/int sıfıra bölme ise çalışma zamanında ArithmeticException fırlatır; sonucun float'a atanması bunu değiştirmez."
+    },
+    {
+      "no": 30,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Atama operatörleri",
+      "tur": "cikti",
+      "kod": "int a = 10;\na += 5;\na -= 3;\na *= 2;\na /= 5;\na %= 3;\nSystem.out.println(a);",
+      "cikti": "1",
+      "aciklama": "10 → 15 → 12 → 24 → 4 (24/5=4.8, int olduğu için 4) → 4%3 = 1."
+    },
+    {
+      "no": 31,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "İşlem önceliği",
+      "tur": "cikti",
+      "kod": "System.out.println(2 + 3 * 5);\nSystem.out.println((2 + 3) * 5);\nSystem.out.println(20 - 12 / 4 % 2);",
+      "cikti": "17\n25\n19",
+      "aciklama": "Önce parantez, sonra * / % (soldan sağa), sonra + -. 12/4=3, 3%2=1, 20-1=19."
+    },
+    {
+      "no": 32,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Kısa devrenin yan etkisi",
+      "tur": "cikti",
+      "kod": "int x = 5;\nif (x > 10 && ++x > 5) { }\nSystem.out.println(x);\nif (x > 10 || ++x > 5) { }\nSystem.out.println(x);",
+      "cikti": "5\n6",
+      "aciklama": "&&'de ilk koşul false olduğu için ++x hiç çalışmaz, x 5 kalır. ||'de ilk koşul false olduğu için ikinciye bakmak gerekir, x 6 olur."
+    },
+    {
+      "no": 33,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Üçlü (ternary) operatör",
+      "tur": "cikti",
+      "kod": "int a = 12, b = 20;\nString s = a > b ? \"a büyük\" : \"a büyük değil\";\nSystem.out.println(s);\nSystem.out.println(a % 2 == 0 ? a / 2 : a * 3);",
+      "cikti": "a büyük değil\n6",
+      "aciklama": "Koşul true ise :'den önceki, false ise sonraki değer alınır."
+    },
+    {
+      "no": 34,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "XOR ile yer değiştirme",
+      "tur": "cikti",
+      "kod": "int a = 4, b = 9;\na = a ^ b;\nb = a ^ b;\na = a ^ b;\nSystem.out.println(a + \" \" + b);",
+      "cikti": "9 4",
+      "aciklama": "Üç XOR adımı, geçici değişken kullanmadan iki sayının yerini değiştirir."
+    },
+    {
+      "no": 35,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "int taşması",
+      "tur": "cikti",
+      "kod": "System.out.println(24 * 60 * 60 * 1000 * 30L);\nSystem.out.println(24 * 60 * 60 * 1000 * 30);",
+      "cikti": "2592000000\n-1702967296",
+      "aciklama": "L varsa son çarpma long yapılır, sonuç doğru. İkincisi tamamen int, 2.147.483.647 sınırını aşar ve taşar (negatife döner). Sınavda önemli olan: iki satır aynı değildir."
+    },
+    {
+      "no": 36,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "byte ve tür dönüşümü",
+      "tur": "derleme_hatasi",
+      "kod": "byte b = 10;\nb += 5;\nSystem.out.println(b);\nb = b + 5;\nSystem.out.println(b);",
+      "cikti": null,
+      "derleyici_mesaji": "incompatible types: possible lossy conversion from int to byte",
+      "aciklama": "b + 5 int üretir, int'i byte'a atamak açık dönüşüm (cast) ister. += ise dönüşümü kendisi yapar. Hatalı satır yüzünden program hiç çalışmaz."
+    },
+    {
+      "no": 37,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "float tanımı",
+      "tur": "derleme_hatasi",
+      "kod": "float f = 3.8;\nSystem.out.println(f);",
+      "cikti": null,
+      "derleyici_mesaji": "incompatible types: possible lossy conversion from double to float",
+      "aciklama": "Ondalıklı sabitler varsayılan olarak double'dır. float için 3.8f yazılmalıdır (slayt 10'daki gibi)."
+    },
+    {
+      "no": 38,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "Yerel değişken",
+      "tur": "derleme_hatasi",
+      "kod": "int say;\nSystem.out.println(say);",
+      "cikti": null,
+      "derleyici_mesaji": "variable say might not have been initialized",
+      "aciklama": "Yerel (local) değişkenin varsayılan değeri yoktur, kullanmadan önce değer atanmalıdır."
+    },
+    {
+      "no": 39,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "final değişken",
+      "tur": "cikti",
+      "kod": "final int x;\nx = 20;\nSystem.out.println(x);",
+      "cikti": "20",
+      "aciklama": "final değişkene bir kez değer atanabilir, bunun bildirimle aynı satırda olması şart değil. İkinci bir atama derleme hatası olurdu."
+    },
+    {
+      "no": 40,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "== ve equals",
+      "tur": "cikti",
+      "kod": "String s1 = \"java\";\nString s2 = \"java\";\nString s3 = new String(\"java\");\nSystem.out.println(s1 == s2);\nSystem.out.println(s1 == s3);\nSystem.out.println(s1.equals(s3));",
+      "cikti": "true\nfalse\ntrue",
+      "aciklama": "== referansı, equals içeriği karşılaştırır. Aynı sabit metinler aynı nesneyi paylaşır, new ise yeni nesne oluşturur."
+    },
+    {
+      "no": 41,
+      "bolum": "Değişkenler ve operatörler",
+      "baslik": "StringBuffer",
+      "tur": "cikti",
+      "kod": "StringBuffer sb = new StringBuffer(\"Kalem\");\nsb.setCharAt(0, 'S');\nsb.setCharAt(4, 'n');\nSystem.out.println(sb);",
+      "cikti": "Salen",
+      "aciklama": "İndeks 0'dan başlar: 0. karakter K→S, 4. karakter m→n. StringBuffer değiştirilebilirdir."
+    },
+    {
+      "no": 42,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "if – else if sırası",
+      "tur": "cikti",
+      "kod": "int not = 85;\nif (not >= 50)\n  System.out.println(\"Geçti\");\nelse if (not >= 80)\n  System.out.println(\"Çok iyi\");\nelse\n  System.out.println(\"Kaldı\");",
+      "cikti": "Geçti",
+      "aciklama": "İlk doğru koşul çalışır, gerisine bakılmaz. 85 >= 50 doğru olduğu için \"Çok iyi\"ye hiç ulaşılmaz."
+    },
+    {
+      "no": 43,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "Süslü parantezsiz if",
+      "tur": "cikti",
+      "kod": "int x = 3;\nif (x > 5)\n  System.out.println(\"A\");\n  System.out.println(\"B\");\nSystem.out.println(\"C\");",
+      "cikti": "B\nC",
+      "aciklama": "Parantez yoksa if'e sadece ilk satır bağlıdır. Girintiye aldanma, \"B\" her durumda yazılır."
+    },
+    {
+      "no": 44,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "break'siz switch",
+      "tur": "cikti",
+      "kod": "int gun = 2;\nswitch (gun) {\n  case 1: System.out.println(\"Pzt\");\n  case 2: System.out.println(\"Sal\");\n  case 3: System.out.println(\"Çar\");\n    break;\n  case 4: System.out.println(\"Per\");\n  default: System.out.println(\"Diğer\");\n}",
+      "cikti": "Sal\nÇar",
+      "aciklama": "Eşleşen case'ten başlar, break görene kadar aşağı doğru devam eder."
+    },
+    {
+      "no": 45,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "for koşulu 0",
+      "tur": "derleme_hatasi",
+      "kod": "for (int i = 0; 0; i++) {\n  System.out.println(\"Merhaba\");\n}",
+      "cikti": null,
+      "derleyici_mesaji": "incompatible types: int cannot be converted to boolean",
+      "aciklama": "Java'da döngü koşulu boolean olmak zorundadır. C'deki gibi 0/1 kullanılamaz."
+    },
+    {
+      "no": 46,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "for'dan sonra noktalı virgül",
+      "tur": "cikti",
+      "kod": "int i;\nfor (i = 0; i < 4; i++);\nSystem.out.println(i);",
+      "cikti": "4",
+      "aciklama": "; döngünün gövdesini boş yapar. Döngü i=4 olunca biter, yazdırma bir kez çalışır."
+    },
+    {
+      "no": 47,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "while + ternary",
+      "tur": "cikti",
+      "kod": "int i = 1;\nwhile (i <= 7) {\n  System.out.print(i % 2 == 0 ? \"+ \" : \"* \");\n  i++;\n}",
+      "cikti": "* + * + * + *",
+      "aciklama": "1'den 7'ye (7 dahil): tek sayılarda *, çift sayılarda +. 4 tane *, 3 tane +."
+    },
+    {
+      "no": 48,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "while içinde i++",
+      "tur": "cikti",
+      "kod": "int i = 0;\nwhile (i++ < 3) {\n  System.out.print(i + \" \");\n}\nSystem.out.print(\"son:\" + i);",
+      "cikti": "1 2 3 son:4",
+      "aciklama": "Karşılaştırma eski değerle yapılır, gövdeye artmış değer girer: 1 2 3. Döngü biterken bir kez daha artar: 4."
+    },
+    {
+      "no": 49,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "do-while en az bir kez",
+      "tur": "cikti",
+      "kod": "int x = 10;\ndo {\n  System.out.println(x);\n  x++;\n} while (x < 5);\nSystem.out.println(\"Son: \" + x);",
+      "cikti": "10\nSon: 11",
+      "aciklama": "Koşul baştan yanlış olsa da gövde bir kez çalışır."
+    },
+    {
+      "no": 50,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "Geriye sayan döngü",
+      "tur": "cikti",
+      "kod": "for (int i = 10; i > 0; i -= 3)\n  System.out.print(i + \" \");",
+      "cikti": "10 7 4 1",
+      "aciklama": "10, 7, 4, 1. Sonraki değer -2 olduğu için durur."
+    },
+    {
+      "no": 51,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "İç içe döngü – üçgen",
+      "tur": "cikti",
+      "kod": "for (int i = 1; i <= 3; i++) {\n  for (int j = 1; j <= i; j++)\n    System.out.print(\"*\");\n  System.out.println();\n}",
+      "cikti": "*\n**\n***",
+      "aciklama": "İç döngü her satırda i kadar döner."
+    },
+    {
+      "no": 52,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "İç döngüde break",
+      "tur": "cikti",
+      "kod": "for (int i = 1; i <= 3; i++) {\n  for (int j = 1; j <= 3; j++) {\n    if (j == 2) break;\n    System.out.println(i + \"-\" + j);\n  }\n}",
+      "cikti": "1-1\n2-1\n3-1",
+      "aciklama": "break yalnızca içinde bulunduğu döngüyü (iç döngü) bitirir. Dış döngü devam eder."
+    },
+    {
+      "no": 53,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "continue ve toplam",
+      "tur": "cikti",
+      "kod": "int t = 0;\nfor (int i = 1; i <= 10; i++) {\n  if (i % 3 == 0) continue;\n  if (i == 8) break;\n  t += i;\n}\nSystem.out.println(t);",
+      "cikti": "19",
+      "aciklama": "3 ve 6 atlanır, 8'de döngü biter: 1+2+4+5+7 = 19."
+    },
+    {
+      "no": 54,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "Basamak toplamı",
+      "tur": "cikti",
+      "kod": "int n = 472, t = 0;\nwhile (n > 0) {\n  t += n % 10;\n  n /= 10;\n}\nSystem.out.println(t + \" \" + n);",
+      "cikti": "13 0",
+      "aciklama": "n%10 son basamağı verir, n/10 son basamağı atar. 2+7+4 = 13, sonunda n = 0."
+    },
+    {
+      "no": 55,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "Sayıyı ters çevirme",
+      "tur": "cikti",
+      "kod": "int n = 305, ters = 0;\nwhile (n != 0) {\n  ters = ters * 10 + n % 10;\n  n = n / 10;\n}\nSystem.out.println(ters);",
+      "cikti": "503",
+      "aciklama": "ters: 5 → 50 → 503."
+    },
+    {
+      "no": 56,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "Faktöriyel",
+      "tur": "cikti",
+      "kod": "int f = 1;\nfor (int i = 5; i > 1; i--)\n  f *= i;\nSystem.out.println(f);",
+      "cikti": "120",
+      "aciklama": "5*4*3*2 = 120."
+    },
+    {
+      "no": 57,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "OBEB döngüsü",
+      "tur": "cikti",
+      "kod": "int a = 12, b = 18, obeb = 1;\nfor (int i = 1; i <= a; i++)\n  if (a % i == 0 && b % i == 0)\n    obeb = i;\nSystem.out.println(obeb + \" \" + (a * b / obeb));",
+      "cikti": "6 36",
+      "aciklama": "Ortak bölenler 1, 2, 3, 6; en son atanan en büyüğüdür. OKEK = a*b/OBEB = 216/6 = 36 (slayt 50'deki formla aynı değerler)."
+    },
+    {
+      "no": 58,
+      "bolum": "Kontrol ifadeleri ve döngüler",
+      "baslik": "try – catch – finally",
+      "tur": "cikti",
+      "kod": "try {\n  System.out.print(\"A \");\n  int x = 5 / 0;\n  System.out.print(\"B \");\n} catch (ArithmeticException e) {\n  System.out.print(\"C \");\n} finally {\n  System.out.print(\"D \");\n}\nSystem.out.print(\"E\");",
+      "cikti": "A C D E",
+      "aciklama": "Hata oluşan satırdan sonra try'ın kalanı (B) atlanır, catch çalışır. finally her durumda çalışır, program devam eder."
+    },
+    {
+      "no": 59,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "En büyük elemanı bulma",
+      "tur": "cikti",
+      "kod": "int[] d = {14, 9, 37, 22, 5};\nint enb = d[0];\nfor (int i = 1; i < d.length; i++)\n  if (d[i] > enb)\n    enb = d[i];\nSystem.out.println(enb);",
+      "cikti": "37",
+      "aciklama": "enb: 14 → 37. İlk eleman başlangıç değeri alınır, daha büyüğü geldikçe değişir."
+    },
+    {
+      "no": 60,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "En küçük elemanı bulma",
+      "tur": "cikti",
+      "kod": "int[] d = {14, 9, 37, 22, 5, 11};\nint enk = d[0];\nfor (int x : d)\n  if (x < enk)\n    enk = x;\nSystem.out.println(enk);",
+      "cikti": "5",
+      "aciklama": "enk: 14 → 9 → 5."
+    },
+    {
+      "no": 61,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "En küçük – yanlış başlangıç değeri",
+      "tur": "cikti",
+      "kod": "int[] d = {8, 3, 12};\nint enk = 0;\nfor (int x : d)\n  if (x < enk)\n    enk = x;\nSystem.out.println(enk);",
+      "cikti": "0",
+      "aciklama": "Tuzak: başlangıç 0 alınmış, dizide 0'dan küçük eleman yok, sonuç 0 kalır. Doğrusu enk = d[0]."
+    },
+    {
+      "no": 62,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "En büyük – hepsi negatif",
+      "tur": "cikti",
+      "kod": "int[] d = {-8, -3, -12};\nint enb = 0;\nfor (int x : d)\n  if (x > enb)\n    enb = x;\nSystem.out.println(enb);\nenb = d[0];\nfor (int x : d)\n  if (x > enb)\n    enb = x;\nSystem.out.println(enb);",
+      "cikti": "0\n-3",
+      "aciklama": "Aynı tuzağın diğer yönü. 0 ile başlarsa cevap yanlış (0), d[0] ile başlarsa doğru (-3)."
+    },
+    {
+      "no": 63,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "En büyük elemanın indeksi",
+      "tur": "cikti",
+      "kod": "int[] d = {7, 21, 4, 21, 10};\nint k = 0;\nfor (int i = 1; i < d.length; i++)\n  if (d[i] > d[k])\n    k = i;\nSystem.out.println(k + \" \" + d[k]);",
+      "cikti": "1 21",
+      "aciklama": "> kullanıldığı için eşit olan ikinci 21 (indeks 3) k'yı değiştirmez. >= olsaydı cevap 3 21 olurdu."
+    },
+    {
+      "no": 64,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "En büyük ve en küçüğün farkı",
+      "tur": "cikti",
+      "kod": "int[] s = {5, 25, 29, -2, 36};\nint enb = s[0], enk = s[0];\nfor (int i = 1; i < s.length; i++) {\n  if (s[i] > enb) enb = s[i];\n  if (s[i] < enk) enk = s[i];\n}\nSystem.out.println(enb - enk);",
+      "cikti": "38",
+      "aciklama": "enb=36, enk=-2. 36 - (-2) = 38."
+    },
+    {
+      "no": 65,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "İkinci en büyük",
+      "tur": "cikti",
+      "kod": "int[] d = {12, 45, 7, 45, 30};\nint b1 = Integer.MIN_VALUE, b2 = Integer.MIN_VALUE;\nfor (int x : d) {\n  if (x > b1) {\n    b2 = b1;\n    b1 = x;\n  } else if (x > b2 && x != b1) {\n    b2 = x;\n  }\n}\nSystem.out.println(b1 + \" \" + b2);",
+      "cikti": "45 30",
+      "aciklama": "45 gelince b1=45, b2=12. İkinci 45 x != b1 yüzünden alınmaz. 30, b2'den büyük: b2=30."
+    },
+    {
+      "no": 66,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Toplam ve ortalama",
+      "tur": "cikti",
+      "kod": "int[] d = {20, 2, 30, 45, 25};\nint t = 0;\nfor (int x : d) t += x;\nSystem.out.println(t / d.length);\nSystem.out.println((double) t / d.length);",
+      "cikti": "24\n24.4",
+      "aciklama": "Toplam 122. int/int = 24, cast ile 24.4 (slayttaki Dizi Uygulaması Formu'ndaki değer)."
+    },
+    {
+      "no": 67,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Dizinin varsayılan değerleri",
+      "tur": "cikti",
+      "kod": "int[] a = new int[3];\ndouble[] b = new double[2];\nboolean[] c = new boolean[1];\nString[] s = new String[1];\nSystem.out.println(a[0] + \" \" + b[1] + \" \" + c[0] + \" \" + s[0]);",
+      "cikti": "0 0.0 false null",
+      "aciklama": "new ile oluşturulan dizi otomatik doldurulur: sayılar 0 / 0.0, boolean false, nesne tipleri null."
+    },
+    {
+      "no": 68,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Dizi sınırını aşma",
+      "tur": "cikti",
+      "kod": "int[] d = {50, 60, 70};\nfor (int i = 0; i <= d.length; i++)\n  System.out.println(d[i]);",
+      "cikti": "50\n60\n70\nException in thread \"main\" java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3",
+      "aciklama": "<= hatası. Geçerli indeksler 0-2, i=3 olunca istisna fırlar. Önceki elemanlar yazılmış olur."
+    },
+    {
+      "no": 69,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "İndeks içinde indeks",
+      "tur": "cikti",
+      "kod": "int[] d = {3, 0, 4, 1, 2};\nSystem.out.println(d[d[0]]);\nSystem.out.println(d[d[1] + 1]);\nSystem.out.println(d[d.length - 1]);",
+      "cikti": "1\n0\n2",
+      "aciklama": "d[0]=3 → d[3]=1. d[1]+1=1 → d[1]=0. Son eleman d[4]=2."
+    },
+    {
+      "no": 70,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Dizi referansı kopyalama",
+      "tur": "cikti",
+      "kod": "int[] a = {1, 2, 3};\nint[] b = a;\nb[0] = 99;\nSystem.out.println(a[0]);\nSystem.out.println(a == b);",
+      "cikti": "99\ntrue",
+      "aciklama": "Diziler nesnedir. b = a diziyi değil referansı kopyalar, ikisi aynı diziyi gösterir."
+    },
+    {
+      "no": 71,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "clone()",
+      "tur": "cikti",
+      "kod": "int[] a = {1, 2, 3};\nint[] b = a.clone();\nb[0] = 99;\nSystem.out.println(a[0] + \" \" + b[0]);\nSystem.out.println(a == b);",
+      "cikti": "1 99\nfalse",
+      "aciklama": "clone() yeni bir dizi oluşturur, birindeki değişiklik diğerini etkilemez."
+    },
+    {
+      "no": 72,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Diziyi metoda gönderme",
+      "tur": "cikti",
+      "kod": "public class Main {\n  static void degistir(int[] d, int x) {\n    d[0] = 100;\n    x = 100;\n  }\n  public static void main(String[] args) {\n    int[] d = {1, 2};\n    int x = 1;\n    degistir(d, x);\n    System.out.println(d[0] + \" \" + x);\n  }\n}",
+      "cikti": "100 1",
+      "aciklama": "Dizinin referansı gider, metot asıl diziyi değiştirir. int'in ise kopyası gider, dışarıdaki x değişmez."
+    },
+    {
+      "no": 73,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Metotla en küçük",
+      "tur": "cikti",
+      "kod": "public class Main {\n  static void enKucuk(int arr[]) {\n    int m = arr[0];\n    for (int i = 1; i < arr.length; i++)\n      if (m > arr[i])\n        m = arr[i];\n    System.out.println(m);\n  }\n  public static void main(String[] args) {\n    int a[] = {18, 6, 11, 9};\n    enKucuk(a);\n    enKucuk(new int[]{4, -1, 8});\n  }\n}",
+      "cikti": "6\n-1",
+      "aciklama": "İkinci çağrıda isimsiz (anonymous) dizi doğrudan parametre olarak gönderiliyor."
+    },
+    {
+      "no": 74,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Dizi döndüren metot",
+      "tur": "cikti",
+      "kod": "public class Main {\n  static int[] kareler(int n) {\n    int[] k = new int[n];\n    for (int i = 0; i < n; i++)\n      k[i] = i * i;\n    return k;\n  }\n  public static void main(String[] args) {\n    int[] r = kareler(5);\n    for (int x : r)\n      System.out.print(x + \" \");\n  }\n}",
+      "cikti": "0 1 4 9 16",
+      "aciklama": "i 0'dan başlar: 0, 1, 4, 9, 16. 25 yok."
+    },
+    {
+      "no": 75,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "for-each ile değiştirme denemesi",
+      "tur": "cikti",
+      "kod": "int[] d = {1, 2, 3};\nfor (int x : d)\n  x = x * 10;\nSystem.out.println(d[0] + \" \" + d[1] + \" \" + d[2]);",
+      "cikti": "1 2 3",
+      "aciklama": "for-each'te x elemanın kopyasıdır, dizi değişmez. Değiştirmek için d[i] = d[i]*10 gerekir."
+    },
+    {
+      "no": 76,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Ters çevirme",
+      "tur": "cikti",
+      "kod": "int[] d = {1, 2, 3, 4, 5};\nfor (int i = 0; i < d.length / 2; i++) {\n  int temp = d[i];\n  d[i] = d[d.length - 1 - i];\n  d[d.length - 1 - i] = temp;\n}\nfor (int x : d)\n  System.out.print(x + \" \");",
+      "cikti": "5 4 3 2 1",
+      "aciklama": "Baştan ve sondan elemanlar takas edilir, ortaya kadar gitmek yeterli. Sınır d.length olsaydı dizi iki kez ters çevrilip eski haline dönerdi."
+    },
+    {
+      "no": 77,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Çift eleman / çift indeks",
+      "tur": "cikti",
+      "kod": "int[] d = {4, 7, 10, 3, 8};\nint a = 0, b = 0;\nfor (int i = 0; i < d.length; i++) {\n  if (d[i] % 2 == 0) a++;\n  if (i % 2 == 0) b += d[i];\n}\nSystem.out.println(a + \" \" + b);",
+      "cikti": "3 22",
+      "aciklama": "a: çift elemanların sayısı (4, 10, 8) = 3. b: çift indekstekilerin toplamı (0, 2, 4. indeks) 4+10+8 = 22."
+    },
+    {
+      "no": 78,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Bubble Sort – sadece ilk geçiş",
+      "tur": "cikti",
+      "kod": "int[] d = {6, 5, 3, 1, 8, 7, 2, 4};\nfor (int j = 0; j < d.length - 1; j++)\n  if (d[j] > d[j + 1]) {\n    int t = d[j];\n    d[j] = d[j + 1];\n    d[j + 1] = t;\n  }\nfor (int x : d)\n  System.out.print(x + \" \");",
+      "cikti": "5 3 1 6 7 2 4 8",
+      "aciklama": "Dizi, slayt 13'teki 6 5 3 1 8 7 2 4. Bir geçişte en büyük eleman (8) sona gider, dizi tamamen sıralanmaz."
+    },
+    {
+      "no": 79,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Linear Search – bulunamadı durumu",
+      "tur": "cikti",
+      "kod": "int[] d = {11, 4, 9};\nint key = 7, konum = -1;\nfor (int i = 0; i < d.length; i++)\n  if (d[i] == key) {\n    konum = i;\n    break;\n  }\nSystem.out.println(konum == -1 ? \"Yok\" : \"Var: \" + konum);",
+      "cikti": "Yok",
+      "aciklama": "7 dizide yok, konum -1 kalır."
+    },
+    {
+      "no": 80,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Sola kaydırma",
+      "tur": "cikti",
+      "kod": "int[] d = {1, 2, 3, 4};\nint ilk = d[0];\nfor (int i = 0; i < d.length - 1; i++)\n  d[i] = d[i + 1];\nd[d.length - 1] = ilk;\nfor (int x : d)\n  System.out.print(x + \" \");",
+      "cikti": "2 3 4 1",
+      "aciklama": "Her eleman bir sola kayar, saklanan ilk eleman sona konur."
+    },
+    {
+      "no": 81,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Kümülatif dizi",
+      "tur": "cikti",
+      "kod": "int[] d = {1, 2, 3, 4};\nfor (int i = 1; i < d.length; i++)\n  d[i] = d[i] + d[i - 1];\nSystem.out.println(d[3]);",
+      "cikti": "10",
+      "aciklama": "Dizi adım adım 1, 3, 6, 10 olur; d[i-1] güncellenmiş değerdir."
+    },
+    {
+      "no": 82,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Tekrar eden eleman",
+      "tur": "cikti",
+      "kod": "int[] d = {5, 3, 5, 8, 3};\nfor (int i = 0; i < d.length; i++)\n  for (int j = i + 1; j < d.length; j++)\n    if (d[i] == d[j])\n      System.out.print(d[j] + \" \");",
+      "cikti": "5 3",
+      "aciklama": "Her eleman kendinden sonrakilerle karşılaştırılır. 5 ve 3 birer kez daha geçiyor."
+    },
+    {
+      "no": 83,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "System.arraycopy",
+      "tur": "cikti",
+      "kod": "char[] a = {'p','r','o','g','r','a','m'};\nchar[] b = new char[4];\nSystem.arraycopy(a, 3, b, 0, 4);\nSystem.out.println(b);",
+      "cikti": "gram",
+      "aciklama": "a'nın 3. indeksinden başlayıp 4 karakter kopyalanır: g r a m."
+    },
+    {
+      "no": 84,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Dizi sınıf adı",
+      "tur": "cikti",
+      "kod": "int[] d = {1, 2};\nSystem.out.println(d.getClass().getName());\nSystem.out.println(d.length);",
+      "cikti": "[I\n2",
+      "aciklama": "[ dizi, I int demektir. length dizide metot değil alandır (parantezsiz yazılır)."
+    },
+    {
+      "no": 85,
+      "bolum": "Tek boyutlu diziler",
+      "baslik": "Tanımsız isim",
+      "tur": "derleme_hatasi",
+      "kod": "int[] values = {1, 2, 3};\nfor (int i = 0; i < values.length; i++)\n  System.out.println(value[i]);",
+      "cikti": null,
+      "derleyici_mesaji": "cannot find symbol",
+      "aciklama": "Dizi values, kullanılan isim value. Tanımlanmamış değişken derleme hatasıdır, hiçbir şey yazılmaz."
+    },
+    {
+      "no": 86,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Asal kontrolü",
+      "tur": "cikti",
+      "kod": "int n = 21;\nboolean asal = true;\nfor (int i = 2; i < n; i++)\n  if (n % i == 0) {\n    asal = false;\n    break;\n  }\nSystem.out.println(asal ? \"Asal\" : \"Asal değil\");",
+      "cikti": "Asal değil",
+      "aciklama": "21 % 3 == 0, asal değil."
+    },
+    {
+      "no": 87,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Bölen sayarak asal kontrolü",
+      "tur": "cikti",
+      "kod": "int n = 13, say = 0;\nfor (int i = 1; i <= n; i++)\n  if (n % i == 0)\n    say++;\nSystem.out.println(say);\nSystem.out.println(say == 2);",
+      "cikti": "2\ntrue",
+      "aciklama": "13'ün bölenleri 1 ve 13. Tam 2 böleni olan sayı asaldır."
+    },
+    {
+      "no": 88,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Dizideki asallar",
+      "tur": "cikti",
+      "kod": "int[] d = {4, 7, 1, 11, 15, 2};\nfor (int x : d) {\n  int say = 0;\n  for (int i = 1; i <= x; i++)\n    if (x % i == 0) say++;\n  if (say == 2)\n    System.out.print(x + \" \");\n}",
+      "cikti": "7 11 2",
+      "aciklama": "1'in tek böleni var (say=1), asal değil. 2'nin iki böleni var, asal."
+    },
+    {
+      "no": 89,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Sıfırlanmayan bayrak (hata bulma)",
+      "tur": "cikti",
+      "kod": "int[] d = {5, 6, 7};\nboolean asal = true;\nfor (int x : d) {\n  for (int i = 2; i < x; i++)\n    if (x % i == 0) asal = false;\n  if (asal) System.out.print(x + \" \");\n}",
+      "cikti": "5",
+      "aciklama": "Tuzak: asal dış döngünün içinde sıfırlanmıyor. 6'da false olunca 7 için de false kalır. Doğrusu boolean asal = true; satırını dış döngünün içine almaktır."
+    },
+    {
+      "no": 90,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Asal kontrolünde 1",
+      "tur": "cikti",
+      "kod": "int n = 1;\nboolean asal = true;\nfor (int i = 2; i < n; i++)\n  if (n % i == 0) asal = false;\nSystem.out.println(asal);",
+      "cikti": "true",
+      "aciklama": "Döngü hiç çalışmaz, sonuç true kalır ama 1 asal değildir. Bu yüzden koda n < 2 kontrolü eklenir."
+    },
+    {
+      "no": 91,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Kare kökü sınırı",
+      "tur": "cikti",
+      "kod": "int n = 49, adim = 0;\nboolean asal = true;\nfor (int i = 2; i * i <= n; i++) {\n  adim++;\n  if (n % i == 0) {\n    asal = false;\n    break;\n  }\n}\nSystem.out.println(asal + \" \" + adim);",
+      "cikti": "false 6",
+      "aciklama": "i = 2, 3, 4, 5, 6, 7 denenir; 7*7=49 <= sayesinde dahildir. 6. adımda bölen bulunur."
+    },
+    {
+      "no": 92,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Mükemmel sayı",
+      "tur": "cikti",
+      "kod": "int n = 28, t = 0;\nfor (int i = 1; i < n; i++)\n  if (n % i == 0) {\n    System.out.print(i + \" \");\n    t += i;\n  }\nSystem.out.println(t == n ? \"Mükemmel\" : \"Değil\");",
+      "cikti": "1 2 4 7 14 Mükemmel",
+      "aciklama": "1+2+4+7+14 = 28."
+    },
+    {
+      "no": 93,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Mükemmel sayı – sınır hatası",
+      "tur": "cikti",
+      "kod": "int n = 6, t = 0;\nfor (int i = 1; i <= n; i++)\n  if (n % i == 0)\n    t += i;\nSystem.out.println(t + \" \" + (t == n));",
+      "cikti": "12 false",
+      "aciklama": "Tuzak: i <= n sayının kendisini de toplar: 1+2+3+6 = 12. Mükemmel sayıda kendisi hariç tutulur, i < n olmalı."
+    },
+    {
+      "no": 94,
+      "bolum": "Asal sayı ve mükemmel sayı",
+      "baslik": "Dizideki mükemmel sayılar",
+      "tur": "cikti",
+      "kod": "int[] d = {6, 12, 28, 30};\nfor (int x : d) {\n  int t = 0;\n  for (int i = 1; i <= x / 2; i++)\n    if (x % i == 0) t += i;\n  System.out.println(x + \":\" + t + (t == x ? \" *\" : \"\"));\n}",
+      "cikti": "6:6 *\n12:16\n28:28 *\n30:42",
+      "aciklama": "Bir sayının kendisi dışındaki en büyük böleni en fazla yarısıdır, x/2 sınırı yeterli. 6 ve 28 mükemmel."
+    },
+    {
+      "no": 95,
+      "bolum": "Çok boyutlu diziler",
+      "baslik": "Satır ve sütun sayısı",
+      "tur": "cikti",
+      "kod": "int[][] m = new int[3][4];\nSystem.out.println(m.length + \" \" + m[0].length + \" \" + m[2][3]);",
+      "cikti": "3 4 0",
+      "aciklama": "m.length satır, m[0].length sütun sayısı. Varsayılan değer 0."
+    },
+    {
+      "no": 96,
+      "bolum": "Çok boyutlu diziler",
+      "baslik": "Eleman erişimi",
+      "tur": "cikti",
+      "kod": "int[][] matris = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };\nSystem.out.println(matris[1][2]);\nSystem.out.println(matris[2][0] + matris[0][2]);",
+      "cikti": "6\n10",
+      "aciklama": "İlk indeks satır, ikinci sütun. [1][2]=6. [2][0]=7, [0][2]=3, toplam 10."
+    },
+    {
+      "no": 97,
+      "bolum": "Çok boyutlu diziler",
+      "baslik": "Köşegen toplamı",
+      "tur": "cikti",
+      "kod": "int[][] m = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };\nint a = 0, b = 0;\nfor (int i = 0; i < 3; i++) {\n  a += m[i][i];\n  b += m[i][2 - i];\n}\nSystem.out.println(a + \" \" + b);",
+      "cikti": "15 15",
+      "aciklama": "Ana köşegen 1+5+9 = 15, ters köşegen 3+5+7 = 15."
+    },
+    {
+      "no": 98,
+      "bolum": "Çok boyutlu diziler",
+      "baslik": "Düzensiz (jagged) dizi",
+      "tur": "cikti",
+      "kod": "int[][] d = { {1}, {2, 3, 4}, {5, 6} };\nfor (int i = 0; i < d.length; i++)\n  System.out.print(d[i].length + \" \");\nSystem.out.println(d[1][2]);",
+      "cikti": "1 3 2 4",
+      "aciklama": "Satır uzunlukları 1, 3, 2. d[1][2] = 4."
+    },
+    {
+      "no": 99,
+      "bolum": "Çok boyutlu diziler",
+      "baslik": "Satır-sütun ters yazdırma",
+      "tur": "cikti",
+      "kod": "int[][] m = { {1, 2, 3}, {4, 5, 6} };\nfor (int j = 0; j < 3; j++) {\n  for (int i = 0; i < 2; i++)\n    System.out.print(m[i][j] + \" \");\n  System.out.println();\n}",
+      "cikti": "1 4 \n2 5 \n3 6",
+      "aciklama": "Dış döngü sütun üzerinde olduğu için matris sütun sütun (transpoz) yazılır."
+    },
+    {
+      "no": 100,
+      "bolum": "Çok boyutlu diziler",
+      "baslik": "Matris toplama",
+      "tur": "cikti",
+      "kod": "int[][] a = { {1, 2}, {3, 4} };\nint[][] b = { {5, 6}, {7, 8} };\nfor (int i = 0; i < 2; i++) {\n  for (int j = 0; j < 2; j++)\n    System.out.print((a[i][j] + b[i][j]) + \" \");\n  System.out.println();\n}",
+      "cikti": "6 8 \n10 12",
+      "aciklama": "Aynı konumdaki elemanlar toplanır."
+    },
+    {
+      "no": 101,
+      "bolum": "Çok boyutlu diziler",
+      "baslik": "Matris çarpma",
+      "tur": "cikti",
+      "kod": "int[][] a = { {1, 2}, {3, 4} };\nint[][] b = { {2, 0}, {1, 3} };\nfor (int i = 0; i < 2; i++) {\n  for (int j = 0; j < 2; j++) {\n    int t = 0;\n    for (int k = 0; k < 2; k++)\n      t += a[i][k] * b[k][j];\n    System.out.print(t + \" \");\n  }\n  System.out.println();\n}",
+      "cikti": "4 6 \n10 12",
+      "aciklama": "Satır x sütun: 1*2+2*1=4, 1*0+2*3=6, 3*2+4*1=10, 3*0+4*3=12."
+    },
+    {
+      "no": 102,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "Alanların varsayılan değeri",
+      "tur": "cikti",
+      "kod": "class Test {\n  int i;\n  String ad;\n  boolean b;\n}\npublic class Main {\n  public static void main(String[] args) {\n    Test t = new Test();\n    System.out.println(t.i + \" \" + t.ad + \" \" + t.b);\n  }\n}",
+      "cikti": "0 null false",
+      "aciklama": "Sınıf alanları (instance değişken) otomatik değer alır: 0, null, false. Yerel değişkenlerde bu yoktur."
+    },
+    {
+      "no": 103,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "Parametreli kurucu varken parametresiz çağrı",
+      "tur": "derleme_hatasi",
+      "kod": "class Ogrenci {\n  int no;\n  Ogrenci(int no) { this.no = no; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Ogrenci o = new Ogrenci();\n    System.out.println(o.no);\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "constructor Ogrenci in class Ogrenci cannot be applied to given types;",
+      "aciklama": "Derleyici parametresiz kurucuyu yalnızca hiç kurucu yazılmamışsa ekler. Burada new Ogrenci(5) gibi çağrılmalıydı."
+    },
+    {
+      "no": 104,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "static sayaç",
+      "tur": "cikti",
+      "kod": "class Sayac {\n  static int s = 0;\n  int n = 0;\n  Sayac() { s++; n++; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    new Sayac();\n    new Sayac();\n    Sayac c = new Sayac();\n    System.out.println(Sayac.s + \" \" + c.n);\n  }\n}",
+      "cikti": "3 1",
+      "aciklama": "static değişken sınıfa aittir ve tüm nesnelerce paylaşılır (3). instance değişken her nesnede ayrıdır (1)."
+    },
+    {
+      "no": 105,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "Çalışma sırası",
+      "tur": "cikti",
+      "kod": "class A {\n  static { System.out.println(\"static\"); }\n  { System.out.println(\"blok\"); }\n  A() { System.out.println(\"kurucu\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    new A();\n    new A();\n  }\n}",
+      "cikti": "static\nblok\nkurucu\nblok\nkurucu",
+      "aciklama": "static blok sınıf yüklenirken bir kez çalışır. Her nesnede önce örnek (instance) bloğu, sonra kurucu çalışır."
+    },
+    {
+      "no": 106,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "main'den önce static",
+      "tur": "cikti",
+      "kod": "public class Main {\n  static int x = 5;\n  static { x = x * 2; }\n  public static void main(String[] args) {\n    System.out.println(x);\n  }\n  static { x = x + 1; }\n}",
+      "cikti": "11",
+      "aciklama": "Bütün static bloklar yazılış sırasıyla main'den önce çalışır: 5 → 10 → 11."
+    },
+    {
+      "no": 107,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "Kurucu sanılan metot",
+      "tur": "cikti",
+      "kod": "class A {\n  int x = 1;\n  void A() { x = 50; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    A a = new A();\n    System.out.println(a.x);\n    a.A();\n    System.out.println(a.x);\n  }\n}",
+      "cikti": "1\n50",
+      "aciklama": "void yazıldığı için bu bir kurucu değil, sıradan metottur. Nesne oluşurken çalışmaz, ancak çağrılınca çalışır."
+    },
+    {
+      "no": 108,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "Nesneyi metoda gönderme",
+      "tur": "cikti",
+      "kod": "class Kutu { int v = 1; }\npublic class Main {\n  static void f(Kutu k) {\n    k.v = 5;\n    k = new Kutu();\n    k.v = 9;\n  }\n  public static void main(String[] args) {\n    Kutu a = new Kutu();\n    f(a);\n    System.out.println(a.v);\n  }\n}",
+      "cikti": "5",
+      "aciklama": "Referansın kopyası gider. k.v = 5 asıl nesneyi değiştirir. k = new Kutu() yalnızca metottaki kopyayı başka nesneye bağlar."
+    },
+    {
+      "no": 109,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "private alana erişim (Data Hiding)",
+      "tur": "derleme_hatasi",
+      "kod": "class Hesap {\n  private int bakiye = 100;\n  int getBakiye() { return bakiye; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Hesap h = new Hesap();\n    System.out.println(h.getBakiye());\n    System.out.println(h.bakiye);\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "bakiye has private access in Hesap",
+      "aciklama": "private alana sınıf dışından doğrudan erişilemez, get metodu kullanılır. Hata derleme aşamasında olduğu için ilk satır da çalışmaz."
+    },
+    {
+      "no": 110,
+      "bolum": "Sınıf, nesne ve kapsülleme",
+      "baslik": "set metodunda kontrol",
+      "tur": "cikti",
+      "kod": "class DikDortgen {\n  private int k1, k2;\n  void setK1(int k) { if (k > 0) k1 = k; }\n  void setK2(int k) { if (k > 0) k2 = k; }\n  int alan() { return k1 * k2; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    DikDortgen d = new DikDortgen();\n    d.setK1(4);\n    d.setK2(6);\n    d.setK1(-3);\n    System.out.println(d.alan());\n  }\n}",
+      "cikti": "24",
+      "aciklama": "-3 geçersiz olduğu için k1 değişmez, 4 kalır. 4*6 = 24."
+    },
+    {
+      "no": 111,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Kurucu sırası (gizli super())",
+      "tur": "cikti",
+      "kod": "class Kisi {\n  Kisi() { System.out.println(\"Kişi\"); }\n}\nclass Personel extends Kisi {\n  Personel() { System.out.println(\"Personel\"); }\n}\nclass Mudur extends Personel {\n  Mudur() { System.out.println(\"Müdür\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    new Mudur();\n  }\n}",
+      "cikti": "Kişi\nPersonel\nMüdür",
+      "aciklama": "Her alt sınıf kurucusunun ilk işi üst sınıf kurucusunu çağırmaktır (yazılmasa da super() eklenir). Sıra en üstten aşağıya."
+    },
+    {
+      "no": 112,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "super ile parametre",
+      "tur": "cikti",
+      "kod": "class Daire {\n  double r;\n  Daire(double r) { this.r = r; }\n  double alan() { return 3 * r * r; }\n}\nclass Silindir extends Daire {\n  double h;\n  Silindir(double r, double h) {\n    super(r);\n    this.h = h;\n  }\n  double hacim() { return alan() * h; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Silindir s = new Silindir(2, 5);\n    System.out.println(s.alan() + \" \" + s.hacim());\n  }\n}",
+      "cikti": "12.0 60.0",
+      "aciklama": "alan() Daire'den miras. PI yerine 3 alınmış: 3*2*2 = 12.0, hacim 12*5 = 60.0. Sonuç double, .0 yazmayı unutma."
+    },
+    {
+      "no": 113,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Üst sınıfın parametresiz kurucusu yoksa",
+      "tur": "derleme_hatasi",
+      "kod": "class A {\n  A(int x) { System.out.println(x); }\n}\nclass B extends A {\n  B() { System.out.println(\"B\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    new B();\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "constructor A in class A cannot be applied to given types;",
+      "aciklama": "B'nin kurucusuna otomatik super() eklenir ama A'nın parametresiz kurucusu yok. super(5); gibi açık çağrı gerekir."
+    },
+    {
+      "no": 114,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Override + super.metot()",
+      "tur": "cikti",
+      "kod": "class Hayvan {\n  void ses() { System.out.println(\"...\"); }\n}\nclass Kedi extends Hayvan {\n  void ses() {\n    super.ses();\n    System.out.println(\"Miyav\");\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Hayvan h = new Kedi();\n    h.ses();\n  }\n}",
+      "cikti": "...\nMiyav",
+      "aciklama": "Nesne Kedi olduğu için Kedi.ses() çalışır, o da önce üst sınıfın metodunu çağırır."
+    },
+    {
+      "no": 115,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Polimorfik dizi",
+      "tur": "cikti",
+      "kod": "class Sekil { String ad() { return \"Şekil\"; } }\nclass Kare extends Sekil { String ad() { return \"Kare\"; } }\nclass Cember extends Sekil { String ad() { return \"Çember\"; } }\npublic class Main {\n  public static void main(String[] args) {\n    Sekil[] s = {new Kare(), new Sekil(), new Cember()};\n    for (Sekil x : s)\n      System.out.print(x.ad() + \" \");\n  }\n}",
+      "cikti": "Kare Şekil Çember",
+      "aciklama": "Dizi tipi Sekil ama her eleman kendi nesnesinin metodunu çalıştırır."
+    },
+    {
+      "no": 116,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Üst sınıf referansıyla alt sınıfa özgü metot",
+      "tur": "derleme_hatasi",
+      "kod": "class A { void f() { System.out.println(\"A.f\"); } }\nclass B extends A {\n  void f() { System.out.println(\"B.f\"); }\n  void g() { System.out.println(\"B.g\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    A a = new B();\n    a.f();\n    a.g();\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "cannot find symbol",
+      "aciklama": "Hangi metotların çağrılabileceğini referans tipi (A) belirler. A'da g() yok, derlenmez. ((B) a).g() olabilirdi."
+    },
+    {
+      "no": 117,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Alan gizleme",
+      "tur": "cikti",
+      "kod": "class A { int x = 10; int getX() { return x; } }\nclass B extends A { int x = 20; int getX() { return x; } }\npublic class Main {\n  public static void main(String[] args) {\n    A a = new B();\n    System.out.println(a.x + \" \" + a.getX());\n  }\n}",
+      "cikti": "10 20",
+      "aciklama": "Değişkenler override edilmez, referans tipine göre seçilir (A.x = 10). Metot nesneye göre seçilir (B.getX = 20)."
+    },
+    {
+      "no": 118,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Overloading – byte parametre",
+      "tur": "cikti",
+      "kod": "public class Main {\n  static void f(int a, int b) { System.out.println(\"int-int\"); }\n  static void f(int a, float b) { System.out.println(\"int-float\"); }\n  public static void main(String[] args) {\n    byte x = 3, y = 4;\n    f(x, y);\n  }\n}",
+      "cikti": "int-int",
+      "aciklama": "Tam eşleşme yok. byte en yakın uygun tipe genişletilir: int, float'tan daha yakındır."
+    },
+    {
+      "no": 119,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Overloading – int ve long",
+      "tur": "cikti",
+      "kod": "public class Main {\n  static void topla(int a, long b) { System.out.println(\"birinci\"); }\n  static void topla(long a, int b) { System.out.println(\"ikinci\"); }\n  public static void main(String[] args) {\n    topla(15, 40L);\n  }\n}",
+      "cikti": "birinci",
+      "aciklama": "15 int, 40L long: sadece (int, long) uyar, long otomatik olarak int'e daraltılamaz. topla(15, 40) yazılsaydı ikisi de uyar ve belirsizlikten derlenmezdi."
+    },
+    {
+      "no": 120,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Overloading – sadece dönüş tipi farklı",
+      "tur": "derleme_hatasi",
+      "kod": "class Hesap {\n  int topla(int a, int b) { return a + b; }\n  double topla(int a, int b) { return a + b; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(new Hesap().topla(2, 3));\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "method topla(int,int) is already defined in class Hesap",
+      "aciklama": "Overloading için parametre sayısı veya tipi farklı olmalı. Sadece dönüş tipinin farklı olması yetmez."
+    },
+    {
+      "no": 121,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Alt sınıfta overload + override",
+      "tur": "cikti",
+      "kod": "class Temel {\n  void f(int a) { System.out.println(\"Temel int \" + a); }\n  void f(double a) { System.out.println(\"Temel double \" + a); }\n}\nclass Turev extends Temel {\n  void f(double a) { System.out.println(\"Turev double \" + a); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Turev t = new Turev();\n    t.f(10);\n    t.f(10.0);\n  }\n}",
+      "cikti": "Temel int 10\nTurev double 10.0",
+      "aciklama": "10 int'tir, miras alınan f(int) tam eşleşir. 10.0 double'dır, override edilmiş sürüm çalışır."
+    },
+    {
+      "no": 122,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "final metot override",
+      "tur": "derleme_hatasi",
+      "kod": "class A {\n  final void bilgi() { System.out.println(\"A\"); }\n}\nclass B extends A {\n  void bilgi() { System.out.println(\"B\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    new B().bilgi();\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "bilgi() in B cannot override bilgi() in A",
+      "aciklama": "final metot alt sınıfta override edilemez."
+    },
+    {
+      "no": 123,
+      "bolum": "Kalıtım ve polimorfizm",
+      "baslik": "Çoklu kalıtım denemesi",
+      "tur": "derleme_hatasi",
+      "kod": "class Telefon { }\nclass Kamera { }\nclass Akilli extends Telefon, Kamera { }\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Tamam\");\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "'{' expected",
+      "aciklama": "Java'da bir sınıf yalnızca tek sınıftan miras alabilir. Birden fazlası için interface gerekir."
+    },
+    {
+      "no": 124,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "Soyut sınıftan nesne",
+      "tur": "derleme_hatasi",
+      "kod": "abstract class Bike {\n  abstract void display();\n}\npublic class Main {\n  public static void main(String[] args) {\n    Bike b = new Bike();\n    System.out.println(\"Tamam\");\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "Bike is abstract; cannot be instantiated",
+      "aciklama": "abstract sınıfın nesnesi oluşturulamaz. Sadece referansı tanımlanabilir (Bike b;)."
+    },
+    {
+      "no": 125,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "Gövdeli abstract metot",
+      "tur": "derleme_hatasi",
+      "kod": "abstract class A {\n  abstract void f() { System.out.println(\"f\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Tamam\");\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "abstract methods cannot have a body",
+      "aciklama": "abstract metodun gövdesi olamaz, noktalı virgülle biter: abstract void f();"
+    },
+    {
+      "no": 126,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "abstract sınıfta normal metot",
+      "tur": "cikti",
+      "kod": "abstract class Sekil {\n  Sekil() { System.out.println(\"Şekil oluştu\"); }\n  abstract double alan();\n  void yaz() { System.out.println(\"Alan: \" + alan()); }\n}\nclass Dikdortgen extends Sekil {\n  double alan() { return 3 * 4; }\n}\npublic class Main {\n  public static void main(String[] args) {\n    Sekil s = new Dikdortgen();\n    s.yaz();\n  }\n}",
+      "cikti": "Şekil oluştu\nAlan: 12.0",
+      "aciklama": "Soyut sınıfın kurucusu ve gövdeli metodu olabilir. yaz(), nesnenin kendi alan() metodunu çağırır. Dönüş tipi double: 12.0."
+    },
+    {
+      "no": 127,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "Eksik override",
+      "tur": "derleme_hatasi",
+      "kod": "abstract class Standartlar {\n  abstract void metot1();\n  abstract void metot2();\n}\nclass Uygulama extends Standartlar {\n  void metot1() { System.out.println(\"1\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    new Uygulama().metot1();\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "Uygulama is not abstract and does not override abstract method metot2() in Standartlar",
+      "aciklama": "metot2 override edilmemiş. Ya hepsi yazılmalı ya da Uygulama da abstract yapılmalı."
+    },
+    {
+      "no": 128,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "abstract metot, normal sınıf",
+      "tur": "derleme_hatasi",
+      "kod": "class A {\n  abstract void f();\n}\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Tamam\");\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "A is not abstract and does not override abstract method f() in A",
+      "aciklama": "Metotlarından en az biri abstract olan sınıf da abstract olmak zorundadır (Kavramlar 2, slayt 5)."
+    },
+    {
+      "no": 129,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "İki interface birden",
+      "tur": "cikti",
+      "kod": "interface ICamera { void click(); }\ninterface IMusicPlayer { void play(); }\nclass Phone {\n  void call() { System.out.println(\"Arıyor\"); }\n}\nclass SmartPhone extends Phone implements ICamera, IMusicPlayer {\n  public void click() { System.out.println(\"Fotoğraf\"); }\n  public void play() { System.out.println(\"Müzik\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    SmartPhone s = new SmartPhone();\n    s.call();\n    ICamera c = s;\n    c.click();\n    ((IMusicPlayer) c).play();\n  }\n}",
+      "cikti": "Arıyor\nFotoğraf\nMüzik",
+      "aciklama": "Tek sınıf extends, birden çok interface implements edilebilir. c ile yalnızca ICamera metotları çağrılır, play() için dönüşüm gerekir."
+    },
+    {
+      "no": 130,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "public yazılmayan interface metodu",
+      "tur": "derleme_hatasi",
+      "kod": "interface Printable { void print(); }\nclass Printer implements Printable {\n  void print() { System.out.println(\"Hello\"); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    new Printer().print();\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "print() in Printer cannot implement print() in Printable",
+      "aciklama": "Interface metotları otomatik olarak public'tir. Uygulayan sınıf erişimi daraltamaz, public void print() yazılmalıdır."
+    },
+    {
+      "no": 131,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "Interface sabiti",
+      "tur": "derleme_hatasi",
+      "kod": "interface Ayar { int MAX = 10; }\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(Ayar.MAX);\n    Ayar.MAX = 20;\n    System.out.println(Ayar.MAX);\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "cannot assign a value to static final variable MAX",
+      "aciklama": "Interface'teki değişkenler otomatik public static final'dır, yani sabittir. Değer atanamaz."
+    },
+    {
+      "no": 132,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "Interface parametreli metot",
+      "tur": "cikti",
+      "kod": "interface IDataBaseOperations { void add(); }\nclass MySql implements IDataBaseOperations {\n  public void add() { System.out.println(\"MySql eklendi\"); }\n}\nclass Oracle implements IDataBaseOperations {\n  public void add() { System.out.println(\"Oracle eklendi\"); }\n}\nclass DatabaseManager {\n  void addDatabase(IDataBaseOperations db) { db.add(); }\n}\npublic class Main {\n  public static void main(String[] args) {\n    DatabaseManager m = new DatabaseManager();\n    m.addDatabase(new Oracle());\n    m.addDatabase(new MySql());\n  }\n}",
+      "cikti": "Oracle eklendi\nMySql eklendi",
+      "aciklama": "Metot interface tipinde parametre alır, gönderilen nesne hangisiyse onun add() metodu çalışır (Kavramlar 3, slayt 8'deki UML'nin mantığı)."
+    },
+    {
+      "no": 133,
+      "bolum": "Soyut sınıflar ve arayüzler",
+      "baslik": "Interface'ten nesne",
+      "tur": "derleme_hatasi",
+      "kod": "interface Printable { void print(); }\npublic class Main {\n  public static void main(String[] args) {\n    Printable p = new Printable();\n    p.print();\n  }\n}",
+      "cikti": null,
+      "derleyici_mesaji": "Printable is abstract; cannot be instantiated",
+      "aciklama": "Interface'ten doğrudan nesne oluşturulamaz, onu uygulayan sınıfın nesnesi oluşturulur: new Printer()."
+    },
+    {
+      "no": 134,
+      "bolum": "JDBC",
+      "baslik": "Sürücü (Connector/J) projeye eklenmemişse ne yazar? (JDBC, slayt 15-16)",
+      "tur": "cikti",
+      "kod": "import java.sql.Connection;\nimport java.sql.DriverManager;\nimport java.sql.SQLException;\nclass DataBase {\n  private String url = \"jdbc:mysql://localhost:3306/deneme\";\n  private String driverName = \"com.mysql.cj.jdbc.Driver\";\n  private Connection con = null;\n  public Connection getConnection(){\n    try {\n      Class.forName(driverName);\n      con = DriverManager.getConnection(url, \"root\", \"sifre\");\n      System.out.println(\"Veritabani baglantisi basarili.\");\n    } catch (ClassNotFoundException e) {\n      System.out.println(\"Driver bulunamadi.\");\n    } catch (SQLException e) {\n      System.out.println(\"Veritabani baglantisi basarisiz.\");\n    }\n    return con;\n  }\n}\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(new DataBase().getConnection());\n  }\n}",
+      "cikti": "Driver bulunamadi.\nnull",
+      "aciklama": "Class.forName sürücü sınıfını bulamaz, ClassNotFoundException yakalanır. con hiç atanmadığı için null döner. (Kısalık için e.printStackTrace() satırları çıkarıldı.) Sürücü var ama sunucu kapalı veya şifre yanlış olsaydı SQLException yakalanır, \"basarisiz\" yazılırdı."
+    },
+    {
+      "no": 135,
+      "bolum": "JDBC",
+      "baslik": "executeQuery mi, executeUpdate mi?",
+      "tur": "yorum",
+      "kod": "ps = con.prepareStatement(\"Delete from T_Ogrenci where O_Id=?\");\nps.setObject(1, 5);\nps.____________();",
+      "aciklama": "executeUpdate. INSERT, UPDATE, DELETE için executeUpdate(); SELECT için executeQuery() kullanılır ve ResultSet döner."
+    },
+    {
+      "no": 136,
+      "bolum": "JDBC",
+      "baslik": "Parametre numarası neden i+1?",
+      "tur": "yorum",
+      "kod": "for (int i = 0; i < params.length; i++) {\n  ps.setObject(i + 1, params[i]);\n}",
+      "aciklama": "Dizi indeksi 0'dan, sorgudaki ? işaretlerinin numarası 1'den başlar. setObject(i, ...) yazılsaydı ilk turda 0 numaralı parametre istenir ve SQLException oluşurdu."
+    },
+    {
+      "no": 137,
+      "bolum": "JDBC",
+      "baslik": "Güncellemede parametre sırası – hata nerede?",
+      "tur": "yorum",
+      "kod": "String query=\"Update T_Ogrenci SET O_Ad=?, O_Soyad=?, O_Email=? where O_Id=?\";\nncdb.insertUpdateDelete(query, o_id, o_ad, o_soyad, o_email);",
+      "aciklama": "Parametreler ? sırasıyla verilmeli. id sorguda en sonda, doğrusu: (query, o_ad, o_soyad, o_email, o_id)."
+    },
+    {
+      "no": 138,
+      "bolum": "JDBC",
+      "baslik": "if(rs.next()) ile while(rs.next()) farkı?",
+      "tur": "yorum",
+      "kod": "if (rs.next())    { ... }\nwhile (rs.next()) { ... }",
+      "aciklama": "İmleç başta ilk satırdan önce durur, next() bir satır ilerler ve satır varsa true döner. if en fazla bir kayıt okur (id ile arama, slayt 22), while bütün kayıtları okur (listeleme, slayt 23)."
+    },
+    {
+      "no": 139,
+      "bolum": "JDBC",
+      "baslik": "URL'ye göre hangi veritabanı?",
+      "tur": "yorum",
+      "kod": "jdbc:mysql://localhost:3306/deneme\njdbc:oracle:...\njdbc:postgresql:...",
+      "aciklama": "Sırasıyla MySQL, Oracle, PostgreSQL. DriverManager uygun sürücüyü URL'den seçer. İlk satırda 3306 port, deneme veritabanı adıdır."
+    }
+  ]
+}

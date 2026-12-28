@@ -1,0 +1,9 @@
+[
+{"satir": 1, "metot": "main", "deg": {}, "cikti": ""},
+{"satir": 2, "metot": "main", "deg": {"gun": "2"}, "cikti": ""},
+{"satir": 4, "metot": "main", "deg": {"gun": "2"}, "cikti": ""},
+{"satir": 5, "metot": "main", "deg": {"gun": "2"}, "cikti": "Sal\n"},
+{"satir": 6, "metot": "main", "deg": {"gun": "2"}, "cikti": "Sal\nÇar\n"},
+{"satir": 0, "metot": "main", "deg": {"gun": "2"}, "cikti": "Sal\nÇar\n"},
+{"satir": 0, "metot": "son", "deg": {}, "cikti": "Sal\nÇar\n"}
+]

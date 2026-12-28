@@ -1,0 +1,257 @@
+17.1 | Üçüncü konu: nesne yönelimli programlama, kalıtım ve polimorfizm.
+17.3
+17.4
+17.5
+17.6
+17.7 | Dört ilke bunlar. Türkçesini ve İngilizcesini birlikte bil.
+17.8
+17.9
+17.10
+17.11 | Kullanıcıya gerekeni göster, içerideki ayrıntıyı gizle.
+17.12
+17.13
+17.14 | Veriler ve onları kullanan metotlar aynı sınıfta toplanır. Alanlar `private` yapılarak dışarıdan korunur.
+17.15 | Kutunun içindeki karmaşa görünmez, dışarıda yalnızca kullanılan kısım vardır.
+17.16
+17.17
+17.18 | Eskisi baştan yazılmaz, üzerine ekleme yapılır.
+17.19
+17.20 | Aynı metot adı, farklı davranış. Java'da iki yolu var: overriding ve overloading.
+17.21
+17.22 | Özellik kodda değişken, davranış metottur.
+17.23
+17.24
+17.25
+17.26 | Aynı plandan birçok ev yapılması gibi.
+17.27 | Plan sınıf, plandan yapılan ev nesnedir.
+18.1
+18.4 | Daire sınıfı. UML kutusunun ilk bölümü sınıf adı, ikincisi özellikler, üçüncüsü davranışlar. Artı işareti `public` demek.
+18.2
+18.3 | DikDortgen sınıfı. Data hiding istendiği için kodda alanlar `private` yazılır. Çözümleri Uygulama 18 ve 19'da.
+18.5
+18.6
+18.7
+18.8
+18.9 | Benzer sınıflardan ortak bir üst sınıf çıkarılır.
+18.14 | Toyota, TOGG ve Mercedes'in ortak yanı otomobil. Aşağıdan yukarıya gidiliyor.
+18.10
+18.11
+18.12
+18.13 | Var olan sınıftan daha özel sınıflar türetilir.
+18.15 | TOGG'dan yeni modeller türüyor. Yukarıdan aşağıya. Yönleri karıştırma: genelleme yukarı, özelleştirme aşağı.
+18.16
+18.17 | Çözümü Uygulama 20'de.
+18.18
+18.19
+18.20 | Hangi metodun çalışacağını `new` ile oluşturulan nesne belirler.
+18.21 | Kalıtım yoksa overriding de yoktur.
+18.22 2,3 | Üst sınıfın `display` metodu Merhaba yazıyor.
+18.22 6,7,8 | Alt sınıf aynı ad ve aynı parametrelerle metodu yeniden yazıyor.
+18.22 1 | Slaytta sınıfın adı `super`. Bu ayrılmış bir kelime, kodda sınıf adı olamaz. Kendin yazarken başka ad ver.
+18.23 = TV ve SmartTV örneği birinci videoda Soru 17'de.
+19.1
+19.2
+19.3 2 | İlk `add` iki `int` alıyor.
+19.3 5 | İkincisi üç `double` alıyor. Ad aynı, parametreler farklı.
+19.4 = Aynı sınıfta iki parametreli ve üç parametreli add bir arada durur | Farkı şöyle tut: overloading aynı sınıfta, farklı parametre. Overriding alt sınıfta, aynı parametre. Örneği birinci videoda Soru 18'de.
+19.5 | Dördüncü konu: soyut sınıflar.
+19.6
+19.7
+19.8 = Sınıflar, soyut sınıf ve somut sınıf olmak üzere ikiye ayrılır.
+19.9 1,5 | Bike soyut. `display` metodunun gövdesi yok, noktalı virgülle bitiyor.
+19.9 7,8,9 | Honda ondan türüyor ve gövdeyi yazıyor.
+19.10
+19.11
+19.12 3 | Çarpı işaretli satır yasak: soyut sınıftan `new` ile nesne oluşturulamaz.
+19.12 4 | Yalnızca referans tanımlamak serbest.
+19.12 5,6 | Honda somut olduğu için nesnesi oluşturulur ve metodu çağrılır. Çıktısı birinci videoda Soru 19'da.
+19.13
+19.14
+19.15
+19.16
+19.17
+19.18 = Metot, `abstract` olarak tanımlanmalıdır
+19.19 | Tek bir soyut metot bile yeter.
+19.20 | Bu, metotların hepsi yazılmadığında geçerlidir.
+20.1 | Yani hepsini yazarsa somut olur, Honda gibi. Bir tanesi eksik kalırsa soyut kalır.
+20.2
+20.3
+20.4 | Üst sınıf ne yapılacağını söyler, alt sınıf nasıl yapılacağını yazar.
+20.5 1,2,3,4 | Üst sınıf üç metodun adını standart olarak koyuyor.
+20.5 6,8,11,14 | Alt sınıf üçünü de yazıyor.
+20.5 7 | Bu kod şema niteliğinde. Honda satırı fazladan yazılmış, metotlarda da `void` eksik. Kendin yazarken metotların başına `void` koy.
+20.6
+20.7 | Üstte soyut Shape sınıfı, altında CircleClass ve RectangleClass var. Oklar alttan üste, kalıtım alınan sınıfa gider.
+20.7 | İki alt sınıf da alan ve çevre metotlarını kendine göre yazacak. Kodu Uygulama 21'de.
+20.8 | Beşinci konu: arayüzler, yani interface.
+20.9
+20.10 | Taslak, hangi metotların olacağını söyler ama içini yazmaz.
+20.11
+20.12 | Sabitler otomatik olarak `public`, `static` ve `final` olur.
+20.13
+20.14 | Sınıftan sınıfa `extends`, interface'ten sınıfa `implements`.
+20.15 | Interface tipinde değişken olur, ama interface'ten nesne olmaz.
+21.1
+21.2
+21.3
+21.4 | Çoklu kalıtımda iki üst sınıfta aynı metot olsa hangisi alınacak sorusu çıkardı. Interface'te gövde olmadığı için bu sorun yaşanmaz.
+21.5
+21.6 1,2 | Interface'te yalnızca metodun başlığı var.
+21.6 4,5,6 | Printer onu uyguluyor. Metodun başındaki `public` zorunlu.
+21.6 11,12 | Referans interface tipinde, nesne Printer. Çıktısı birinci videoda Soru 20'de.
+21.7 r2 | Slaytın açıklamaları: ilk satır interface bildirimi.
+21.7 r3 | İkincisi, `implements` kullanılarak kalıtım alınması.
+21.7 r4 | Üçüncüsü, uygulayan sınıfın nesnesinin interface tipinden oluşturulması.
+21.8
+21.9 | SmartPhone üç yerden besleniyor. Phone sınıfından `extends` ile, ICamera ve IMusicPlayer'dan `implements` ile.
+22.1 | İkinci diyagramda üç sınıf aynı interface'i uyguluyor. DatabaseManager da bu interface'i parametre olarak kullanıyor.
+22.2 = İkisinin de Java kodu bu videonun sonunda, Uygulama 22 ve 23'te.
+22.3 | Altıncı konu: Java ile veri tabanı işlemleri, JDBC.
+22.3b
+22.4
+22.5
+22.6
+22.7 = Statement ve PreparedStatement
+22.8 = CRUD işlemleri | Ekleme, okuma, güncelleme ve silmenin baş harfleri.
+22.9
+22.10
+22.11 | Açılımı sorulabilir: Java Database Connectivity.
+22.12
+22.13
+22.14
+22.15 = JDBC, Java ile veritabanı arasında köprüdür
+22.16
+22.17
+22.18 = Driver, veritabanına özel sürücüdür
+22.19 = Connection, veritabanı bağlantısıdır
+22.20 = Statement ve PreparedStatement, SQL çalıştırır
+23.1 = ResultSet, sonuçları alır | Dört bileşen ve görevleri eşleştirme sorusu olabilir.
+23.2 | Yukarıdan aşağıya oku: Java uygulaması, JDBC API, DriverManager, sürücü ve en altta veritabanı.
+23.2 | Her veritabanının kendi sürücüsü var, üst kısım hepsi için ortak.
+23.3
+23.4 = Programcının yazdığı Java programıdır
+23.5
+23.6 | Uygulama veritabanıyla kendisi konuşmaz, arada JDBC vardır.
+23.7
+23.8
+23.9
+23.10
+23.11
+23.12
+23.13
+23.14
+23.15 | Beşi de java.sql paketinden `import` edilir.
+23.16
+23.17 | Veritabanı değişince sürücü ve adres değişir, Java kodunun kalanı aynı kalır.
+23.18
+23.19
+23.20
+23.21
+23.22
+23.23 1 | Üç bilgi veriliyor: adres, kullanıcı adı ve şifre. Karşılığında Connection nesnesi geliyor.
+23.24
+23.25 = jdbc mysql ile başlıyorsa MySQL
+23.26 = jdbc oracle ise Oracle
+23.27 = jdbc postgresql ise PostgreSQL
+23.28
+23.29
+24.1
+24.2
+24.3
+24.4
+24.5
+24.6 | Sürücü projeye eklenmemişse ne olduğunu birinci videoda Soru 134'te görüyoruz.
+24.7
+24.8
+24.9
+24.10
+24.11
+24.12 | Beş sınıf da aynı paketten geliyor: java.sql.
+24.13
+24.14
+24.15
+24.16 | Kapatılmazsa açık bağlantılar birikir ve veritabanı yeni bağlantı kabul etmeyebilir.
+24.17
+24.18 1 | Az önceki satırın aynısı. Ezberlemeye değer.
+24.19
+24.20
+24.21 | Kullanıcının yazdığı metin sorgunun parçası olarak değil, yalnızca değer olarak işlenir.
+24.22 = Soru işareti ile parametre alır
+24.23
+24.24 2 | Sorgudaki soru işareti sonradan doldurulacak yerdir.
+24.25
+24.26
+24.27
+24.28 1 | `next` sıradaki satıra geçer. Satır kalmayınca `false` döner ve döngü biter.
+24.28 2 | O satırın ad sütunu metin olarak okunur.
+24.29
+24.30
+24.31
+24.32
+24.33
+24.34
+25.1
+25.2 | Hata yakalanınca ayrıntısı ekrana yazdırılıyor.
+25.3
+25.4
+25.5 1 | Adresin parçaları: localhost sunucu, 3306 port, deneme veritabanı adı.
+25.5 2 | Sürücü sınıfının tam adı.
+25.5 3,4 | Kullanıcı adı ve şifre.
+25.5 5 | Bağlantı değişkeni `null` ile başlıyor.
+25.6
+25.7 3 | Önce sürücü sınıfı yüklenir.
+25.7 4,5 | Sonra bağlantı kurulur ve başarı mesajı yazılır.
+25.7 6,7 | Sürücü yoksa bu `catch` çalışır.
+25.7 9,10 | Adres, kullanıcı ya da şifre yanlışsa, ya da sunucu kapalıysa bu çalışır. İkisini karıştırma.
+25.7 13 | Metot bağlantıyı döndürür. Hata olduysa `null` döner.
+25.8
+25.9
+25.10 1 | Metot bir sorgu ve istenen sayıda parametre alır. Üç nokta, kaç tane gelirse gelsin demektir.
+25.10 2,3 | `try` parantezinde açılan bağlantı ve sorgu, iş bitince kendiliğinden kapanır.
+25.10 4,5 | Döngü her değeri kendi soru işaretine yerleştirir. Soru işaretleri 1'den, dizi 0'dan başladığı için `i + 1` yazılmış.
+25.10 7 | Ekleme, güncelleme ve silme `executeUpdate` ile çalıştırılır.
+26.1
+26.2 1 | Bu kez metot ResultSet döndürüyor, çünkü geriye kayıt gelecek.
+26.2 6,7,8 | Sorgu hazırlanır ve parametreler yerleştirilir.
+26.2 10 | Select için `executeQuery` kullanılır. Diğer metotla en önemli fark bu satır.
+26.2 15 | Sonuç kümesi geri döner.
+26.3
+26.4
+26.5 1 | Form alanından gelen değer metindir. Id sayı olduğu için `Integer.parseInt` ile çevrilir.
+26.5 2,3,4 | Diğer alanlar metin olarak alınır.
+26.5 5 | Dört sütun ve dört soru işareti var. Sayıları eşit olmalı.
+26.5 6 | Değerler sütunlarla aynı sırada verilir: id, ad, soyad, email.
+26.5 7 | Kullanıcıya bilgi mesajı gösterilir.
+26.6
+26.7 5 | Set bölümünde değişecek sütunlar, Where bölümünde hangi kaydın değişeceği var. Where unutulursa bütün kayıtlar değişir.
+26.7 6 | Id sorguda en sonda olduğu için burada da en sona yazılır. Tuzak bu, birinci videoda Soru 137.
+26.8
+26.9 2 | Silmede de Where şart. Yoksa tablodaki her şey silinir.
+26.9 3 | Tek parametre var, o da id.
+27.1
+27.2
+27.3 2,3 | Id ile arama yapılıyor, en fazla bir kayıt gelir.
+27.3 5 | Bu yüzden `if` yeterli. Kayıt varsa içeri girilir.
+27.3 6,7,8,9 | Sütunlar okunup form alanlarına yazılır. Id sayı olduğu için önce metne çevrilir.
+27.4
+27.5 1,2 | Where yok, bütün kayıtlar geliyor.
+27.5 3,4 | Tablonun modeli alınır ve satır sayısı 0 yapılır. Yoksa eski liste üstte kalır.
+27.5 5 | Kayıt sayısı belli olmadığı için `while` kullanılır.
+27.5 6,7,8,9,10 | Her kayıt bir diziye konur,
+27.5 12 | ve tabloya bir satır olarak eklenir.
+28.1 | Şimdi slaytlarda ve sitede dikkat edilecek yerler. Sözel soruda slayttaki ifadeyi, kod yazarken buradaki doğruyu kullan.
+28.2 r2 | Slayttaki veri türleri örneğinde `float` ve `double` etiketleri ters. Yazdırılan değişkene bak.
+28.2 r3 | Taban bölme ve üs alma operatörleri Java'da yok. Üs için `Math.pow` kullanılır.
+28.2 r4 | Bölmede iki taraf da `int` ise sonuç `int` olur. 24 bölü 5, 4 eder.
+28.2 r5 | Switch'te tek bir case çalışması için `break` gerekir. Yoksa alttakiler de çalışır.
+28.2 r6 | Binary Search'te küçük olan aranan değerse ilk yarıya, büyükse ikinci yarıya gidilir.
+28.2 r7 | Slayttaki döngü ilk ve son elemana hiç bakmaz. Düzeltilmiş hâli Uygulama 8'de.
+28.2 r8 | `super` sınıf adı olamaz, kod derlenmez.
+28.2 r9 | Bike örneğinde aynı değişken iki kez yazılmış. Slayt izinli ve izinsiz kullanımı göstermek istiyor, yasak satır silinmeden kod derlenmez.
+28.2 r10 | Soyut sınıfı miras alan sınıf, ancak bütün soyut metotları yazmazsa soyut kalır.
+28.2 r11 | StandartUygulama kodu şemadır. Yazarken metotların başına `void` koy.
+28.2 r12 | JDBC metotlarının adı slayttan slayta değişiyor. Kendi kodunda tanımladığın ad ile çağırdığın ad aynı olmalı.
+28.3 | Son olarak sitedeki hatalı cevaplar.
+28.4 r2 | `x` 10, `y` 20 iken `x++ + ++y` için site 33 diyor. Doğrusu 10 artı 21, yani 31.
+28.4 r3 | 35 bölü 0 için site `Infinity` diyor. İki sayı da `int` olduğu için `ArithmeticException` oluşur.
+28.4 r4 | `int`, `long` alan ve `long`, `int` alan iki metot varken 20 ve 20L gönderiliyor. Site belirsiz diyor, ama derlenir ve `int`, `long` alan çalışır.

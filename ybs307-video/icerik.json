@@ -1,0 +1,1106 @@
+{
+ "01_java_giris": [
+  {
+   "sayfa": 2,
+   "duzey": 0,
+   "baslik": "1.1 Java Programlama Diline Giriş"
+  },
+  {
+   "sayfa": 2,
+   "duzey": 1,
+   "baslik": "Yazılım Geliştirme Yöntemi"
+  },
+  {
+   "sayfa": 2,
+   "duzey": 1,
+   "baslik": "Java Programlama Diline Giriş"
+  },
+  {
+   "sayfa": 2,
+   "duzey": 1,
+   "baslik": "Java Uygulama Türleri"
+  },
+  {
+   "sayfa": 3,
+   "duzey": 1,
+   "baslik": "Java'da Değişkenler"
+  },
+  {
+   "sayfa": 3,
+   "duzey": 1,
+   "baslik": "Java'da Değişken Türleri"
+  },
+  {
+   "sayfa": 4,
+   "duzey": 1,
+   "baslik": "Java'da Veri Türleri"
+  },
+  {
+   "sayfa": 4,
+   "duzey": 1,
+   "baslik": "Java'da Değişken Türleri"
+  },
+  {
+   "sayfa": 5,
+   "duzey": 1,
+   "baslik": "Java'da Operatörler"
+  },
+  {
+   "sayfa": 5,
+   "duzey": 1,
+   "baslik": "Java'da İfadeler (Expressions)"
+  },
+  {
+   "sayfa": 5,
+   "duzey": 1,
+   "baslik": "Aritmetik Atama Operatörleri"
+  },
+  {
+   "sayfa": 6,
+   "duzey": 1,
+   "baslik": "Java'da Kontrol İfadeleri"
+  },
+  {
+   "sayfa": 6,
+   "duzey": 1,
+   "baslik": "İlişkisel Operatörler"
+  },
+  {
+   "sayfa": 6,
+   "duzey": 1,
+   "baslik": "Kontrol İfadeleri (Conditional Statements)"
+  },
+  {
+   "sayfa": 7,
+   "duzey": 1,
+   "baslik": "Kontrol İfadeleri (Switch Statement)"
+  },
+  {
+   "sayfa": 7,
+   "duzey": 1,
+   "baslik": "Mantıksal Operatörler"
+  },
+  {
+   "sayfa": 8,
+   "duzey": 1,
+   "baslik": "İç içe Bileşik Koşullu İfadeler"
+  },
+  {
+   "sayfa": 9,
+   "duzey": 1,
+   "baslik": "Bileşik Koşullu İfadeler: Arttık yıl hesaplama"
+  },
+  {
+   "sayfa": 9,
+   "duzey": 1,
+   "baslik": "Kısa Devre – Short Cut (and / or)"
+  },
+  {
+   "sayfa": 10,
+   "duzey": 1,
+   "baslik": "Döngü İfadeleri"
+  },
+  {
+   "sayfa": 11,
+   "duzey": 1,
+   "baslik": "Atlama İfadeleri"
+  },
+  {
+   "sayfa": 11,
+   "duzey": 1,
+   "baslik": "Form Uygulamaları (Sınıf Uygulamaları)"
+  }
+ ],
+ "02_diziler": [
+  {
+   "sayfa": 13,
+   "duzey": 0,
+   "baslik": "1.2 Diziler"
+  },
+  {
+   "sayfa": 13,
+   "duzey": 1,
+   "baslik": "Diziler – Konular ve Giriş"
+  },
+  {
+   "sayfa": 13,
+   "duzey": 1,
+   "baslik": "Dizilerin tanımı"
+  },
+  {
+   "sayfa": 13,
+   "duzey": 1,
+   "baslik": "Diziler"
+  },
+  {
+   "sayfa": 14,
+   "duzey": 1,
+   "baslik": "Dizileri Tanımlama ve Oluşturma"
+  },
+  {
+   "sayfa": 14,
+   "duzey": 1,
+   "baslik": "Dizilerde Sıralama – Bubble Sort (Kabarcık Sıralama)"
+  },
+  {
+   "sayfa": 15,
+   "duzey": 1,
+   "baslik": "Dizilerde Arama İşlemi – Linear Search"
+  },
+  {
+   "sayfa": 15,
+   "duzey": 1,
+   "baslik": "Dizilerde Arama İşlemi – Binary Search"
+  },
+  {
+   "sayfa": 16,
+   "duzey": 1,
+   "baslik": "Çok Boyutlu Diziler (Multidimensional Arrays)"
+  }
+ ],
+ "03_oop": [
+  {
+   "sayfa": 17,
+   "duzey": 0,
+   "baslik": "1.3 Nesne Yönelimli Programlamada Genel Kavramlar: Kalıtım ve Polimorfizim (Kavramlar 1)"
+  },
+  {
+   "sayfa": 17,
+   "duzey": 1,
+   "baslik": "Nesne Yönelimli Programlamanın İlkeleri"
+  },
+  {
+   "sayfa": 17,
+   "duzey": 1,
+   "baslik": "Sınıf ve Nesne"
+  },
+  {
+   "sayfa": 18,
+   "duzey": 1,
+   "baslik": "Kalıtım: Generalisation ve Specialisation"
+  },
+  {
+   "sayfa": 18,
+   "duzey": 1,
+   "baslik": "Polymorfizim: Method Overriding"
+  },
+  {
+   "sayfa": 19,
+   "duzey": 1,
+   "baslik": "Polymorfizim: Method Overloading"
+  },
+  {
+   "sayfa": 19,
+   "duzey": 0,
+   "baslik": "1.4 Soyut Sınıflar(Astract Classes) (Kavramlar 2)"
+  },
+  {
+   "sayfa": 19,
+   "duzey": 1,
+   "baslik": "Soyut Sınıflar (Abstract Classes)"
+  },
+  {
+   "sayfa": 19,
+   "duzey": 1,
+   "baslik": "Soyut Metotlar (Abstract Methods)"
+  },
+  {
+   "sayfa": 20,
+   "duzey": 1,
+   "baslik": "Abstract Sınıfların Kullanım Amacı"
+  },
+  {
+   "sayfa": 20,
+   "duzey": 0,
+   "baslik": "1.5 Arayüzler (Interfaces) (Kavramlar 3 ve 4)"
+  },
+  {
+   "sayfa": 20,
+   "duzey": 1,
+   "baslik": "Interface Nedir?"
+  },
+  {
+   "sayfa": 21,
+   "duzey": 1,
+   "baslik": "Örnek: Interface oluşturulması ve kullanılması"
+  },
+  {
+   "sayfa": 21,
+   "duzey": 1,
+   "baslik": "UML diyagramı verilen classların ve interfacelerin java kodlarını yazınız"
+  }
+ ],
+ "04_jdbc": [
+  {
+   "sayfa": 22,
+   "duzey": 0,
+   "baslik": "1.6 Java Veri Tabanı İşlemleri (JDBC)"
+  },
+  {
+   "sayfa": 22,
+   "duzey": 1,
+   "baslik": "Giriş"
+  },
+  {
+   "sayfa": 22,
+   "duzey": 1,
+   "baslik": "JDBC Nedir?"
+  },
+  {
+   "sayfa": 22,
+   "duzey": 1,
+   "baslik": "JDBC MİMARİSİ"
+  },
+  {
+   "sayfa": 23,
+   "duzey": 1,
+   "baslik": "Java Application (Java Uygulaması)"
+  },
+  {
+   "sayfa": 23,
+   "duzey": 1,
+   "baslik": "JDBC API"
+  },
+  {
+   "sayfa": 23,
+   "duzey": 1,
+   "baslik": "DriverManager"
+  },
+  {
+   "sayfa": 24,
+   "duzey": 1,
+   "baslik": "DataBase Connection Class"
+  },
+  {
+   "sayfa": 25,
+   "duzey": 1,
+   "baslik": "Örnek Uygulama: Bağlantı"
+  },
+  {
+   "sayfa": 25,
+   "duzey": 1,
+   "baslik": "Örnek Uygulama: Insert-Update-Delete ve Select Metotları"
+  },
+  {
+   "sayfa": 26,
+   "duzey": 1,
+   "baslik": "Ekleme, Güncelleme, Silme"
+  },
+  {
+   "sayfa": 27,
+   "duzey": 1,
+   "baslik": "Listeleme (Select)"
+  }
+ ],
+ "05_hatalar": [
+  {
+   "sayfa": 28,
+   "duzey": 0,
+   "baslik": "Bölüm 2 – Slaytlarda ve sitede dikkat edilecek yerler"
+  },
+  {
+   "sayfa": 28,
+   "duzey": 0,
+   "baslik": "Sitedeki (tpointtech) hatalı cevaplar"
+  }
+ ],
+ "06_uygulamalar": [
+  {
+   "no": 1,
+   "baslik": "Dizideki en büyük elemanı bulma"
+  },
+  {
+   "no": 2,
+   "baslik": "Dizideki en küçük elemanı bulma"
+  },
+  {
+   "no": 3,
+   "baslik": "Dizi Uygulaması Formu: listele, eleman göster, en büyük, ortalama"
+  },
+  {
+   "no": 4,
+   "baslik": "Dizideki asal sayıları bulma"
+  },
+  {
+   "no": 5,
+   "baslik": "Dizideki mükemmel sayıları bulma"
+  },
+  {
+   "no": 6,
+   "baslik": "Dizide tek ve çift sayıları sayma"
+  },
+  {
+   "no": 7,
+   "baslik": "Diziyi büyükten küçüğe sıralama (Bubble Sort)"
+  },
+  {
+   "no": 8,
+   "baslik": "Binary Search – baştaki ve sondaki elemanı da bulan sürüm"
+  },
+  {
+   "no": 9,
+   "baslik": "Dizide eleman kaç kez geçiyor (frekans)"
+  },
+  {
+   "no": 10,
+   "baslik": "Klavyeden girilen sayı tek mi çift mi?"
+  },
+  {
+   "no": 11,
+   "baslik": "Sayı pozitif mi, negatif mi, sıfır mı?"
+  },
+  {
+   "no": 12,
+   "baslik": "Sıcaklık (iç içe if ile)"
+  },
+  {
+   "no": 13,
+   "baslik": "Not ortalaması ve harf notu"
+  },
+  {
+   "no": 14,
+   "baslik": "Tutara göre indirim"
+  },
+  {
+   "no": 15,
+   "baslik": "OBEB – OKEK"
+  },
+  {
+   "no": 16,
+   "baslik": "Aralıktaki asal sayıları listeleme"
+  },
+  {
+   "no": 17,
+   "baslik": "Kafe uygulaması (toplam hesabı)"
+  },
+  {
+   "no": 18,
+   "baslik": "Daire sınıfı (Kavramlar 1, slayt 9)"
+  },
+  {
+   "no": 19,
+   "baslik": "DikDortgen sınıfı – Data Hiding (Kavramlar 1, slayt 10)"
+  },
+  {
+   "no": 20,
+   "baslik": "Daire – Silindir kalıtımı (Kavramlar 1, slayt 12)"
+  },
+  {
+   "no": 21,
+   "baslik": "Shape – Circle – Rectangle (Kavramlar 2, slayt 8)"
+  },
+  {
+   "no": 22,
+   "baslik": "SmartPhone (Kavramlar 3 ve 4, slayt 7)"
+  },
+  {
+   "no": 23,
+   "baslik": "DatabaseManager (Kavramlar 3 ve 4, slayt 8)"
+  }
+ ],
+ "07_sorular_001_020": [
+  {
+   "no": 1,
+   "tur": "cikti",
+   "baslik": "Veri türleri (Java Giriş, slayt 10)"
+  },
+  {
+   "no": 2,
+   "tur": "cikti",
+   "baslik": "switch (Java Giriş, slayt 22)"
+  },
+  {
+   "no": 3,
+   "tur": "cikti",
+   "baslik": "Mantıksal operatör (Java Giriş, slayt 26 – Örnek1)"
+  },
+  {
+   "no": 4,
+   "tur": "cikti",
+   "baslik": "Mantıksal operatör (Java Giriş, slayt 26 – Örnek2)"
+  },
+  {
+   "no": 5,
+   "tur": "cikti",
+   "baslik": "Kısa devre (Java Giriş, slayt 37)"
+  },
+  {
+   "no": 6,
+   "tur": "cikti",
+   "baslik": "for döngüsü (Java Giriş, slayt 39)"
+  },
+  {
+   "no": 7,
+   "tur": "cikti",
+   "baslik": "while döngüsü (Java Giriş, slayt 41)"
+  },
+  {
+   "no": 8,
+   "tur": "cikti",
+   "baslik": "do-while döngüsü (Java Giriş, slayt 43)"
+  },
+  {
+   "no": 9,
+   "tur": "cikti",
+   "baslik": "break (Java Giriş, slayt 45)"
+  },
+  {
+   "no": 10,
+   "tur": "cikti",
+   "baslik": "continue (Java Giriş, slayt 46)"
+  },
+  {
+   "no": 11,
+   "tur": "cikti",
+   "baslik": "Artık yıl (Java Giriş, slayt 33) – 1900, 2000, 2023, 2024 için çıktılar"
+  },
+  {
+   "no": 12,
+   "tur": "cikti",
+   "baslik": "for-each ile dizi (Diziler, slayt 12)"
+  },
+  {
+   "no": 13,
+   "tur": "cikti",
+   "baslik": "Bubble Sort (Diziler, slayt 14 + yazdırma)"
+  },
+  {
+   "no": 14,
+   "tur": "cikti",
+   "baslik": "Linear Search (Diziler, slayt 16)"
+  },
+  {
+   "no": 15,
+   "tur": "cikti",
+   "baslik": "Binary Search – aranan=25 (Diziler, slayt 19)"
+  },
+  {
+   "no": 16,
+   "tur": "cikti",
+   "baslik": "Binary Search – aynı kod, aranan=99 olsaydı?"
+  },
+  {
+   "no": 17,
+   "tur": "cikti",
+   "baslik": "Method Overriding: TV / SmartTV (Kavramlar 1, slayt 14-15)"
+  },
+  {
+   "no": 18,
+   "tur": "cikti",
+   "baslik": "Method Overloading: MathOperations (Kavramlar 1, slayt 16)"
+  },
+  {
+   "no": 19,
+   "tur": "cikti",
+   "baslik": "Abstract sınıf: Bike / Honda (Kavramlar 2, slayt 3-4)"
+  },
+  {
+   "no": 20,
+   "tur": "cikti",
+   "baslik": "Interface: Printable (Kavramlar 3 ve 4, slayt 4)"
+  }
+ ],
+ "08_sorular_021_058": [
+  {
+   "no": 21,
+   "tur": "cikti",
+   "baslik": "Toplama mı, birleştirme mi?"
+  },
+  {
+   "no": 22,
+   "tur": "cikti",
+   "baslik": "Çarpma + String"
+  },
+  {
+   "no": 23,
+   "tur": "cikti",
+   "baslik": "Karışık birleştirme"
+  },
+  {
+   "no": 24,
+   "tur": "cikti",
+   "baslik": "Önce / sonra artırma"
+  },
+  {
+   "no": 25,
+   "tur": "cikti",
+   "baslik": "Zincirleme ++ ve --"
+  },
+  {
+   "no": 26,
+   "tur": "cikti",
+   "baslik": "Peş peşe yazdırma"
+  },
+  {
+   "no": 27,
+   "tur": "cikti",
+   "baslik": "Tekli işaretler (++ sanma)"
+  },
+  {
+   "no": 28,
+   "tur": "cikti",
+   "baslik": "Tam sayı bölmesi"
+  },
+  {
+   "no": 29,
+   "tur": "cikti",
+   "baslik": "Sıfıra bölme"
+  },
+  {
+   "no": 30,
+   "tur": "cikti",
+   "baslik": "Atama operatörleri"
+  },
+  {
+   "no": 31,
+   "tur": "cikti",
+   "baslik": "İşlem önceliği"
+  },
+  {
+   "no": 32,
+   "tur": "cikti",
+   "baslik": "Kısa devrenin yan etkisi"
+  },
+  {
+   "no": 33,
+   "tur": "cikti",
+   "baslik": "Üçlü (ternary) operatör"
+  },
+  {
+   "no": 34,
+   "tur": "cikti",
+   "baslik": "XOR ile yer değiştirme"
+  },
+  {
+   "no": 35,
+   "tur": "cikti",
+   "baslik": "int taşması"
+  },
+  {
+   "no": 36,
+   "tur": "derleme_hatasi",
+   "baslik": "byte ve tür dönüşümü"
+  },
+  {
+   "no": 37,
+   "tur": "derleme_hatasi",
+   "baslik": "float tanımı"
+  },
+  {
+   "no": 38,
+   "tur": "derleme_hatasi",
+   "baslik": "Yerel değişken"
+  },
+  {
+   "no": 39,
+   "tur": "cikti",
+   "baslik": "final değişken"
+  },
+  {
+   "no": 40,
+   "tur": "cikti",
+   "baslik": "== ve equals"
+  },
+  {
+   "no": 41,
+   "tur": "cikti",
+   "baslik": "StringBuffer"
+  },
+  {
+   "no": 42,
+   "tur": "cikti",
+   "baslik": "if – else if sırası"
+  },
+  {
+   "no": 43,
+   "tur": "cikti",
+   "baslik": "Süslü parantezsiz if"
+  },
+  {
+   "no": 44,
+   "tur": "cikti",
+   "baslik": "break'siz switch"
+  },
+  {
+   "no": 45,
+   "tur": "derleme_hatasi",
+   "baslik": "for koşulu 0"
+  },
+  {
+   "no": 46,
+   "tur": "cikti",
+   "baslik": "for'dan sonra noktalı virgül"
+  },
+  {
+   "no": 47,
+   "tur": "cikti",
+   "baslik": "while + ternary"
+  },
+  {
+   "no": 48,
+   "tur": "cikti",
+   "baslik": "while içinde i++"
+  },
+  {
+   "no": 49,
+   "tur": "cikti",
+   "baslik": "do-while en az bir kez"
+  },
+  {
+   "no": 50,
+   "tur": "cikti",
+   "baslik": "Geriye sayan döngü"
+  },
+  {
+   "no": 51,
+   "tur": "cikti",
+   "baslik": "İç içe döngü – üçgen"
+  },
+  {
+   "no": 52,
+   "tur": "cikti",
+   "baslik": "İç döngüde break"
+  },
+  {
+   "no": 53,
+   "tur": "cikti",
+   "baslik": "continue ve toplam"
+  },
+  {
+   "no": 54,
+   "tur": "cikti",
+   "baslik": "Basamak toplamı"
+  },
+  {
+   "no": 55,
+   "tur": "cikti",
+   "baslik": "Sayıyı ters çevirme"
+  },
+  {
+   "no": 56,
+   "tur": "cikti",
+   "baslik": "Faktöriyel"
+  },
+  {
+   "no": 57,
+   "tur": "cikti",
+   "baslik": "OBEB döngüsü"
+  },
+  {
+   "no": 58,
+   "tur": "cikti",
+   "baslik": "try – catch – finally"
+  }
+ ],
+ "09_sorular_059_094": [
+  {
+   "no": 59,
+   "tur": "cikti",
+   "baslik": "En büyük elemanı bulma"
+  },
+  {
+   "no": 60,
+   "tur": "cikti",
+   "baslik": "En küçük elemanı bulma"
+  },
+  {
+   "no": 61,
+   "tur": "cikti",
+   "baslik": "En küçük – yanlış başlangıç değeri"
+  },
+  {
+   "no": 62,
+   "tur": "cikti",
+   "baslik": "En büyük – hepsi negatif"
+  },
+  {
+   "no": 63,
+   "tur": "cikti",
+   "baslik": "En büyük elemanın indeksi"
+  },
+  {
+   "no": 64,
+   "tur": "cikti",
+   "baslik": "En büyük ve en küçüğün farkı"
+  },
+  {
+   "no": 65,
+   "tur": "cikti",
+   "baslik": "İkinci en büyük"
+  },
+  {
+   "no": 66,
+   "tur": "cikti",
+   "baslik": "Toplam ve ortalama"
+  },
+  {
+   "no": 67,
+   "tur": "cikti",
+   "baslik": "Dizinin varsayılan değerleri"
+  },
+  {
+   "no": 68,
+   "tur": "cikti",
+   "baslik": "Dizi sınırını aşma"
+  },
+  {
+   "no": 69,
+   "tur": "cikti",
+   "baslik": "İndeks içinde indeks"
+  },
+  {
+   "no": 70,
+   "tur": "cikti",
+   "baslik": "Dizi referansı kopyalama"
+  },
+  {
+   "no": 71,
+   "tur": "cikti",
+   "baslik": "clone()"
+  },
+  {
+   "no": 72,
+   "tur": "cikti",
+   "baslik": "Diziyi metoda gönderme"
+  },
+  {
+   "no": 73,
+   "tur": "cikti",
+   "baslik": "Metotla en küçük"
+  },
+  {
+   "no": 74,
+   "tur": "cikti",
+   "baslik": "Dizi döndüren metot"
+  },
+  {
+   "no": 75,
+   "tur": "cikti",
+   "baslik": "for-each ile değiştirme denemesi"
+  },
+  {
+   "no": 76,
+   "tur": "cikti",
+   "baslik": "Ters çevirme"
+  },
+  {
+   "no": 77,
+   "tur": "cikti",
+   "baslik": "Çift eleman / çift indeks"
+  },
+  {
+   "no": 78,
+   "tur": "cikti",
+   "baslik": "Bubble Sort – sadece ilk geçiş"
+  },
+  {
+   "no": 79,
+   "tur": "cikti",
+   "baslik": "Linear Search – bulunamadı durumu"
+  },
+  {
+   "no": 80,
+   "tur": "cikti",
+   "baslik": "Sola kaydırma"
+  },
+  {
+   "no": 81,
+   "tur": "cikti",
+   "baslik": "Kümülatif dizi"
+  },
+  {
+   "no": 82,
+   "tur": "cikti",
+   "baslik": "Tekrar eden eleman"
+  },
+  {
+   "no": 83,
+   "tur": "cikti",
+   "baslik": "System.arraycopy"
+  },
+  {
+   "no": 84,
+   "tur": "cikti",
+   "baslik": "Dizi sınıf adı"
+  },
+  {
+   "no": 85,
+   "tur": "derleme_hatasi",
+   "baslik": "Tanımsız isim"
+  },
+  {
+   "no": 86,
+   "tur": "cikti",
+   "baslik": "Asal kontrolü"
+  },
+  {
+   "no": 87,
+   "tur": "cikti",
+   "baslik": "Bölen sayarak asal kontrolü"
+  },
+  {
+   "no": 88,
+   "tur": "cikti",
+   "baslik": "Dizideki asallar"
+  },
+  {
+   "no": 89,
+   "tur": "cikti",
+   "baslik": "Sıfırlanmayan bayrak (hata bulma)"
+  },
+  {
+   "no": 90,
+   "tur": "cikti",
+   "baslik": "Asal kontrolünde 1"
+  },
+  {
+   "no": 91,
+   "tur": "cikti",
+   "baslik": "Kare kökü sınırı"
+  },
+  {
+   "no": 92,
+   "tur": "cikti",
+   "baslik": "Mükemmel sayı"
+  },
+  {
+   "no": 93,
+   "tur": "cikti",
+   "baslik": "Mükemmel sayı – sınır hatası"
+  },
+  {
+   "no": 94,
+   "tur": "cikti",
+   "baslik": "Dizideki mükemmel sayılar"
+  }
+ ],
+ "10_sorular_095_123": [
+  {
+   "no": 95,
+   "tur": "cikti",
+   "baslik": "Satır ve sütun sayısı"
+  },
+  {
+   "no": 96,
+   "tur": "cikti",
+   "baslik": "Eleman erişimi"
+  },
+  {
+   "no": 97,
+   "tur": "cikti",
+   "baslik": "Köşegen toplamı"
+  },
+  {
+   "no": 98,
+   "tur": "cikti",
+   "baslik": "Düzensiz (jagged) dizi"
+  },
+  {
+   "no": 99,
+   "tur": "cikti",
+   "baslik": "Satır-sütun ters yazdırma"
+  },
+  {
+   "no": 100,
+   "tur": "cikti",
+   "baslik": "Matris toplama"
+  },
+  {
+   "no": 101,
+   "tur": "cikti",
+   "baslik": "Matris çarpma"
+  },
+  {
+   "no": 102,
+   "tur": "cikti",
+   "baslik": "Alanların varsayılan değeri"
+  },
+  {
+   "no": 103,
+   "tur": "derleme_hatasi",
+   "baslik": "Parametreli kurucu varken parametresiz çağrı"
+  },
+  {
+   "no": 104,
+   "tur": "cikti",
+   "baslik": "static sayaç"
+  },
+  {
+   "no": 105,
+   "tur": "cikti",
+   "baslik": "Çalışma sırası"
+  },
+  {
+   "no": 106,
+   "tur": "cikti",
+   "baslik": "main'den önce static"
+  },
+  {
+   "no": 107,
+   "tur": "cikti",
+   "baslik": "Kurucu sanılan metot"
+  },
+  {
+   "no": 108,
+   "tur": "cikti",
+   "baslik": "Nesneyi metoda gönderme"
+  },
+  {
+   "no": 109,
+   "tur": "derleme_hatasi",
+   "baslik": "private alana erişim (Data Hiding)"
+  },
+  {
+   "no": 110,
+   "tur": "cikti",
+   "baslik": "set metodunda kontrol"
+  },
+  {
+   "no": 111,
+   "tur": "cikti",
+   "baslik": "Kurucu sırası (gizli super())"
+  },
+  {
+   "no": 112,
+   "tur": "cikti",
+   "baslik": "super ile parametre"
+  },
+  {
+   "no": 113,
+   "tur": "derleme_hatasi",
+   "baslik": "Üst sınıfın parametresiz kurucusu yoksa"
+  },
+  {
+   "no": 114,
+   "tur": "cikti",
+   "baslik": "Override + super.metot()"
+  },
+  {
+   "no": 115,
+   "tur": "cikti",
+   "baslik": "Polimorfik dizi"
+  },
+  {
+   "no": 116,
+   "tur": "derleme_hatasi",
+   "baslik": "Üst sınıf referansıyla alt sınıfa özgü metot"
+  },
+  {
+   "no": 117,
+   "tur": "cikti",
+   "baslik": "Alan gizleme"
+  },
+  {
+   "no": 118,
+   "tur": "cikti",
+   "baslik": "Overloading – byte parametre"
+  },
+  {
+   "no": 119,
+   "tur": "cikti",
+   "baslik": "Overloading – int ve long"
+  },
+  {
+   "no": 120,
+   "tur": "derleme_hatasi",
+   "baslik": "Overloading – sadece dönüş tipi farklı"
+  },
+  {
+   "no": 121,
+   "tur": "cikti",
+   "baslik": "Alt sınıfta overload + override"
+  },
+  {
+   "no": 122,
+   "tur": "derleme_hatasi",
+   "baslik": "final metot override"
+  },
+  {
+   "no": 123,
+   "tur": "derleme_hatasi",
+   "baslik": "Çoklu kalıtım denemesi"
+  }
+ ],
+ "11_sorular_124_139": [
+  {
+   "no": 124,
+   "tur": "derleme_hatasi",
+   "baslik": "Soyut sınıftan nesne"
+  },
+  {
+   "no": 125,
+   "tur": "derleme_hatasi",
+   "baslik": "Gövdeli abstract metot"
+  },
+  {
+   "no": 126,
+   "tur": "cikti",
+   "baslik": "abstract sınıfta normal metot"
+  },
+  {
+   "no": 127,
+   "tur": "derleme_hatasi",
+   "baslik": "Eksik override"
+  },
+  {
+   "no": 128,
+   "tur": "derleme_hatasi",
+   "baslik": "abstract metot, normal sınıf"
+  },
+  {
+   "no": 129,
+   "tur": "cikti",
+   "baslik": "İki interface birden"
+  },
+  {
+   "no": 130,
+   "tur": "derleme_hatasi",
+   "baslik": "public yazılmayan interface metodu"
+  },
+  {
+   "no": 131,
+   "tur": "derleme_hatasi",
+   "baslik": "Interface sabiti"
+  },
+  {
+   "no": 132,
+   "tur": "cikti",
+   "baslik": "Interface parametreli metot"
+  },
+  {
+   "no": 133,
+   "tur": "derleme_hatasi",
+   "baslik": "Interface'ten nesne"
+  },
+  {
+   "no": 134,
+   "tur": "cikti",
+   "baslik": "Sürücü (Connector/J) projeye eklenmemişse ne yazar? (JDBC, slayt 15-16)"
+  },
+  {
+   "no": 135,
+   "tur": "yorum",
+   "baslik": "executeQuery mi, executeUpdate mi?"
+  },
+  {
+   "no": 136,
+   "tur": "yorum",
+   "baslik": "Parametre numarası neden i+1?"
+  },
+  {
+   "no": 137,
+   "tur": "yorum",
+   "baslik": "Güncellemede parametre sırası – hata nerede?"
+  },
+  {
+   "no": 138,
+   "tur": "yorum",
+   "baslik": "if(rs.next()) ile while(rs.next()) farkı?"
+  },
+  {
+   "no": 139,
+   "tur": "yorum",
+   "baslik": "URL'ye göre hangi veritabanı?"
+  }
+ ]
+}

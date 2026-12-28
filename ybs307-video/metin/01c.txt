@@ -1,0 +1,306 @@
+# 102
+? Soru 102, alanların varsayılan değeri. Çıktı ne olur?
+~2,3,4 | Test sınıfının üç alanı var ve hiçbirine değer verilmemiş.
+8 | Nesne oluşturulurken alanlar otomatik dolar: `int` 0, `String` `null`, `boolean` `false`. || int → 0\nString → null\nboolean → false
+9 | Üçü yan yana yazılır.
+= | Çıktı 0, `null`, `false`.
+= | Bu yalnızca sınıf alanlarında olur. Metot içindeki yerel değişkene değer vermezsen kod derlenmez. || Alan: otomatik değer\nYerel değişken: derleme hatası
+# 103
+? Soru 103, parametreli kurucu, parametresiz çağrı. Çıktı ne olur?
+= | Derlenmez. Hata 7. satırda.
+= | Sınıfta tek kurucu var ve bir `int` bekliyor. Çağrıda ise parantezin içi boş. || Kurucu: Ogrenci(int no)\nÇağrı: new Ogrenci()
+= | Java parametresiz kurucuyu yalnızca sınıfta hiç kurucu yazılmamışsa ekler. Burada bir tane yazılmış, eklenmez. || Kurucu yazdıysan hazır kurucu gelmez
+= | Doğrusu numara göndermek, ya da sınıfa parametresiz bir kurucu da yazmak. || Doğrusu: new Ogrenci(5)
+# 104
+? Soru 104, `static` sayaç. Çıktı ne olur?
+2 | `s` `static`, yani sınıfa ait. Tek bir tane var. || static s: sınıfın, tek kopya
+~3 | `n` ise her nesnenin kendi alanı. || static s: sınıfın, tek kopya\nn: her nesnenin kendi
+4 > Sayac.s=1 | İlk nesne oluşur: `s` 1, bu nesnenin `n`'i de 1.
+4 > Sayac.s=2 | İkinci nesne: ortak `s` 2 olur. Yeni nesnenin `n`'i 0'dan başlayıp 1 olur.
+4 > Sayac.s=3 | Üçüncü nesne: `s` 3, onun `n`'i yine 1.
+11 Sayac.s=3 | `s` ve son nesnenin `n`'i yazılır.
+= | Çıktı 3 ve 1.
+= | İkisine de 3 yazma. `static` olan paylaşılır, olmayan her nesnede baştan başlar. || static: ortak (3)\nstatic değil: nesneye özel (1)
+# 105
+? Soru 105, çalışma sırası. Çıktı ne olur?
+8 | İlk nesne oluşturulurken önce sınıf yüklenir.
+2 | Sınıf yüklenirken `static` blok çalışır. Bu yalnızca bir kez olur. || static blok: 1 kez
+3 | Sonra nesnenin kendi bloğu, || static blok: 1 kez\nörnek bloğu: her nesnede
+4 | ardından kurucu. || static blok: 1 kez\nörnek bloğu, sonra kurucu: her nesnede
+9 | İkinci nesne. Sınıf zaten yüklü, `static` blok tekrar çalışmaz.
+3 | Doğrudan nesne bloğu,
+4 | ve kurucu.
+= | Çıktı: static, blok, kurucu, blok, kurucu.
+= | Yazılış sırası değişse de kurucu bloktan sonra çalışır. || static → blok → kurucu
+# 106
+? Soru 106, `main`'den önce `static`. Çıktı ne olur?
+2 > Main.x=5 | Sınıf yüklenirken `static` satırlar yukarıdan aşağıya çalışır. `x` 5 olur.
+3 > Main.x=10 | İlk blok 2 ile çarpar, 10.
+7 > Main.x=11 | `main`'in altında yazılı olsa da bu blok da `main`'den önce çalışır. `x` 11. || Bütün static'ler main'den önce
+5 Main.x=11 | `main` ancak şimdi başlar ve 11 yazar.
+= | Çıktı 11.
+= | Tuzak: alttaki bloğu görmeyip 10 yazmak. Yeri `main`'den sonra ama çalışması önce. || 5 → 10 → 11
+# 107
+? Soru 107, kurucu sanılan metot. Çıktı ne olur?
+~3 | Adı sınıfla aynı ama başında `void` var. Dönüş tipi yazıldığı için bu bir kurucu değil, normal bir metot. || void varsa: kurucu değil
+7 > a=A(x=1) | Nesne oluşurken bu metot çalışmaz. `x` 1 kalır.
+8 | 1 yazılır.
+9 | Metot şimdi adıyla çağrılıyor.
+3 > | `x` 50 olur.
+10 | 50 yazılır.
+= | Çıktı 1, altında 50.
+= | Kurucunun dönüş tipi olmaz, `void` bile yazılmaz. || Kurucu: A() { }\nMetot: void A() { }
+# 108
+? Soru 108, nesneyi metoda gönderme. Çıktı ne olur?
+9 | Kutu nesnesi oluşur.
+9 > a=Kutu(v=1) | `v` değeri 1.
+10 | Nesne metoda gönderilir. Metoda referansın kopyası gider, ikisi aynı kutuyu gösterir. || a ve k → aynı kutu
+4 > | `k` üzerinden `v` 5 yapılır. Asıl kutu değişti.
+5 | Şimdi `k` yeni bir kutuya bağlanıyor. `main`'deki `a` hâlâ eskisini gösteriyor. || k → yeni kutu\na → eski kutu
+6 > | `v` 9 oldu, ama yeni kutuda.
+11 | `main`'de `a`'nın değeri yazılır.
+= | Çıktı 5.
+= | 9 yazma. Metot nesnenin içini değiştirebilir, ama dışarıdaki değişkeni başka nesneye bağlayamaz. || İçini değiştirir: evet\nBaşka nesneye bağlar: hayır
+# 109
+? Soru 109, `private` alana erişim. Çıktı ne olur?
+= | Derlenmez. Hata 9. satırda.
+= | bakiye alanı `private`. Ona yalnızca Hesap sınıfının içinden erişilir. || private: yalnızca sınıfın içi
+= | 8. satır doğru, çünkü değer get metoduyla alınıyor. 9. satır ise alana doğrudan erişmeye çalışıyor. || h.getBakiye() → olur\nh.bakiye → olmaz
+= | Önce 100 yazılır sanma. Derleme hatasında program hiç başlamaz. || Doğrusu: h.getBakiye()
+# 110
+? Soru 110, `set` metodunda kontrol. Çıktı ne olur?
+9 | Nesne oluşur, iki kenar da 0.
+10 | İlk kenar için 4 gönderilir.
+3 k=4 | 4, 0'dan büyük. `k1` 4 olur.
+11 | İkinci kenar için 6 gönderilir.
+4 k=6 | O da geçerli, `k2` 6.
+12 | Şimdi ilk kenara eksi 3 verilmeye çalışılıyor.
+3 k=-3 | Koşul yanlış, atama yapılmaz. `k1` 4 kalır. || -3 > 0 → false, değişmez
+5 | Alan, 4 çarpı 6.
+= | Çıktı 24.
+= | Eksi 18 yazma. Kapsüllemenin faydası bu: alan `private`, geçersiz değeri `set` metodu durdurur. || private alan + set içinde kontrol
+# 111
+? Soru 111, kurucu sırası. Çıktı ne olur?
+~1,4,7 | Üç sınıf var: Kisi, ondan türeyen Personel, ondan türeyen Mudur. || Kisi → Personel → Mudur
+12 | Yalnızca Mudur nesnesi oluşturuluyor.
+~8 | Her kurucu işe üst sınıfın kurucusunu çağırarak başlar. Yazılmasa da Java `super()` ekler. || Gizli ilk satır: super()
+2 | Bu yüzden en üstteki Kisi önce çalışır.
+5 | Sonra Personel,
+8 | en son Mudur.
+= | Çıktı: Kişi, Personel, Müdür.
+= | Tek nesne oluştu ama üç kurucu çalıştı. Sıra her zaman üstten alta. || En üst sınıftan aşağıya
+# 112
+? Soru 112, `super` ile parametre. Çıktı ne olur?
+16 | Silindir 2 ve 5 ile oluşturuluyor.
+9 | İlk iş `super(r)`: yarıçap üst sınıfın kurucusuna gönderilir. || super(r) → Daire(r)
+3 > | Daire kurucusu `r`'yi 2 yapar.
+10 | Silindir de `h`'yi 5 yapar.
+17 | Önce alan hesaplanır. Bu metot Silindir'de yok, Daire'den miras alınmış.
+4 > | PI yerine 3 alınmış: 3 çarpı 2 çarpı 2, 12. || 3 * 2 * 2 = 12.0
+12 | Hacim, alan çarpı yükseklik: 12 çarpı 5, 60. || 12 * 5 = 60.0
+= | Çıktı 12.0 ve 60.0.
+= | Türler `double`. Nokta sıfırı yazmayı unutma. || double → 12.0, 60.0
+# 113
+? Soru 113, üst sınıfın parametresiz kurucusu yoksa. Çıktı ne olur?
+= | Derlenmez. Hata 5. satırda, B'nin kurucusunda.
+= | B'nin kurucusuna Java gizlice `super()` ekler. Bu, A'nın parametresiz kurucusunu arar. || Gizli satır: super();
+= | Ama A'da yalnızca `int` alan bir kurucu var, parametresizi yok. || A'da olan: A(int x)
+= | Doğrusu, kurucunun ilk satırında `super`'i bir değerle çağırmak. || Doğrusu: B() { super(5); ... }
+# 114
+? Soru 114, override ve `super`. Çıktı ne olur?
+12 | Referans Hayvan, nesne Kedi.
+13 | ses metodu çağrılır. Nesne Kedi olduğu için Kedi'nin metodu çalışır.
+6 | Onun ilk satırı, `super` ile üst sınıfın metodunu çağırıyor. || super.ses() → Hayvan'ın metodu
+2 | Hayvan'ınki üç nokta yazar.
+7 | Sonra Kedi'ye dönülür ve Miyav yazılır.
+= | Çıktı: üç nokta, altında Miyav.
+= | `super` çağrısı olmasaydı yalnızca Miyav yazılırdı. Override, üst sınıfın metodunu kendiliğinden çalıştırmaz. || super yoksa: yalnızca Miyav
+# 115
+? Soru 115, polimorfik dizi. Çıktı ne olur?
+~1,2,3 | Her sınıf ad metodunu kendine göre yazmış.
+6 | Dizinin tipi Sekil ama içinde üç farklı nesne var: Kare, Sekil, Cember. || Dizi tipi: üst sınıf
+8 | İlk eleman Kare nesnesi.
+2 > | Kare'nin metodu çalışır.
+8 | İkinci eleman Sekil'in kendisi.
+1 > | Üst sınıfın metodu çalışır.
+8 | Üçüncüsü Cember.
+3 > | Cember'in metodu çalışır.
+= | Çıktı: Kare, Şekil, Çember, yan yana.
+= | Aynı satır, her turda farklı metodu çalıştırıyor. Çok biçimlilik tam olarak bu. || Aynı çağrı, farklı davranış
+# 116
+? Soru 116, alt sınıfa özgü metot. Çıktı ne olur?
+= | Derlenmez. Hata 10. satırda.
+= | Nesne B ama referansın tipi A. Derleyici yalnızca referansın tipine bakar, A'da ise `g` metodu yok. || Referans A → yalnızca A'nın metotları
+= | 9. satır sorunsuz, çünkü `f` A'da tanımlı. || a.f() → olur\na.g() → olmaz
+= | Doğrusu, referansı önce B tipine çevirmek. || Doğrusu: ((B) a).g();
+= | Özet: neyin çağrılabileceğini referans, hangi sürümün çalışacağını nesne belirler. || Çağrılabilir mi: referans\nHangisi çalışır: nesne
+# 117
+? Soru 117, alan gizleme. Çıktı ne olur?
+~1,2 | İki sınıfta da `x` adında bir alan var: A'da 10, B'de 20.
+5 | Referans A, nesne B. Nesnenin içinde iki `x` de duruyor.
+~6 | `a.x` bir alan. Alanlar override edilmez, referansın tipine göre seçilir: 10. || Alan → referans tipi → 10
+2 | getX ise metot. Nesne B olduğu için B'nin metodu çalışır ve 20 döner. || Alan → referans tipi → 10\nMetot → nesne → 20
+= | Çıktı 10 ve 20.
+= | Aynı satırda iki farklı kural var: alan referansa, metot nesneye bakar. || Alan: referans\nMetot: nesne
+# 118
+? Soru 118, overloading ve `byte`. Çıktı ne olur?
+5 | `x` ve `y` `byte` türünde.
+~2,3 | İki `f` var: biri iki `int`, diğeri `int` ve `float` alıyor. `byte` alan yok.
+6 | Java `byte`'ı en yakın uygun türe genişletir. `int`, `float`'tan daha yakın. || byte → short → int → long → float → double
+2 | İki `int` alan sürüm çalışır.
+= | Çıktı int-int.
+= | Tam eşleşme yoksa derleme hatası olmaz, önce en yakın genişletme denenir. || En yakın geniş tür seçilir
+# 119
+? Soru 119, overloading, `int` ve `long`. Çıktı ne olur?
+~2,3 | İki sürüm var: biri `int`, `long`, diğeri `long`, `int` alıyor.
+5 | Gönderilenler 15, yani `int`, ve 40L, yani `long`. || 15 → int\n40L → long
+2 | İlk sürümle birebir eşleşir. İkincisi olamaz, çünkü `long` kendiliğinden `int`'e daralmaz.
+= | Çıktı birinci.
+= | L harfi olmasaydı iki sürüm de eşit uzaklıkta kalır, çağrı belirsiz olur ve kod derlenmezdi. || topla(15, 40) → derleme hatası
+# 120
+? Soru 120, yalnızca dönüş tipi farklı iki metot. Çıktı ne olur?
+= | Derlenmez. Hata 3. satırda.
+= | İki metodun adı da parametreleri de aynı. Farklı olan yalnızca dönüş tipi. || topla(int, int) iki kez
+= | Overloading için parametre sayısı ya da türü farklı olmalı. Dönüş tipi yetmez, çünkü derleyici çağrıya bakıp hangisini seçeceğini bilemez. || Fark parametrede olmalı
+= | Doğrusu, örneğin ikincinin parametrelerini de `double` yapmak. || Doğrusu: double topla(double a, double b)
+# 121
+? Soru 121, alt sınıfta overload ve override. Çıktı ne olur?
+~2,3 | Temel sınıfta iki `f` var: `int` alan ve `double` alan.
+~6 | Turev yalnızca `double` olanı yeniden yazmış. `int` olanı aynen miras alıyor. || Turev'de: f(int) miras, f(double) kendi
+11 | 10 gönderiliyor, bu bir `int`.
+2 | Tam eşleşen, miras alınan `int` sürümü. Temel int 10 yazılır.
+12 | Şimdi 10.0, yani `double`.
+6 | Override edilmiş sürüm çalışır.
+= | Çıktı: Temel int 10, altında Turev double 10.0.
+= | Nesne Turev diye her iki satıra da Turev yazma. Önce parametre türüne göre sürüm seçilir, sonra override'a bakılır. || 1. türe göre sürüm\n2. override var mı
+# 122
+? Soru 122, `final` metodu override etmek. Çıktı ne olur?
+= | Derlenmez. Hata 5. satırda.
+= | A'daki metot `final`. `final` metot alt sınıfta yeniden yazılamaz. || final metot → override yok
+= | Doğrusu, ya A'daki `final`'ı kaldırmak ya da B'de bu metodu yazmamak. B metodu zaten miras alır. || final kaldırılır ya da B'de yazılmaz
+= | `final`'ın üç anlamı: değişken bir kez değer alır, metot override edilemez, sınıftan kalıtım alınamaz. || değişken: tek atama\nmetot: override yok\nsınıf: kalıtım yok
+# 123
+? Soru 123, çoklu kalıtım denemesi. Çıktı ne olur?
+= | Derlenmez. Hata 3. satırda, virgülün olduğu yerde.
+= | Java'da bir sınıf yalnızca tek sınıftan kalıtım alabilir. Derleyici ilk sınıf adından sonra süslü parantez bekliyor. || extends → tek sınıf
+= | Birden fazla kaynak gerekiyorsa interface kullanılır. || Doğrusu: extends Telefon implements ...
+= | `main`'deki yazdırma doğru olsa da çalışmaz, çünkü dosya derlenmedi. || extends: 1 sınıf\nimplements: birden çok interface
+# 124
+? Soru 124, soyut sınıftan nesne. Çıktı ne olur?
+= | Derlenmez. Hata 6. satırda.
+= | Bike `abstract`, yani soyut. Soyut sınıfın nesnesi oluşturulamaz. || new Bike() → olmaz
+= | Referans tanımlamak ise serbest. Sorun eşittirin sağındaki `new`. || Bike b; → olur\nnew Bike() → olmaz
+= | Doğrusu, Bike'tan türeyen somut bir sınıf yazıp onun nesnesini oluşturmak. || Örnek: Bike b = new Honda();
+# 125
+? Soru 125, gövdeli `abstract` metot. Çıktı ne olur?
+= | Derlenmez. Hata 2. satırda.
+= | `abstract` metot yalnızca bir başlıktır, süslü parantez içinde gövdesi olamaz. || abstract metot: gövde yok
+= | Doğrusu, noktalı virgülle bitirmek. || Doğrusu: abstract void f();
+= | Gövde gerekiyorsa `abstract` kelimesi kaldırılır. Soyut sınıfın içinde normal metot bulunabilir. || Gövde lazımsa: void f() { ... }
+# 126
+? Soru 126, soyut sınıfta normal metot. Çıktı ne olur?
+~2,3,4 | Soyut sınıfta bir kurucu, bir `abstract` metot ve gövdeli bir metot var. Üçü bir arada olabilir.
+11 | Alt sınıftan nesne oluşturuluyor.
+2 | Önce üst sınıfın kurucusu çalışır.
+12 | Sonra yaz metodu çağrılır.
+~4 | O da alan metodunu çağırıyor. Bu sınıfta alanın gövdesi yok.
+7 > | Nesne Dikdortgen olduğu için onun alan metodu çalışır: 3 çarpı 4.
+4 > | Dönüş tipi `double`, 12.0 olarak yazılır. || double → 12.0
+= | Çıktı: Şekil oluştu, altında Alan: 12.0.
+= | Soyut sınıfın nesnesi olmaz ama kurucusu alt sınıf için çalışır. || Kurucu ve gövdeli metot olabilir
+# 127
+? Soru 127, eksik override. Çıktı ne olur?
+= | Derlenmez. Hata 5. satırda, sınıfın tanımında.
+= | Üst sınıfta iki `abstract` metot var. Alt sınıf yalnızca birincisini yazmış. || metot1 → yazıldı\nmetot2 → eksik
+= | Somut olmak isteyen alt sınıf, `abstract` metotların hepsini yazmak zorunda. || Hepsi yazılmalı
+= | Doğrusu, metot2'yi de yazmak. Ya da Uygulama sınıfını `abstract` yapmak, ama o zaman nesnesi oluşturulamaz. || Doğrusu: void metot2() { ... }
+# 128
+? Soru 128, normal sınıfta `abstract` metot. Çıktı ne olur?
+= | Derlenmez. Hata ilk satırda, sınıfın tanımında.
+= | İçinde `abstract` metot olan sınıf da `abstract` olmak zorundadır. Bu, slaytta geçen bir kural. || En az bir abstract metot → sınıf abstract
+= | Doğrusu, sınıfın başına `abstract` yazmak. || Doğrusu: abstract class A { ... }
+= | Tersi şart değil: soyut sınıfta hiç `abstract` metot olmayabilir. || Tersi zorunlu değil
+# 129
+? Soru 129, iki interface birden. Çıktı ne olur?
+~6 | SmartPhone bir sınıftan kalıtım alıyor ve iki interface uyguluyor. Sıra önemli: önce `extends`, sonra `implements`. || extends 1 sınıf\nimplements birden çok
+12 | Nesne oluşturulur.
+13 | call çağrılır, Phone sınıfından miras.
+4 | Arıyor yazılır.
+14 | Aynı nesneye şimdi ICamera tipinden bakılıyor. || c → yalnızca ICamera metotları
+15 | click çağrılabilir, çünkü ICamera'da var.
+7 | Fotoğraf yazılır.
+16 | play ICamera'da yok. Bu yüzden referans önce IMusicPlayer'a çevriliyor. || Dönüşüm: (IMusicPlayer) c
+8 | Müzik yazılır.
+= | Çıktı: Arıyor, Fotoğraf, Müzik.
+= | Dönüşüm olmadan `c` üzerinden play çağrılsaydı kod derlenmezdi. || c.play() → derleme hatası
+# 130
+? Soru 130, interface metodunda erişim. Çıktı ne olur?
+= | Derlenmez. Hata 3. satırda.
+= | Interface'teki metotlar yazılmasa da `public` sayılır. || Interface metodu: gizli public
+= | Sınıftaki metodun başında `public` yok. Bu, erişimi daraltmak demek ve izin verilmez. || Erişim daraltılamaz
+= | Doğrusu, metodun başına `public` yazmak. Kâğıtta en çok unutulan kelime bu. || Doğrusu: public void print() { ... }
+# 131
+? Soru 131, interface sabiti. Çıktı ne olur?
+= | Derlenmez. Hata 5. satırda.
+= | Interface'teki değişken otomatik olarak `public`, `static` ve `final` olur. Yani bir sabittir. || Gizli: public static final
+= | Sabite yeni değer atanamaz. Okumak ise serbest, 4. satır doğru. || Okumak: olur\nAtamak: olmaz
+= | Doğrusu, 5. satırı silmek. Değişecek bir değer lazımsa interface'te değil, sınıfta tutulur. || Doğrusu: 5. satır silinir
+# 132
+? Soru 132, interface tipinde parametre. Çıktı ne olur?
+~9 | Metodun parametresi bir interface. Onu uygulayan her sınıfın nesnesi gönderilebilir. || Parametre: interface tipi
+13 | Yönetici nesne oluşturulur.
+14 | İlk olarak Oracle nesnesi gönderiliyor.
+9 | db şimdi Oracle'ı gösteriyor.
+6 | Oracle'ın add metodu çalışır.
+15 | Sonra MySql nesnesi gönderiliyor.
+9 | Aynı satır, ama db bu kez MySql.
+3 | MySql'in metodu çalışır.
+= | Çıktı: Oracle eklendi, altında MySql eklendi.
+= | Sınıfların yazılış sırasına değil, `main`'deki çağrı sırasına bak. || Sıra: main'deki çağrılar
+= | Faydası şu: yeni bir veritabanı eklenirse yönetici sınıfına dokunmak gerekmez.
+# 133
+? Soru 133, interface'ten nesne. Çıktı ne olur?
+= | Derlenmez. Hata 4. satırda.
+= | Interface'in metodunda gövde yok, o yüzden `new` ile nesnesi oluşturulamaz. || new Printable() → olmaz
+= | Doğrusu, onu uygulayan bir sınıf yazıp o sınıfın nesnesini oluşturmak. || Doğrusu: Printable p = new Printer();
+= | Sol tarafta interface tipi kalabilir, sorun yalnızca sağda. || Sol: interface olabilir\nSağ: sınıf olmalı
+# 134
+? Soru 134. Veritabanı sürücüsü projeye eklenmemişse bu kod ne yazar?
+23 | Önce DataBase nesnesi oluşturulur, sonra bağlantı metodu çağrılır.
+7 | Bağlantı değişkeni `con`, `null` ile başlar. || con = null
+10 | Sürücü sınıfı adıyla aranıyor. Projede olmadığı için bulunamaz ve `ClassNotFoundException` fırlar. || Sürücü yok → ClassNotFoundException
+~11,12 | `try`'ın kalanı atlanır. Bağlantı hiç denenmez.
+14 | İlk `catch` bu istisnayı yakalar ve mesajı yazar.
+~15,16 | İkinci `catch` çalışmaz, o SQL hataları için. || SQLException: sunucu ya da şifre hatası
+18 | `con` hiç atanmadı, `null` döner.
+23 | `main` dönen değeri yazdırır.
+= | Çıktı: Driver bulunamadi, altında `null`.
+= | Sürücü olsaydı ama sunucu kapalı ya da şifre yanlış olsaydı, bu kez ikinci `catch` çalışır ve basarisiz mesajı gelirdi. || Sürücü yok: ClassNotFoundException\nŞifre ya da sunucu: SQLException
+= | İkinci satırdaki `null`'ı unutma, metot onu döndürüyor. || İkinci satır: null
+# 135
+? Soru 135. Boşluğa `executeQuery` mi gelir, `executeUpdate` mi?
+= | Cevap `executeUpdate`. || executeUpdate();
+= | Sorgu bir Delete. Insert, Update ve Delete veriyi değiştirir, hepsinde `executeUpdate` kullanılır. || executeUpdate();\nINSERT, UPDATE, DELETE → executeUpdate
+= | Select ise veri okur. Onda `executeQuery` kullanılır ve sonuç ResultSet olarak döner. || INSERT, UPDATE, DELETE → executeUpdate\nSELECT → executeQuery → ResultSet
+# 136
+? Soru 136. Parametre numarası neden `i + 1`?
+= | Çünkü iki sayma farklı yerden başlıyor. Dizinin indeksi 0'dan, sorgudaki soru işaretleri 1'den. || Dizi indeksi: 0'dan\nSorgudaki ? numarası: 1'den
+= | `i` 0 iken dizinin ilk elemanı, 1 numaralı soru işaretine yazılır. || i = 0 → params[0] → 1. soru işareti
+= | Yalnızca `i` yazılsaydı ilk turda 0 numaralı parametre istenirdi. Öyle bir parametre yok, SQLException oluşurdu. || setObject(0, ...) → SQLException
+# 137
+? Soru 137. Güncellemede hata nerede?
+= | Hata parametrelerin sırasında. Sorguda önce ad, soyad ve email var, id en sonda. || Sorgudaki sıra: ad, soyad, email, id
+= | Çağrıda ise id en başa yazılmış. O zaman ad yerine id, soyad yerine ad geçer, hepsi bir kayar. || Çağrıdaki sıra: id, ad, soyad, email
+= | Doğrusu, değerleri soru işaretlerinin sırasıyla vermek. || Doğrusu: (query, o_ad, o_soyad, o_email, o_id)
+= | Derleyici bunu yakalamaz, kod derlenir. Hata ancak veriye bakınca anlaşılır. || Derlenir ama yanlış çalışır
+# 138
+? Soru 138. `if(rs.next())` ile `while(rs.next())` arasındaki fark ne?
+= | İmleç başta ilk satırın önünde durur. `next` bir satır ilerler, satır varsa `true` döner. || next(): bir satır ilerle, varsa true
+= | `if` bunu bir kez yapar, en fazla bir kayıt okur. Id ile aramada bu yeter. || if → en fazla 1 kayıt (id ile arama)
+= | `while` satır kalmayana kadar tekrarlar, bütün kayıtları okur. Listelemede bu kullanılır. || if → en fazla 1 kayıt (id ile arama)\nwhile → bütün kayıtlar (listeleme)
+= | `next` hiç çağrılmadan veri okunmaya çalışılırsa hata oluşur, çünkü imleç henüz bir satırda değildir. || Önce next(), sonra okuma
+# 139
+? Soru 139. Bu adresler hangi veritabanlarına ait?
+= | Sırasıyla MySQL, Oracle ve PostgreSQL. || 1: MySQL\n2: Oracle\n3: PostgreSQL
+= | DriverManager uygun sürücüyü adresin başındaki bu isimden seçer. || jdbc: ardından gelen ad → veritabanı
+= | İlk satırda localhost sunucu, 3306 port, deneme de veritabanının adı. || localhost: sunucu\n3306: port\ndeneme: veritabanı adı

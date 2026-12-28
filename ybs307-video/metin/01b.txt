@@ -1,0 +1,510 @@
+# 59
+? Soru 59, dizideki en büyük eleman. Çıktı ne olur?
+1 | Beş elemanlı bir dizi.
+2 > enb=14 | İlk eleman en büyük kabul edilir, `enb` 14. || Başlangıç: ilk eleman
+4 i=1 | Karşılaştırma 1 numaralı indeksten başlar. 9, 14'ten büyük değil.
+5 i=2 > enb=37 | 37, 14'ten büyük. `enb` 37 olur.
+4 i=3 | 22, 37'den küçük, değişmez.
+4 i=4 | 5 de küçük.
+6 | Döngü bitince `enb` yazılır.
+= | Çıktı 37.
+= | Kalıp: ilkini en büyük say, daha büyüğünü gördükçe değiştir. Başlangıcı 0 alma, negatif dizide yanlış çıkar. || enb = d[0], 0 değil
+# 60
+? Soru 60, dizideki en küçük eleman. Çıktı ne olur?
+1 | Altı elemanlı bir dizi.
+2 > enk=14 | `enk` ilk elemanla başlar: 14.
+4 x=14 | `for-each` ilk elemandan başlar. 14, 14'ten küçük değil.
+5 x=9 > enk=9 | 9 daha küçük, `enk` 9 olur.
+4 x=37 | 37 küçük değil.
+4 x=22 | 22 de değil.
+5 x=5 > enk=5 | 5 daha küçük, `enk` 5 olur.
+4 x=11 | 11 küçük değil.
+6 | Sonuç yazılır.
+= | Çıktı 5.
+= | En büyük bulmadan tek farkı karşılaştırma işareti. || En büyük: >\nEn küçük: <
+# 61
+? Soru 61, yine en küçük ama başlangıç değerine dikkat. Çıktı ne olur?
+1 | Dizide 8, 3 ve 12 var.
+2 > enk=0 | `enk` bu kez 0'dan başlıyor. || Başlangıç 0: hatalı
+4 x=8 | 8, 0'dan küçük mü? Hayır.
+4 x=3 | 3, 0'dan küçük mü? Hayır.
+4 x=12 | 12 de değil.
+6 enk=0 | `enk` hiç değişmedi.
+= | Çıktı 0.
+= | Tuzak: 0 dizide yok bile. Program hata vermez ama yanlış sonuç üretir. Doğrusu ilk elemanla başlamak. || Doğrusu: enk = d[0]
+# 62
+? Soru 62, bütün elemanlar negatif. Çıktı ne olur?
+1 | Dizide eksi 8, eksi 3 ve eksi 12 var.
+2 > enb=0 | İlk denemede `enb` 0'dan başlıyor.
+4 x=-8 | Eksi 8, 0'dan büyük değil.
+4 x=-3 | Eksi 3 de değil.
+4 x=-12 | Eksi 12 de değil.
+6 enb=0 | 0 yazılır. Dizide olmayan bir sayı. || Yanlış: 0 dizide yok
+7 > enb=-8 | İkinci denemede `enb` ilk elemanla başlıyor: eksi 8.
+9 x=-8 | Eksi 8 kendisinden büyük değil.
+10 x=-3 > enb=-3 | Eksi 3, eksi 8'den büyük. `enb` eksi 3 olur.
+9 x=-12 | Eksi 12 büyük değil.
+11 enb=-3 | Bu kez doğru sonuç yazılır.
+= | Çıktı 0, altında eksi 3.
+= | Aynı aramada başlangıç değeri sonucu değiştiriyor. Güvenli olan her zaman ilk eleman. || enb = d[0]
+# 63
+? Soru 63, en büyük elemanın indeksi. Çıktı ne olur?
+1 | Dikkat, dizide iki tane 21 var. || 21 iki kez var: indeks 1 ve 3
+2 > k=0 | `k` en büyüğün değerini değil, yerini tutar. Başta 0.
+5 i=1 > k=1 | 21, 7'den büyük. `k` 1 olur.
+4 i=2 | 4, 21'den büyük değil.
+4 i=3 | İkinci 21, ilk 21'den büyük değil, eşit. `k` değişmez. || 21 > 21 → false
+4 i=4 | 10 da büyük değil.
+6 k=1 | İndeks ve o indeksteki eleman yazılır.
+= | Çıktı 1 ve 21.
+= | `>` kullanıldığı için ilk 21 kalır. `>=` olsaydı sonuncusu alınır, 3 ve 21 yazılırdı. || > : ilk en büyük\n>= : son en büyük
+# 64
+? Soru 64, en büyük ile en küçüğün farkı. Çıktı ne olur?
+1 | Beş eleman, biri negatif.
+2 > enb=5,enk=5 | İkisi de ilk elemanla başlar: 5.
+4 i=1 > enb=25 | 25 daha büyük, `enb` 25.
+4 i=2 > enb=29 | 29 daha büyük, `enb` 29.
+5 i=3 > enk=-2 | Eksi 2 daha küçük, `enk` eksi 2.
+4 i=4 > enb=36 | 36 daha büyük, `enb` 36.
+7 | Fark yazılır: 36 eksi, eksi 2. || 36 - (-2) = 38
+= | Çıktı 38.
+= | Eksi ile eksi artı olur. 34 yazma. || 36 + 2 = 38
+# 65
+? Soru 65, ikinci en büyük. Çıktı ne olur?
+1 | 45 dizide iki kez var.
+2 | `b1` en büyük, `b2` ikinci en büyük. İkisi de mümkün olan en küçük `int` değeriyle başlar.
+6 x=12 > b1=12 | 12 gelir, `b1` 12 olur. `b2` hâlâ en küçük değerde.
+5 x=45 > b2=12 | 45, 12'den büyük. Önce eski en büyük `b2`'ye kayar: 12. || Eski birinci → ikinci olur
+6 x=45 > b1=45 | Sonra `b1` 45 olur.
+7 x=7 | 7, `b1`'den büyük değil. 12'den de büyük değil, atlanır.
+7 x=45 | İkinci 45, `b2`'den büyük ama `b1`'e eşit. `x != b1` koşulu onu eler. || Tekrar eden en büyük alınmaz
+8 x=30 > b2=30 | 30, 45'ten küçük ama 12'den büyük. `b2` 30 olur.
+11 | İki değer yazılır.
+= | Çıktı 45 ve 30.
+= | `x != b1` koşulu olmasaydı ikinci en büyük de 45 çıkardı. || x != b1 olmasa: 45 45
+# 66
+? Soru 66, toplam ve ortalama. Çıktı ne olur?
+1 | Slayttaki formun dizisi.
+2 > t=0 | Toplam 0'dan başlar.
+~3 > !t=20 | Döngü tek satıra yazılmış. İlk tur: 20 eklenir, `t` 20. || t: 20
+~3 > !t=22 | 2 eklenir, 22. || t: 20 → 22
+~3 > !t=52 | 30 eklenir, 52. || t: 20 → 22 → 52
+~3 > !t=97 | 45 eklenir, 97. || t: 20 → 22 → 52 → 97
+3 > t=122 | Son olarak 25 eklenir, toplam 122. || t: 20 → 22 → 52 → 97 → 122
+4 t=122 | 122 bölü 5, iki taraf da `int`. 24.4'ün ondalığı atılır: 24. || int / int → 24
+5 t=122 | Burada `t` önce `double`'a çevriliyor, sonuç 24.4. || double / int → 24.4
+= | Çıktı 24, altında 24.4.
+= | Ortalama istenirse çevirmeyi unutma, yoksa ondalık kaybolur. || (double) t / d.length
+# 67
+? Soru 67, dizilerin varsayılan değerleri. Çıktı ne olur?
+1 | `new` ile oluşturulan dizinin içi boş kalmaz. `int` dizisi 0 ile dolar. || int → 0
+2 | `double` dizisi 0.0 ile, || int → 0\ndouble → 0.0
+3 | `boolean` dizisi `false` ile, || int → 0, double → 0.0\nboolean → false
+4 | `String` gibi nesne tipleri `null` ile dolar. || int → 0, double → 0.0\nboolean → false, String → null
+5 | Her diziden bir eleman yazılır.
+= | Çıktı 0, 0.0, `false`, `null`.
+= | `String` için boş metin değil, `null` yazılır. `double` için de 0 değil, 0.0. || String → null, "" değil
+# 68
+? Soru 68, dizi sınırı. Çıktı ne olur?
+1 | Üç eleman var, indeksleri 0, 1 ve 2. || Geçerli indeks: 0, 1, 2
+~2 | Koşulda `<=` var. Yani `i` 3 de olacak. || i <= 3 → 3 de dahil
+3 i=0 | `i` 0, 50 yazılır.
+3 i=1 | `i` 1, 60 yazılır.
+3 i=2 | `i` 2, 70 yazılır.
+3 i=3 | `i` 3. Böyle bir eleman yok, istisna fırlar ve program durur.
+= | Çıktı 50, 60, 70, ardından `ArrayIndexOutOfBoundsException`.
+= | Derleme hatası değil, çalışma hatası. Bu yüzden ilk üç eleman ekranda kalır. Doğrusu `<` kullanmak. || Doğrusu: i < d.length
+# 69
+? Soru 69, indeks içinde indeks. Çıktı ne olur?
+1 | Beş eleman: 3, 0, 4, 1, 2.
+2 | En içten başla. 0 numaralı eleman 3. Şimdi 3 numaralı elemana bakılır: 1. || d[0] = 3 → d[3] = 1
+3 | 1 numaralı eleman 0. Buna 1 eklenir, indeks 1 olur. 1 numaralı eleman 0. || d[1] + 1 = 1 → d[1] = 0
+4 | Uzunluk 5, 1 eksiği 4. Son eleman 2. || d[5 - 1] = d[4] = 2
+= | Çıktı 1, 0, 2.
+= | İçteki köşeli parantezin sonucu bir değerdir, dışarıda indeks olarak kullanılır. || İçteki değer = dıştaki indeks
+# 70
+? Soru 70, dizi referansı kopyalama. Çıktı ne olur?
+1 | `a` üç elemanlı bir diziyi gösterir.
+2 | `b = a` yeni dizi oluşturmaz. Yalnızca referans kopyalanır, ikisi de aynı diziyi gösterir. || a ve b → aynı dizi
+3 | `b` üzerinden ilk eleman 99 yapılır. Tabloda `a`'nın da değiştiğini görüyorsun.
+4 | `a`'nın ilk elemanı 99.
+5 | İkisi aynı nesne olduğu için `==` sonucu `true`.
+= | Çıktı 99, altında `true`.
+= | Diziler nesnedir. Eşittir işareti elemanları değil, adresi kopyalar. || b = a → adres kopyası
+# 71
+? Soru 71, `clone`. Çıktı ne olur?
+1 | `a` dizisi.
+2 | `clone` aynı elemanlarla yeni bir dizi oluşturur. || a ve b → ayrı diziler
+3 | `b`'nin ilk elemanı 99 olur. `a` değişmez.
+4 | `a`'da 1, `b`'de 99.
+5 | İki ayrı nesne, `==` sonucu `false`.
+= | Çıktı 1 ve 99, altında `false`.
+= | Önceki soruyla farkı bu: eşittir aynı diziyi paylaştırır, `clone` kopyasını çıkarır. || b = a: ortak dizi\nclone(): ayrı kopya
+# 72
+? Soru 72, diziyi metoda gönderme. Çıktı ne olur?
+7 | `main`'de iki elemanlı bir dizi,
+8 > x=1 | ve değeri 1 olan `x` var.
+9 | İkisi birden metoda gönderiliyor.
+3 > | Dizinin referansı geldi, yani metot asıl diziyi değiştirir. İlk eleman 100 olur. || Dizi: asıl nesne değişir
+4 > x=100 | `x`'in ise yalnızca değeri kopyalandı. Buradaki `x` 100 olur ama bu metodun kendi `x`'i. || int: kopya değişir
+10 x=1 | `main`'e dönünce `x` hâlâ 1, dizinin ilk elemanı 100.
+= | Çıktı 100 ve 1.
+= | Dizi gönderirsen içi değişebilir. `int` gönderirsen dışarıdaki değişken değişmez. || Dizi → etkilenir\nint → etkilenmez
+# 73
+? Soru 73, metotla en küçük. Çıktı ne olur?
+10 | Dört elemanlı dizi oluşturulur.
+11 | Metoda gönderilir.
+3 > m=18 | `m` ilk elemanla başlar: 18.
+6 i=1 > m=6 | 6 daha küçük, `m` 6.
+5 i=2 | 11 küçük değil.
+5 i=3 | 9 da değil.
+7 m=6 | 6 yazılır.
+12 | İkinci çağrıda dizi doğrudan parantez içinde oluşturuluyor. Adı yok, buna isimsiz dizi denir. || new int[]{4, -1, 8}: isimsiz dizi
+3 > m=4 | `m` 4 ile başlar.
+6 i=1 > m=-1 | Eksi 1 daha küçük.
+5 i=2 | 8 değil.
+7 m=-1 | Eksi 1 yazılır.
+= | Çıktı 6, altında eksi 1.
+= | `m > arr[i]` ile `arr[i] < m` aynı şeydir. Yön ters diye en büyüğü arıyor sanma. || m > arr[i] → daha küçüğü bulundu
+# 74
+? Soru 74, dizi döndüren metot. Çıktı ne olur?
+9 | Metot 5 değeriyle çağrılır.
+3 > | 5 elemanlı bir dizi oluşur, hepsi 0.
+5 i=0 | `i` 0, karesi 0.
+5 i=1 | `i` 1, karesi 1.
+5 i=2 | `i` 2, karesi 4.
+5 i=3 | `i` 3, karesi 9.
+5 i=4 | `i` 4, karesi 16. `i` 5 olunca döngü biter.
+6 | Dizi geri döner.
+9 > | `r` artık bu diziyi gösterir.
+11 x=0 | Elemanlar yan yana yazılır: 0,
+11 x=1 | 1,
+11 x=4 | 4,
+11 x=9 | 9,
+11 x=16 | 16.
+= | Çıktı 0, 1, 4, 9, 16.
+= | Tuzak: 5 eleman var ama 0'dan başlıyor. 25 yok, baştaki 0'ı da unutma. || 0..4'ün kareleri, 25 yok
+# 75
+? Soru 75, `for-each` ile değiştirme denemesi. Çıktı ne olur?
+1 | Dizi 1, 2, 3.
+3 x=1 > !x=10 | `x`, elemanın kopyasıdır. `x` 10 olur ama dizi değişmez. || x = kopya
+3 x=2 > !x=20 | `x` 20 olur, dizi yine aynı.
+3 x=3 > !x=30 | `x` 30, dizi hâlâ 1, 2, 3.
+4 | Dizinin elemanları yazılır.
+= | Çıktı 1, 2, 3.
+= | Diziyi değiştirmek için indeksli `for` gerekir. || Doğrusu: d[i] = d[i] * 10
+# 76
+? Soru 76, diziyi ters çevirme. Çıktı ne olur?
+1 | Beş eleman.
+2 > i=0 | Sınır, uzunluğun yarısı: 5 bölü 2, 2. Yani `i` 0 ve 1 olacak. || 5 / 2 = 2 tur
+3 i=0 > temp=1 | Baştaki 1, `temp`'te saklanır.
+4 i=0 | Sondaki 5 başa yazılır.
+5 i=0 | Saklanan 1 sona yazılır.
+2 i=0 > i=1 | `i` 1.
+3 i=1 > temp=2 | 2 saklanır,
+4 i=1 | 4 onun yerine gelir,
+5 i=1 | 2 de 4'ün yerine. Ortadaki 3 zaten yerinde.
+7 > x=5 | Dizi yazdırılır.
+8 x=1 | Beşinci eleman 1 ile yazdırma biter.
+= | Çıktı 5, 4, 3, 2, 1.
+= | Sınır uzunluğun tamamı olsaydı her çift iki kez takas edilir, dizi eski hâline dönerdi. || Yarıya kadar git
+# 77
+? Soru 77, çift eleman ile çift indeks. Çıktı ne olur?
+1 | Beş eleman.
+2 > a=0,b=0 | `a` çift elemanları sayacak, `b` çift indekstekileri toplayacak. || a: çift eleman sayısı\nb: çift indeks toplamı
+4 i=0 > a=1 | 4 çift, `a` 1.
+5 i=0 > b=4 | İndeks 0 da çift, `b`'ye 4 eklenir.
+4 i=1 > a=1 | 7 tek. İndeks 1 de tek, ikisi de değişmez.
+4 i=2 > a=2 | 10 çift, `a` 2.
+5 i=2 > b=14 | İndeks 2 çift, `b` 14.
+4 i=3 > a=2 | 3 tek, indeks de tek.
+4 i=4 > a=3 | 8 çift, `a` 3.
+5 i=4 > b=22 | İndeks 4 çift, `b` 22.
+7 | İkisi yazılır.
+= | Çıktı 3 ve 22.
+= | `d[i] % 2` elemana, `i % 2` indekse bakar. İlki sayıyor, ikincisi topluyor. || d[i] % 2 → eleman\ni % 2 → indeks
+# 78
+? Soru 78, Bubble Sort'un yalnızca ilk geçişi. Çıktı ne olur?
+1 | Tek döngü var, yani dizi üzerinden bir kez geçilecek. || Tek geçiş
+6 j=0 | 6, 5'ten büyük, yer değişir.
+6 j=1 | 6, 3'ten de büyük, değişir.
+6 j=2 | 1 ile de değişir.
+3 j=3 | 6 ile 8 doğru sırada, değişmez.
+6 j=4 | 8, 7'den büyük, değişir.
+6 j=5 | 2 ile değişir.
+6 j=6 | Son olarak 4 ile değişir ve 8 sona yerleşir. || En büyük eleman sonda
+8 > x=5 | Dizi yazdırılır.
+9 x=8 | Son eleman 8.
+= | Çıktı 5, 3, 1, 6, 7, 2, 4, 8.
+= | Tuzak: sıralanmış dizi yazma. Bir geçiş yalnızca en büyük elemanı sona taşır. || 1 geçiş ≠ sıralı dizi
+# 79
+? Soru 79, aranan eleman yoksa. Çıktı ne olur?
+1 | Üç eleman.
+2 > key=7,konum=-1 | 7 aranıyor. `konum` eksi 1, yani bulunamadı anlamında bir başlangıç. || -1 = bulunamadı
+4 i=0 | 11 değil.
+4 i=1 | 4 değil.
+4 i=2 | 9 da değil.
+8 konum=-1 | `konum` hâlâ eksi 1, koşul doğru, ilk seçenek alınır.
+= | Çıktı Yok.
+= | Başlangıç için 0 kullanılamazdı, çünkü 0 geçerli bir indeks. || 0 geçerli indeks, -1 değil
+# 80
+? Soru 80, sola kaydırma. Çıktı ne olur?
+1 | Dizi 1, 2, 3, 4.
+2 > ilk=1 | İlk eleman saklanır, birazdan üzerine yazılacak.
+4 i=0 | 1'in yerine 2 gelir.
+4 i=1 | 2'nin yerine 3,
+4 i=2 | 3'ün yerine 4. Şu an sonda iki tane 4 var.
+5 ilk=1 | Saklanan 1 sona yazılır.
+6 > x=2 | Dizi yazdırılır.
+7 x=1 | Son eleman 1.
+= | Çıktı 2, 3, 4, 1.
+= | İlk eleman saklanmasaydı kaybolurdu, sonuç 2, 3, 4, 4 olurdu. || ilk saklanmasa: 2 3 4 4
+# 81
+? Soru 81, kümülatif dizi. Çıktı ne olur?
+1 | Dizi 1, 2, 3, 4.
+3 i=1 | 2 artı önceki eleman 1, 3 olur.
+3 i=2 | 3 artı önceki eleman. O artık 2 değil, güncellenmiş 3. Sonuç 6. || Önceki eleman güncel hâliyle
+3 i=3 | 4 artı 6, 10.
+4 | 3 numaralı eleman yazılır.
+= | Çıktı 10.
+= | Eski değerle 4 artı 3 yapıp 7 yazma. Dizi adım adım 1, 3, 6, 10 olur. || 1 → 3 → 6 → 10
+# 82
+? Soru 82, tekrar eden elemanlar. Çıktı ne olur?
+1 | Dizide 5 iki kez, 3 iki kez var.
+2 > i=0 | Her eleman yalnızca kendinden sonrakilerle karşılaştırılır. Önce 5.
+4 i=0,j=1 | 5 ile 3, eşit değil.
+5 i=0,j=2 | 5 ile 5 eşit, 5 yazılır.
+4 i=0,j=3 | 8 değil,
+4 i=0,j=4 | 3 değil.
+2 > i=1 | Sıradaki eleman 3.
+4 i=1,j=2 | 5 değil,
+4 i=1,j=3 | 8 değil,
+5 i=1,j=4 | 3 ile 3 eşit, 3 yazılır.
+2 > i=2 | İkinci 5. Kendinden sonra 8 ve 3 var.
+4 i=2,j=4 | Eşleşme çıkmaz.
+4 i=3,j=4 | 8 ile 3 de eşit değil.
+2 i=3 > i=4 | Son elemanın arkasında kimse yok, iç döngü hiç çalışmaz.
+= | Çıktı 5 ve 3.
+= | İç döngü `i + 1`'den başladığı için her çift bir kez bakılır. 0'dan başlasaydı eleman kendisiyle de eşleşirdi. || j = i + 1: her çift bir kez
+# 83
+? Soru 83, `System.arraycopy`. Çıktı ne olur?
+1 | `a` dizisinde program kelimesinin harfleri var. || 0:p 1:r 2:o 3:g 4:r 5:a 6:m
+2 | `b` 4 karakterlik boş bir dizi.
+3 | Sırasıyla: kaynak dizi, kaynakta başlangıç, hedef dizi, hedefte başlangıç, kaç eleman. 3'ten başlayıp 4 harf kopyalanır. || a'nın 3'ünden, b'nin 0'ına, 4 tane
+4 | `char` dizisi `println` ile harf harf yazılır.
+= | Çıktı gram.
+= | Sayma 0'dan başlar. 3 numaralı harf o değil, g. || 3 numaralı harf: g
+# 84
+? Soru 84, dizinin sınıf adı. Çıktı ne olur?
+1 | İki elemanlı bir `int` dizisi.
+2 | Diziler de nesnedir, sınıf adları vardır. Köşeli parantez dizi, I harfi `int` demek. || [ → dizi\nI → int
+3 | Uzunluk 2.
+= | Çıktı köşeli parantez I, altında 2.
+= | Dizide `length` parantezsiz yazılır, çünkü metot değil alandır. `String`'de ise `length()` metottur. || dizi: d.length\nString: s.length()
+# 85
+? Soru 85. Bu kodda bir hata var mı, çıktı ne olur?
+= | Derlenmez. Hata 3. satırda.
+= | Dizinin adı values, ama kullanılan isim value. Sondaki s eksik. Java böyle bir değişken tanımıyor. || Tanımlı: values\nKullanılan: value
+= | Doğrusu, tanımlanan adı aynen yazmak. || Doğrusu: values[i]
+= | Derleme hatası olduğu için döngü hiç başlamaz, ekrana hiçbir eleman yazılmaz. || Doğrusu: values[i]
+# 86
+? Soru 86, asal kontrolü. Çıktı ne olur?
+1 > n=21 | `n` 21.
+2 > asal=true | Sayı asal kabul edilir, bölen bulunursa vazgeçilir. || Önce asal say
+4 i=2 | 21, 2'ye bölünmez.
+4 i=3 | 3'e bölünür.
+5 i=3 > asal=false | `asal` `false` olur.
+6 i=3 | `break` ile aramaya devam etmeye gerek kalmaz. || Bir bölen yeter
+8 asal=false | Koşul yanlış, iki noktadan sonraki metin yazılır.
+= | Çıktı: Asal değil.
+= | Döngü 2'den başlar ve n'den önce biter, çünkü 1 ve kendisi her sayıyı böler. || 2 ... n-1 arası bölen ara
+# 87
+? Soru 87, bölen sayarak asal kontrolü. Çıktı ne olur?
+1 > n=13,say=0 | `n` 13, `say` 0.
+4 i=1 > say=1 | `i` 1 böler, `say` 1.
+3 i=2 | 2 bölmez.
+3 i=3 | 3 bölmez.
+4 i=13 > say=2 | Aradakiler de bölmez. Son turda 13 kendini böler, `say` 2.
+5 say=2 | Bölen sayısı yazılır.
+6 say=2 | `say == 2` bir karşılaştırma, sonucu `true` yazılır.
+= | Çıktı 2, altında `true`.
+= | Bu yöntemde döngü 1'den başlar ve n dahildir. Tam iki bölen, asal demektir. || 1 ... n arası say, 2 ise asal
+# 89
+? Soru 89. Kodda bir mantık hatası var. Çıktı ne olur?
+1 | Dizide 5, 6 ve 7 var. 5 ve 7 asal.
+2 > asal=true | `asal` döngünün dışında, yalnızca bir kez `true` yapılıyor. || asal = true: tek sefer
+3 > x=5 | İlk sayı 5.
+5 i=2 | 2 bölmez,
+5 i=3 | 3 bölmez,
+5 i=4 | 4 bölmez.
+6 x=5 | `asal` hâlâ `true`, 5 yazılır.
+3 > x=6 | Sıradaki 6.
+5 i=2 > asal=false | 2 böler, `asal` `false` olur.
+5 i=5 | Kalan turlar bunu değiştirmez.
+6 x=6 | 6 yazılmaz.
+3 > x=7 | Şimdi 7. Ama `asal` `true`'ya dönmedi, 6'dan kalan `false` duruyor. || Eski false kaldı
+5 x=7,i=6 | 7'yi hiçbir sayı bölmez, `asal`'a da dokunan olmaz.
+6 x=7 | `asal` `false` olduğu için 7 yazılmaz.
+= | Çıktı yalnızca 5.
+= | Doğrusu, `asal`'ı dış döngünün içinde her sayı için yeniden `true` yapmak. || Doğrusu: for (int x : d) {\n  boolean asal = true; ...
+# 90
+? Soru 90, asal kontrolünde 1. Çıktı ne olur?
+1 > n=1 | `n` 1.
+2 > asal=true | `asal` `true` ile başlar.
+3 | `i` 2'den başlıyor. 2, 1'den küçük değil, döngüye hiç girilmez. || 2 < 1 → false
+5 asal=true | `asal` olduğu gibi yazılır.
+= | Çıktı `true`.
+= | Çıktı böyle ama 1 asal değildir, kod yanlış. Başa n'in 2'den küçük olup olmadığını soran bir kontrol eklenmeli. || if (n < 2) → asal değil
+# 91
+? Soru 91, karekök sınırı. Çıktı ne olur?
+1 > n=49,adim=0 | `n` 49. `adim` kaç sayı denendiğini tutar.
+~3 | Koşul `i * i <= n`. Yani 49'un kareköküne, 7'ye kadar bakılır. || i * i <= 49 → i en çok 7
+5 i=2 | 2 bölmez, `adim` 1.
+5 i=3 | 3 bölmez, `adim` 2.
+5 i=4 | 4 bölmez, `adim` 3.
+5 i=5 | 5 bölmez, `adim` 4.
+5 i=6 | 6 bölmez, `adim` 5.
+4 i=7 > adim=6 | `i` 7. 7 çarpı 7, 49. Eşitlik olduğu için bu tur da var, `adim` 6. || 49 <= 49 → true
+6 i=7 > asal=false | 7 böler, `asal` `false` olur ve döngü biter.
+10 adim=6 | İki değer yazılır.
+= | Çıktı `false` ve 6.
+= | `<=` yerine `<` yazılsaydı 7 denenmez, 49 yanlışlıkla asal çıkardı. || i * i < n olsaydı: 49 asal çıkardı
+# 92
+? Soru 92, mükemmel sayı. Çıktı ne olur?
+1 > n=28,t=0 | `n` 28. Kendisi hariç bölenleri toplanacak. || Mükemmel: bölenler toplamı = kendisi
+5 i=1 > t=1 | 1 böler, yazılır ve toplama eklenir.
+5 i=2 > t=3 | 2 böler, `t` 3.
+3 i=3 | 3 bölmez.
+5 i=4 > t=7 | Sonra 4, `t` 7.
+5 i=7 > t=14 | 7, `t` 14.
+5 i=14 > t=28 | 14, `t` 28.
+3 i=27 | Son tur 27, bölmez. `i < n` olduğu için 28'in kendisi alınmaz.
+7 t=28 | `t` ile `n` eşit, Mükemmel yazılır.
+= | Çıktı 1, 2, 4, 7, 14 ve aynı satırda Mükemmel.
+= | Bölenler `print` ile yazıldığı için sonuç da aynı satırda. || 1 + 2 + 4 + 7 + 14 = 28
+# 93
+? Soru 93, mükemmel sayıda sınır hatası. Çıktı ne olur?
+1 > n=6,t=0 | `n` 6. 6 mükemmel bir sayı, ama sınıra dikkat.
+4 i=1 > t=1 | 1 böler, `t` 1.
+4 i=2 > t=3 | 2 böler, `t` 3.
+4 i=3 > t=6 | 3 böler, `t` 6.
+3 i=4 | 4 bölmez.
+3 i=5 | 5 bölmez.
+4 i=6 > t=12 | Koşul `<=` olduğu için 6'nın kendisi de toplanır, `t` 12. || Kendisi de eklendi
+5 t=12 | 12, 6'ya eşit değil.
+= | Çıktı 12 ve `false`.
+= | Mükemmel sayıda kendisi hariç tutulur. Doğrusu `i < n`. || Doğrusu: i < n
+# 94
+? Soru 94, dizideki mükemmel sayılar. Çıktı ne olur?
+1 | Dört sayı, her birinin bölenleri toplanacak.
+2 > x=6 | İlk sayı 6. İç döngü 6'nın yarısına, 3'e kadar gider. || Sınır: x / 2
+5 x=6,i=1 > t=1 | 1 böler, `t` 1.
+5 x=6,i=2 > t=3 | 2 böler, `t` 3.
+5 x=6,i=3 > t=6 | 3 böler, `t` 6.
+6 x=6 | Toplam sayıya eşit, sonuna yıldız konur.
+2 > x=12 | Sıradaki 12, 6'ya kadar bakılır.
+5 x=12,i=1 > t=1 | 1, `t` 1.
+5 x=12,i=2 > t=3 | 2, `t` 3.
+5 x=12,i=3 > t=6 | 3, `t` 6.
+5 x=12,i=4 > t=10 | 4, `t` 10.
+5 x=12,i=5 > t=10 | 5 bölmez.
+5 x=12,i=6 > t=16 | 6, `t` 16.
+6 x=12 | 16, 12 değil. Yıldız yok.
+2 > x=28 | 28 için 14'e kadar bakılır.
+5 x=28,i=1 > t=1 | 1, `t` 1.
+5 x=28,i=2 > t=3 | 2, `t` 3.
+5 x=28,i=3 > t=3 | 3 bölmez.
+5 x=28,i=14 > t=28 | 4 ve 7 de eklenir. Son turda 14 ile `t` 28 olur.
+6 x=28 | Eşit, yıldızlı yazılır.
+2 > x=30 | Son sayı 30, 15'e kadar.
+5 x=30,i=1 > t=1 | 1, `t` 1.
+5 x=30,i=2 > t=3 | 2, `t` 3.
+5 x=30,i=3 > t=6 | 3, `t` 6.
+5 x=30,i=15 > t=42 | 5, 6 ve 10 da böler. Son turda 15 ile `t` 42 olur.
+6 x=30 | 42, 30 değil.
+= | Çıktı dört satır. Yalnızca 6 ve 28'in yanında yıldız var.
+= | Yarıya kadar bakmak yeter, çünkü bir sayının kendisinden küçük en büyük böleni en fazla yarısıdır. || Mükemmel: 6 ve 28
+# 95
+? Soru 95, satır ve sütun sayısı. Çıktı ne olur?
+1 | 3 satır, 4 sütunlu bir matris. Bütün elemanlar 0. || new int[satır][sütun]
+2 | `m.length` satır sayısını, ilk satırın uzunluğu sütun sayısını verir. Son eleman da 0. || m.length → satır: 3\nm[0].length → sütun: 4
+= | Çıktı 3, 4, 0.
+= | Son indeksler 2 ve 3. Satır sayısı 3 olsa da 3 numaralı satır yoktur. || Satır indeksi 0-2, sütun 0-3
+# 96
+? Soru 96, matriste eleman erişimi. Çıktı ne olur?
+1 | Üçe üç bir matris.
+2 | Önce satır, sonra sütun. 1 numaralı satır 4, 5, 6. Onun 2 numaralı elemanı 6. || matris[satır][sütun]
+3 | 2 numaralı satırın başı 7, 0 numaralı satırın sonu 3. İkisi de `int`, toplanır: 10. || 7 + 3 = 10
+= | Çıktı 6 ve 10.
+= | İkinci satırda metin olmadığı için sayılar yan yana yazılmaz, toplanır. 73 yazma. || int + int → toplama
+# 97
+? Soru 97, köşegen toplamı. Çıktı ne olur?
+1 | Üçe üç matris.
+2 > a=0,b=0 | `a` ana köşegen, `b` ters köşegen.
+4 i=0 > a=1 | Ana köşegende satır ve sütun aynı. İlk eleman 1. || Ana köşegen: [i][i]
+5 i=0 > b=3 | Ters köşegende sütun 2 eksi `i`. İlk satırın sonu 3. || Ters köşegen: [i][2 - i]
+4 i=1 > a=6 | Ortadaki 5 eklenir, `a` 6.
+5 i=1 > b=8 | Ortadaki 5 ters köşegende de var, `b` 8.
+4 i=2 > a=15 | 9 eklenir, `a` 15.
+5 i=2 > b=15 | 7 eklenir, `b` 15.
+7 | İkisi yazılır.
+= | Çıktı 15 ve 15.
+= | Ana köşegen 1, 5, 9. Ters köşegen 3, 5, 7. Ortadaki 5 ikisinde de var. || 1+5+9 = 15\n3+5+7 = 15
+# 98
+? Soru 98, düzensiz dizi. Çıktı ne olur?
+1 | Üç satır var ama uzunlukları farklı: 1, 3 ve 2. Buna düzensiz, yani jagged dizi denir. || Her satır farklı uzunlukta
+3 i=0 | 0 numaralı satırın uzunluğu 1.
+3 i=1 | 1 numaralı satır 3 elemanlı.
+3 i=2 | 2 numaralı satır 2 elemanlı.
+4 | 1 numaralı satırın 2 numaralı elemanı 4. Aynı satıra eklenir.
+= | Çıktı 1, 3, 2, 4, hepsi aynı satırda.
+= | Düzensiz dizide sütun sayısı satıra göre değişir. Döngüde her satırın kendi uzunluğunu kullan. || d[i].length
+# 99
+? Soru 99, satır ve sütunu ters yazdırma. Çıktı ne olur?
+1 | 2 satır, 3 sütun.
+2 > j=0 | Dış döngü sütunları geziyor, `j` 0. || Dış döngü: sütun
+4 j=0,i=0 | İlk sütunun üstteki elemanı 1,
+4 j=0,i=1 | alttaki elemanı 4.
+5 | Satır biter.
+2 > j=1 | İkinci sütun.
+4 j=1,i=0 | 2,
+4 j=1,i=1 | ve 5.
+2 > j=2 | Son sütun.
+4 j=2,i=0 | 3,
+4 j=2,i=1 | ve 6.
+5 | Yazdırma tamamlanır.
+= | Çıktı üç satır: 1 4, 2 5, 3 6.
+= | Dış döngü sütun olunca satırlarla sütunlar yer değiştirir. Buna transpoz denir. || 2x3 matris → 3x2 yazılır
+# 100
+? Soru 100, matris toplama. Çıktı ne olur?
+1 | Birinci matris: 1, 2, 3, 4.
+2 | İkincisi: 5, 6, 7, 8.
+3 > i=0 | İlk satır.
+5 i=0,j=0 | Aynı konumdakiler toplanır: 1 artı 5, 6.
+5 i=0,j=1 | 2 artı 6, 8.
+6 i=0 | Alt satıra geçilir.
+5 i=1,j=0 | 3 artı 7, 10.
+5 i=1,j=1 | 4 artı 8, 12.
+6 i=1 | Satır biter.
+= | Çıktı iki satır: 6 8 ve 10 12.
+= | İki matrisin satır ve sütun sayıları aynı olmalı. Aynı yerdeki iki eleman toplanır. || Aynı konum + aynı konum
+# 101
+? Soru 101, matris çarpma. Çıktı ne olur?
+1 | Birinci matris: 1, 2, 3, 4.
+2 | İkincisi: 2, 0, 1, 3.
+~7 | Kural: birincinin satırı ile ikincinin sütunu çarpılıp toplanır. || Satır x sütun
+5 i=0,j=0 > t=0 | Her sonuç için `t` yeniden 0 olur.
+7 i=0,j=0,k=0 > t=2 | 1 çarpı 2, 2.
+7 i=0,j=0,k=1 > t=4 | Buna 2 çarpı 1 eklenir, 4. || 1*2 + 2*1 = 4
+8 i=0,j=0 | 4 yazılır.
+7 i=0,j=1,k=0 > t=0 | Aynı satır, ikinci sütun. 1 çarpı 0, 0.
+7 i=0,j=1,k=1 > t=6 | 2 çarpı 3, 6. || 1*0 + 2*3 = 6
+8 i=0,j=1 | 6 yazılır.
+7 i=1,j=0,k=0 > t=6 | İkinci satır, ilk sütun. 3 çarpı 2, 6.
+7 i=1,j=0,k=1 > t=10 | 4 çarpı 1 eklenir, 10. || 3*2 + 4*1 = 10
+8 i=1,j=0 | 10 yazılır.
+7 i=1,j=1,k=0 > t=0 | 3 çarpı 0, 0.
+7 i=1,j=1,k=1 > t=12 | 4 çarpı 3, 12. || 3*0 + 4*3 = 12
+8 i=1,j=1 | 12 yazılır.
+= | Çıktı iki satır: 4 6 ve 10 12.
+= | Matris çarpımı karşılıklı elemanları çarpmak değildir. Öyle yapsaydın 2, 0, 3, 12 bulurdun, bu yanlış. || Eleman eleman çarpma değil

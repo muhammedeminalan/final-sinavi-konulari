@@ -1,0 +1,332 @@
+# u1
+? Uygulama 1. Dizideki en büyük elemanı bulan kod isteniyor. || İstenen: dizinin en büyük elemanı
+1 | Beş elemanlı `int` dizisi tanımlanır.
+2 > enb=20 | İlk eleman en büyük kabul edilir, `enb` 20.
+~3 | Döngü 1'den başlar, çünkü 0 numaralı eleman zaten alındı. Uzunluktan küçük olduğu sürece sürer. || i = 1'den başla
+4 i=1 | 2, 20'den büyük değil.
+5 i=2 > enb=30 | 30 daha büyük, `enb` 30 olur.
+5 i=3 > enb=45 | 45 daha büyük, `enb` 45.
+4 i=4 | 25 büyük değil, döngü biter.
+7 enb=45 | Sonuç metinle birlikte yazılır.
+= | Çıktı: En büyük: 45.
+= | Kâğıtta en sık hata, `enb`'yi 0'dan başlatmak. Dizi hep negatifse sonuç yanlış çıkar. || enb = d[0], 0 değil
+# u2
+? Uygulama 2. Bu kez en küçük eleman isteniyor. || İstenen: dizinin en küçük elemanı
+1 | Dizi aynı.
+2 > enk=20 | `enk` ilk elemanla başlar, 20.
+5 i=1 > enk=2 | 2 daha küçük, `enk` 2 olur.
+4 i=2 | 30, 2'den küçük değil.
+4 i=3 | 45 değil,
+4 i=4 | 25 de değil.
+7 enk=2 | Sonuç yazılır.
+= | Çıktı: En küçük: 2.
+= | En büyük kodundan tek farkı işaret: `>` yerine `<`. Değişken adını değiştirip işareti unutma. || Tek fark: <
+# u3
+? Uygulama 3. Formdaki dört iş isteniyor: diziyi listele, istenen elemanı göster, en büyüğü ve ortalamayı bul. || İstenen: listele, eleman göster, en büyük, ortalama
+1 | Dizi tanımlanır.
+2 > sira=2 | Gösterilecek elemanın sırası 2.
+3 > enb=20,toplam=0 | `enb` ilk elemanla, `toplam` 0'dan başlar.
+~4 | Tek döngü üç işi birden yapacak.
+5 x=20 | Eleman yazılır.
+6 x=20 | 20, 20'den büyük değil.
+7 x=20 > toplam=20 | Toplama eklenir, 20.
+5 x=2 | İkinci eleman 2 yazılır.
+7 x=2 > toplam=22 | `toplam` 22.
+6 x=30 > enb=30 | 30 gelince `enb` 30 olur,
+7 x=30 > toplam=52 | `toplam` 52.
+6 x=45 > enb=45 | 45 gelince `enb` 45,
+7 x=45 > toplam=97 | `toplam` 97.
+7 x=25 > toplam=122 | Son eleman 25, `toplam` 122.
+9 sira=2 | 2 numaralı indeksteki eleman yazılır: 30.
+10 | En büyük, 45.
+11 | Ortalama için `toplam` önce `double`'a çevrilir. 122 bölü 5, 24.4.
+= | Çıktı: beş eleman, sonra 30, 45 ve 24.4. Slayttaki formla aynı.
+= | Çevirmeyi unutursan ortalama 24 çıkar. || (double) toplam / d.length
+# u4
+? Uygulama 4. Dizideki asal sayıları yazdıran kod isteniyor. || İstenen: dizideki asal sayılar
+~2 | Asal kontrolü ayrı bir metotta. Sonucu `true` ya da `false`.
+~3 | 2'den küçük sayılar asal değildir, hemen `false` döner.
+~4,5 | 2'den sayının bir eksiğine kadar bölen aranır. Bulunursa `false` döner.
+~6 | Döngü biterse bölen yok demektir, `true` döner.
+9 | `main`'de dizi tanımlanır.
+11 x=5 | İlk eleman 5, metoda gönderilir.
+5 n=5,i=2 | 5, 2'ye bölünmez.
+5 n=5,i=3 | 3'e bölünmez.
+5 n=5,i=4 | 4'e de bölünmez.
+6 n=5 | Bölen yok, `true`.
+12 x=5 | 5 yazılır.
+11 x=25 | Sıradaki 25.
+5 n=25,i=2 | 2 bölmez,
+5 n=25,i=3 | 3 bölmez,
+5 n=25,i=4 | 4 bölmez.
+5 n=25,i=5 | 5 böler, metot `false` ile biter. 25 yazılmaz.
+12 x=29 | 29'un böleni yok, yazılır.
+12 x=2 | 2 için döngü hiç çalışmaz, doğrudan `true`. 2 de asal.
+3 n=1 | 1 gelince ilk satırdaki kontrol onu eler.
+12 x=59 | 36 ve 34 çift olduğu için elenir. 59 yazılır,
+12 x=101 | en son 101.
+= | Çıktı 5, 29, 2, 59, 101.
+= | Kâğıtta unutulan satır, 2'den küçük kontrolü. O olmazsa 1 de asal çıkar. || if (n < 2) return false;
+# u5
+? Uygulama 5. Dizideki mükemmel sayıları yazdıran kod isteniyor. || İstenen: dizideki mükemmel sayılar
+~3 | Metot, bölenlerin toplamını tutar.
+~4,5 | 1'den başlar, sayının kendisine gelmeden durur. Bölenleri toplar.
+~6 | Toplam sayıya eşitse mükemmel. Baştaki koşul 0'ı eler.
+9 | `main`'de altı sayı var.
+11 x=6 | İlk sayı 6.
+5 n=6,i=1 > toplam=1 | 1 böler, `toplam` 1.
+5 n=6,i=2 > toplam=3 | 2 böler, `toplam` 3.
+5 n=6,i=3 > toplam=6 | 3 böler, `toplam` 6.
+5 n=6,i=4 > toplam=6 | 4 bölmez,
+5 n=6,i=5 > toplam=6 | 5 de bölmez.
+6 n=6 | 6 eşittir 6, `true`.
+12 x=6 | 6 yazılır.
+11 x=10 | Sıradaki 10.
+5 n=10,i=1 > toplam=1 | 1, `toplam` 1.
+5 n=10,i=2 > toplam=3 | 2, `toplam` 3.
+5 n=10,i=3 > toplam=3 | 3 bölmez.
+5 n=10,i=9 > toplam=8 | 5 de eklenir. Döngü biterken `toplam` 8.
+6 n=10 | 8, 10'a eşit değil. Yazılmaz.
+12 x=28 | 28 mükemmel, yazılır.
+12 x=496 | 45 elenir, 496 yazılır. 100 de mükemmel değil.
+= | Çıktı 6, 28, 496.
+= | Döngüde `i < n` yazılmalı. `i <= n` olursa sayının kendisi de toplanır ve hiçbir sayı mükemmel çıkmaz. || i < n, kendisi hariç
+# u6
+? Uygulama 6. Dizideki tek ve çift sayıların adedi isteniyor. || İstenen: kaç tek, kaç çift
+1 | Dizide negatif sayılar da var.
+2 > tek=0,cift=0 | İki sayaç, ikisi de 0'dan başlar.
+~4,5 | 2'ye bölümünden kalan 0 ise çift, değilse tek.
+5 x=5 > tek=1 | 5 tek, `tek` 1.
+5 x=25 > tek=2 | 25 tek, `tek` 2.
+5 x=29 > tek=3 | 29 tek, `tek` 3.
+4 x=-2 > cift=1 | Eksi 2 çift, `cift` 1.
+4 x=36 > cift=2 | 36, `cift` 2.
+4 x=42 > cift=3 | 42, `cift` 3.
+5 x=-3 > tek=4 | Eksi 3'ün kalanı eksi 1, yani 0 değil. `else` çalışır, `tek` 4.
+7 | Sonuç yazılır.
+= | Çıktı: Tek 4, Çift 3.
+= | Tek kontrolünü `x % 2 == 1` diye yazma. Java'da eksi 3'ün kalanı eksi 1'dir, negatif tekler kaçar. || -3 % 2 = -1
+# u7
+? Uygulama 7. Diziyi büyükten küçüğe sıralayan Bubble Sort isteniyor. || İstenen: büyükten küçüğe sıralama
+1 | Beş eleman.
+~2 | Dış döngü geçişleri sayar, uzunluğun bir eksiği kadar.
+~3 | İç döngü yan yana elemanları gezer, her geçişte bir adım kısalır.
+~4 | Soldaki küçükse yer değişecek. Büyükten küçüğe olduğu için işaret `<`. || < : büyükten küçüğe
+7 i=0,j=0 | 5, 25'ten küçük, yer değişir.
+7 i=0,j=1 | 5, 29'dan küçük, değişir.
+4 i=0,j=2 | 5, eksi 2'den küçük değil, değişmez.
+7 i=0,j=3 | Eksi 2, 36'dan küçük, değişir. En küçük eleman sona yerleşti. || 1. geçiş bitti
+7 i=1,j=0 | İkinci geçiş. 25 ile 29 değişir.
+4 i=1,j=1 | 25 ile 5 yerinde.
+7 i=1,j=2 | 5 ile 36 değişir.
+7 i=2,j=1 | Üçüncü geçişte 25 ile 36,
+7 i=3,j=0 | son geçişte 29 ile 36 değişir. Dizi sıralandı.
+9 > x=36 | Dizi yazdırılır.
+10 x=-2 | En son eksi 2.
+= | Çıktı 36, 29, 25, 5, eksi 2.
+= | İç döngüde `j + 1`'e bakıldığı için sınırda eksi 1 olmalı. Unutursan dizi sınırı aşılır. || j < c.length - i - 1
+# u8
+? Uygulama 8. İlk ve son elemanı da bulabilen Binary Search isteniyor. || İstenen: baştaki ve sondaki elemanı da bulan arama
+1 | Sıralı dizi. Aranan 256, yani son eleman.
+2 > enk=0,enb=8,sonuc=-1 | Sınırlar 0 ve 8. `sonuc` eksi 1, yani bulunamadı.
+~3 | Slayttaki koddan ilk fark burada: `enk <= enb`. Tek eleman kalınca da bakılır. || enk <= enb
+4 > bakilan=4 | Orta 4.
+10 bakilan=4 > enk=5 | 96 küçük. İkinci fark: `enk`, ortanın bir fazlası olur, 5. || enk = bakilan + 1
+4 > bakilan=6 | Orta 6.
+10 bakilan=6 > enk=7 | 101 küçük, `enk` 7.
+4 > bakilan=7 | 7 artı 8 bölü 2, `int` bölmede 7.
+10 bakilan=7 > enk=8 | 125 küçük, `enk` 8.
+4 > bakilan=8 | Sınırlar eşit: 8 ve 8. Döngü yine de çalışır.
+6 bakilan=8 > sonuc=8 | 256 bulundu, `sonuc` 8.
+7 | `break` ile durulur.
+14 | Sonuç yazılır.
+= | Çıktı: Index No 8.
+= | İkisini birlikte yaz: `<=` ile artı 1 ve eksi 1. Biri eksik olursa arama ya eleman atlar ya da sonsuz döngüye girer. || enk <= enb\nbakilan + 1, bakilan - 1
+# u9
+? Uygulama 9. Bir elemanın dizide kaç kez geçtiği isteniyor. || İstenen: 25 kaç kez geçiyor
+1 | Dizide 25 birden fazla kez var.
+2 > key=25,say=0 | Aranan 25, sayaç 0.
+4 x=25 > say=1 | İlk eleman 25, `say` 1.
+4 x=10 > say=1 | 10 değil.
+4 x=25 > say=2 | Yine 25, `say` 2.
+4 x=3 > say=2 | 3 değil.
+4 x=25 > say=3 | Son eleman da 25, `say` 3.
+5 | Sonuç cümle olarak yazılır.
+= | Çıktı: 25 sayısı 3 kez var.
+= | Linear Search'ten farkı `break` olmaması. Alışkanlıkla `break` yazarsan sonuç hep 1 çıkar. || break yok
+# u10
+? Uygulama 10. Klavyeden girilen sayının tek mi çift mi olduğu isteniyor. Örnek giriş 17. || İstenen: tek mi, çift mi (giriş: 17)
+~1 | Klavyeden okumak için `import` satırı gerekir.
+4 | Scanner nesnesi oluşturulur.
+5 > s=17 | Girilen tam sayı okunur, `s` 17.
+6 s=17 | 17 mod 2, 1. Koşul yanlış. || 17 % 2 = 1
+9 | `else` çalışır, Tek yazılır.
+= | Çıktı Tek.
+= | Scanner sorularında unutulan ilk şey, en üstteki `import` satırı. || import java.util.Scanner;
+# u11
+? Uygulama 11. Sayının pozitif, negatif ya da sıfır olduğu isteniyor. Örnek giriş eksi 4. || İstenen: pozitif, negatif, sıfır (giriş: -4)
+4 | Scanner oluşturulur.
+5 > s=-4 | Sayı okunur, eksi 4.
+6 s=-4 | 0'dan büyük değil.
+8 s=-4 | 0'dan küçük, bu koşul doğru.
+9 | Negatif yazılır.
+~10,11 | Sıfır için ayrı koşul gerekmez. Büyük de küçük de değilse zaten sıfırdır. || Kalan tek ihtimal: sıfır
+= | Çıktı Negatif.
+= | Üç ayrı `if` yerine `else if` kullan, böylece yalnızca bir mesaj yazılır. || if → else if → else
+# u12
+? Uygulama 12. Sıcaklık 25 ise Normal, altıysa Soğuk, üstüyse Sıcak yazdırılacak. İç içe `if` isteniyor. Örnek giriş 31. || İstenen: iç içe if ile sıcaklık (giriş: 31)
+4 | Scanner oluşturulur.
+5 > derece=31 | Derece okunur, 31.
+6 derece=31 | 25'e eşit mi? Hayır.
+9 derece=31 | `else`'e girilir, içeride ikinci soru: 25'ten küçük mü? O da hayır.
+12 | İçteki `else` çalışır, Sıcak yazılır.
+= | Çıktı Sıcak.
+= | İç içe istendiyse ikinci `if`, `else`'in süslü parantezi içinde olmalı. Eşitlikte de iki eşittir kullan. || else { if ... else ... }
+# u13
+? Uygulama 13. Vize ve finalden ortalama ve harf notu isteniyor. || İstenen: ortalama ve harf notu
+1 | Vize 78, final 95. `final` ayrılmış kelime olduğu için değişken adı fnl. || final → değişken adı olamaz
+2 | Vizenin yüzde 40'ı ile finalin yüzde 60'ı toplanır: 88.2. || 78 * 0.4 + 95 * 0.6
+~3 | Harf metin olduğu için `String`.
+4 > | 88.2, 88'den büyük eşit. Harf AA olur, kalan koşullara bakılmaz.
+~5,6,7,8,9 | Diğer sınırlar büyükten küçüğe sıralanmış. Sıra bozulursa yanlış harf çıkar.
+10 | `printf` ortalamayı virgülden sonra tek basamakla yazar.
+= | Çıktı 88.2 AA.
+= | Harf aralıkları slaytta yok, buradakiler örnek. Sınavda hocanın verdiği aralıkları kullan. || Aralıklar örnektir
+# u14
+? Uygulama 14. Tutara göre indirim ve indirimli toplam isteniyor. || İstenen: indirim tutarı ve yeni toplam
+1 > tutar=6000.0 | Tutar 6000. Oran birazdan belirlenecek.
+2 | 1000'den küçük eşit değil,
+3 | 5000'den de değil.
+4 > oran=0.2 | 10000'den küçük eşit, oran 0.20.
+6 | İndirim tutarı, 6000 çarpı 0.20, yani 1200.
+7 | Toplamdan düşülür, 4800.
+8 | İkisi yazılır.
+= | Çıktı 1200.0 ve 4800.0.
+= | Tam 1000, 5000 ve 10000'in hangi gruba girdiği slaytta yazmıyor. Burada alt gruba alındı. Oranı 20 diye değil 0.20 diye yaz. || %20 → 0.20
+# u15
+? Uygulama 15. İki sayının OBEB ve OKEK'i isteniyor. || İstenen: OBEB ve OKEK
+1 > a=12,b=18,obeb=1 | `a` 12, `b` 18, `obeb` 1'den başlar.
+~2 | Döngü küçük sayıya kadar gider. OBEB küçük sayıyı geçemez.
+~3 | İki sayıyı birden bölen aranıyor.
+4 i=1 > obeb=1 | 1 ikisini de böler.
+4 i=2 > obeb=2 | 2 de böler, `obeb` 2.
+4 i=3 > obeb=3 | 3 de böler, `obeb` 3.
+4 i=6 > obeb=6 | 4 ve 5 olmaz. 6 olur, `obeb` 6.
+3 i=12 | Son turda 12, 18'i bölmez. `obeb` 6 kalır.
+5 > okek=36 | OKEK, 12 çarpı 18 bölü 6, 36. || a * b / obeb
+6 | İkisi yazılır.
+= | Çıktı: OBEB 6, OKEK 36.
+= | OKEK için ayrı döngü gerekmez, formül yeter. Koşulda `&&` kullan, `||` yazma. || OKEK = a * b / OBEB
+# u16
+? Uygulama 16. Bir aralıktaki asal sayılar isteniyor. || İstenen: 1-20 arasındaki asallar
+1 > bas=1,bit=20 | Aralık 1 ile 20.
+~2 | Dış döngü aralıktaki sayıları gezer, iki uç da dahil.
+~3 | Sayaç her sayı için baştan 0 olur.
+~4,5 | İç döngü sayının bölenlerini sayar.
+5 n=1,i=1 > say=1 | İlk sayı 1. Tek böleni var, `say` 1.
+6 n=1 | 2 değil, 1 yazılmaz.
+5 n=2,i=1 > say=1 | Sıradaki 2. 1 böler, `say` 1.
+5 n=2,i=2 > say=2 | 2 kendini böler, `say` 2.
+7 n=2 | Tam iki bölen, 2 yazılır.
+7 n=3 | 3 de yazılır.
+6 n=4,say=3 | 4'ün üç böleni var, yazılmaz.
+7 n=19 | Aynı işlem 20'ye kadar sürer. Son asal 19.
+= | Çıktı 2, 3, 5, 7, 11, 13, 17, 19.
+= | `say = 0` satırını döngünün dışına yazarsan sayaç birikir ve sonuç bozulur. || say = 0 → dış döngünün içinde
+# u17
+? Uygulama 17. Kafe formunun toplam hesabı isteniyor. || İstenen: ürün tutarları ve toplam
+1 | Ürün adları,
+2 | fiyatlar,
+3 | ve adetler ayrı dizilerde. Aynı indeks aynı ürünü gösterir. || Aynı indeks = aynı ürün
+4 > toplam=0 | `toplam` 0.
+6 i=0 > tutar=75 | Simit: 25 çarpı 3, 75.
+7 i=0 | Ad, fiyat ve tutar yazılır.
+8 i=0 > toplam=75 | `toplam` 75.
+6 i=1 > tutar=40 | Poğaça: 20 çarpı 2, 40.
+8 i=1 > toplam=115 | `toplam` 115.
+6 i=2 > tutar=30 | Ayran 30,
+8 i=2 > toplam=145 | `toplam` 145.
+6 i=3 > tutar=80 | Çay: 20 çarpı 4, 80.
+8 i=3 > toplam=225 | `toplam` 225.
+10 | Toplam tutar yazılır.
+= | Çıktı dört ürün satırı ve en altta 225. Slayttaki formla aynı.
+= | Toplam satırını döngünün dışına yaz, yoksa her üründe tekrar yazılır. || Toplam: döngüden sonra
+# u18
+? Uygulama 18. UML'deki Daire sınıfı yazılacak ve kullanılacak. || İstenen: Daire sınıfı, alan ve çevre
+~1,2 | UML'nin ilk kutusu sınıf adı, ikincisi özellik. Artı işareti `public` demek. || + → public
+~3,4 | Alan, pi çarpı yarıçapın karesi.
+~6,7 | Çevre, 2 çarpı pi çarpı yarıçap.
+12 | Nesne oluşturulur, yarıçap 0.0.
+13 > d=Daire(y_cap=3.0) | Yarıçapa 3 verilir. Tür `double` olduğu için 3.0 olur.
+14 | Alan yazılır.
+15 | Çevre yazılır.
+= | Çıktı 28.27 ile başlayan alan ve 18.84 ile başlayan çevre.
+= | Dönüş tiplerini UML'den aynen al: iki metot da `double`. `int` yazarsan kod derlenmez. || + alan(): double → public double alan()
+# u19
+? Uygulama 19. DikDortgen sınıfı data hiding ile isteniyor. || İstenen: private alanlar, get ve set
+~2,3 | Data hiding istendiği için alanlar `private`.
+~4,5 | Değer vermek için `set` metotları var. Yalnızca 0'dan büyük değeri kabul ediyorlar.
+~6,7 | Değeri okumak için `get` metotları var.
+~8,9 | Alan ve çevre metotları.
+13 | Nesne oluşturulur, iki kenar 0.
+4 k=4 | İlk kenara 4 verilir.
+5 k=6 | İkinci kenara 6.
+16 | Alan ve çevre hesaplanıp yazılır.
+= | Çıktı 24 ve 20.
+= | `main` içinde doğrudan kenara değer atama. `private` olduğu için derlenmez, `set` kullan. || d.kenar1 = 4 → olmaz\nd.setKenar1(4) → olur
+# u20
+? Uygulama 20. Daire'den türeyen Silindir ile alan ve hacim isteniyor. || İstenen: kalıtımla silindir alanı ve hacmi
+~2,3,4 | Daire'nin yarıçapı `protected`. Alt sınıf ona erişebilir.
+~6,7 | Silindir, Daire'den türüyor ve yüksekliği ekliyor.
+18 | Yarıçap 2, yükseklik 5.
+9 | `super(r)` üst sınıfın kurucusunu çağırır. İlk satırda olmalı.
+10 | Yükseklik atanır.
+~13 | Silindirin alanı: iki taban artı yan yüzey. Tabanlar için üst sınıfın alan metodu kullanılıyor. || 2 * taban + 2 * PI * r * h
+19 | İki metot da çağrılıyor.
+~14 | Hacim, taban alanı çarpı yükseklik. Burada `super.alan()` yazılması çok önemli. || super.alan() → taban alanı
+= | Çıktı 87.96 ve 62.83.
+= | Hacimde `super` unutulursa silindirin kendi alanı kullanılır ve sonuç yanlış çıkar. Kod derlenir, hata fark edilmez. || super yoksa: yanlış hacim
+# u21
+? Uygulama 21. Soyut Shape sınıfı ve iki alt sınıfı isteniyor. || İstenen: Shape, CircleClass, RectangleClass
+~1,2,3 | Shape soyut. İki metodun yalnızca başlığı var, noktalı virgülle bitiyor.
+~5,7,8 | CircleClass ikisini de gövdesiyle yazıyor.
+~10,13,14 | RectangleClass da kendi formülleriyle yazıyor.
+18 | Dikdörtgen nesnesi oluşturulur.
+20 | Kenarları 5 ve 3.
+22 | Dairenin yarıçapı 1.
+23 | İki nesne tek dizide. Dizinin tipi üst sınıf.
+25 | Aynı satır iki nesne için de çalışır.
+13 | İlk turda dikdörtgenin alanı, 15. Dönüş tipi `double`, 15.0 yazılır.
+14 | Çevresi 16.0.
+7 | İkinci turda dairenin metotları çalışır.
+= | Çıktıda ilk satır 15.0 ve 16.0, ikinci satır pi ve 2 pi.
+= | UML'de alt sınıflarda da abstract yazıyor. Kodda yazma, alt sınıflar somut. || Alt sınıfta abstract yok
+# u22
+? Uygulama 22. UML'deki SmartPhone yapısı isteniyor. || İstenen: 1 sınıf + 2 interface
+~1,2,3 | Phone normal bir sınıf, iki metodu var.
+~5,6,7 | ICamera interface. Metotların yalnızca başlığı var.
+~9,10,11 | IMusicPlayer da öyle.
+~13 | SmartPhone önce `extends`, sonra `implements` yazıyor. İki interface virgülle ayrılıyor. || extends → implements
+~14 | Kendine ait bir metodu var,
+~15,16,17,18 | dört interface metodunun hepsini de yazıyor. Biri eksik olsa derlenmezdi.
+22 | Nesne oluşturulur.
+2 | call, Phone'dan miras.
+14 | videoCall kendi metodu.
+15 | click, ICamera'dan geliyor.
+17 | play, IMusicPlayer'dan.
+= | Çıktı: call, videoCall, click, play.
+= | Metotların başındaki `public`'i unutma. UML'deki field Type satırı da şablon metnidir, yazılmaz. || public void click() { ... }
+# u23
+? Uygulama 23. UML'deki DatabaseManager yapısı isteniyor. || İstenen: interface, 2 sınıf, yönetici sınıf
+~1,2,3,4,5 | Interface dört işlemin adını koyuyor.
+~7,8,9,10,11 | MsSqlServer dördünü de kendine göre yazıyor.
+~13,14,15,16,17 | Oracle da aynı kalıpla.
+~19,20,21,22,23 | DatabaseManager'ın her metodu interface tipinde parametre alıyor. Hangi veritabanı gelirse onun metodunu çağırıyor. || Parametre: interface tipi
+27 | Yönetici nesne oluşturulur.
+28 | Ekleme için MsSqlServer nesnesi gönderilir.
+8 | Onun add metodu çalışır.
+29 | Seçme için Oracle nesnesi gönderilir.
+17 | Oracle'ın select metodu çalışır.
+= | Çıktı: MsSql add, altında Oracle select.
+= | UML'de MsSqlServer kutusu iki kez çizilmiş. Aynı adda iki sınıf olmaz, üçüncüsünü başka bir adla aynı kalıpla yazarsın.
+= | UML'de parametre tipi IDatabase yazıyor, ama interface'in adı IDataBaseOperations. Kodda interface'in kendi adını kullan. || Tip: IDataBaseOperations
